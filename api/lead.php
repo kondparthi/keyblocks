@@ -4,7 +4,7 @@
 //   domains/keyblocksstrategy.com/keyblocks-leads/leads.csv   (resumes go in keyblocks-leads/resumes/)
 
 const MAIL_TO   = 'info@keyblocksstrategy.com, marketing@keyblocksstrategy.com';
-const MAIL_FROM = 'info@keyblocksstrategy.com'; // must be a mailbox on this domain
+const MAIL_FROM = 'info@keyblocksstrategy.com'; // used only when mail-settings.php is missing
 const MAX_RESUME = 5 * 1024 * 1024;
 const MAX_PER_HOUR = 10; // per visitor
 
@@ -108,26 +108,53 @@ if ($canSave) {
     }
 }
 
+// The lead is safe, so answer the visitor now and send the email after that
+if ($saved) {
+    ignore_user_abort(true);
+    echo json_encode(['ok' => true]);
+    if (function_exists('litespeed_finish_request')) litespeed_finish_request();
+    elseif (function_exists('fastcgi_finish_request')) fastcgi_finish_request();
+}
+
 // 2. Email
 $body = "$label\r\nReceived: $now IST\r\n\r\n";
 foreach (FIELDS as $key => $title) if ($lead[$key] !== '') $body .= "$title: {$lead[$key]}\r\n";
 $body .= "\r\nPage: $page\r\n";
-$headers = ['From' => 'Keyblocks Website <' . MAIL_FROM . '>', 'Reply-To' => $lead['email'], 'MIME-Version' => '1.0'];
-$text = "Content-Type: text/plain; charset=UTF-8\r\nContent-Transfer-Encoding: base64\r\n\r\n" . chunk_split(base64_encode($body));
-if ($resume && is_readable($resumePath)) {
-    $b = 'kb' . bin2hex(random_bytes(12));
-    $headers['Content-Type'] = "multipart/mixed; boundary=\"$b\"";
-    $message = "--$b\r\n$text--$b\r\nContent-Type: application/octet-stream\r\nContent-Transfer-Encoding: base64\r\n"
-        . "Content-Disposition: attachment; filename=\"{$resume['name']}\"\r\n\r\n" . chunk_split(base64_encode(file_get_contents($resumePath))) . "--$b--\r\n";
-} else {
-    $headers['Content-Type'] = 'text/plain; charset=UTF-8';
-    $headers['Content-Transfer-Encoding'] = 'base64';
-    $message = chunk_split(base64_encode($body));
+$subject = "$label: {$lead['name']}";
+$mailError = '';
+$mailed = false;
+try {
+    foreach (['Exception', 'SMTP', 'PHPMailer'] as $file) require_once __DIR__ . "/phpmailer/$file.php";
+    $mail = new PHPMailer\PHPMailer\PHPMailer(true);
+    $mail->CharSet = 'UTF-8';
+    $mail->Timeout = 15;
+    $mail->getSMTPInstance()->Timelimit = 15;
+    // The mail account and its password are in keyblocks-leads/mail-settings.php on the server, never in GitHub
+    $settings = is_file("$dir/mail-settings.php") ? require "$dir/mail-settings.php" : null;
+    if (is_array($settings)) {
+        $mail->isSMTP();
+        $mail->Host = $settings['host'];
+        $mail->Port = (int) $settings['port'];
+        $mail->SMTPSecure = $mail->Port === 465 ? 'ssl' : 'tls';
+        $mail->SMTPAuth = true;
+        $mail->Username = $settings['username'];
+        $mail->Password = str_replace(' ', '', $settings['password']);
+        $mail->setFrom($settings['username'], 'Keyblocks Website');
+    } else {
+        $mail->setFrom(MAIL_FROM, 'Keyblocks Website');
+    }
+    foreach (explode(',', MAIL_TO) as $to) $mail->addAddress(trim($to));
+    $mail->addReplyTo($lead['email'], $lead['name']);
+    $mail->Subject = $subject;
+    $mail->Body = $body;
+    if ($resume && is_readable($resumePath)) $mail->addAttachment($resumePath, $resume['name']);
+    $mailed = $mail->send();
+} catch (\Throwable $e) {
+    $mailError = trim(preg_replace('/\s+/', ' ', $e->getMessage()));
+    if (!isset($settings) || !is_array($settings)) $mailError .= ' (mail-settings.php not found)';
 }
-$subject = "$label: " . (preg_match('/^.{0,30}/u', $lead['name'], $m) ? $m[0] : '');
-if (preg_match('/[^\x20-\x7E]/', $subject)) $subject = "$label (name in the message)";
-$mailed = @mail(MAIL_TO, $subject, $message, $headers, '-f' . MAIL_FROM);
-if (!$mailed && $canSave) @file_put_contents("$dir/mail-errors.log", "$now $label not emailed; see leads.csv\n", FILE_APPEND | LOCK_EX);
+if (!$mailed && $canSave) @file_put_contents("$dir/mail-errors.log", "$now $label not emailed; see leads.csv. Reason: $mailError\n", FILE_APPEND | LOCK_EX);
 
-if (!$saved && !$mailed) done(500, 'Sorry, this did not send. Please message us on WhatsApp.');
+if ($saved) exit;
+if (!$mailed) done(500, 'Sorry, this did not send. Please message us on WhatsApp.');
 done(200);
