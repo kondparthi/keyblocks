@@ -1,0 +1,39 @@
+DirectoryIndex index.html
+Options -Indexes
+ErrorDocument 404 /newweb/404.html
+
+<IfModule mod_rewrite.c>
+RewriteEngine On
+RewriteRule (^|/)\.git - [F,L]
+RewriteRule ^Keystone(?:Phone[23]?)?\.dc\.html$ /newweb/ [R=301,L]
+RewriteRule ^Main(?:Phone[23]?)?\.dc\.html$ /newweb/ [R=301,L]
+RewriteRule ^About(?:Phone[23]?)?\.dc\.html$ /newweb/about-keyblocks/ [R=301,L]
+RewriteRule ^Services(?:Phone[23]?)?\.dc\.html$ /newweb/business-consulting-digital-marketing-services/ [R=301,L]
+RewriteRule ^Strategy(?:Phone[23]?)?\.dc\.html$ /newweb/business-strategy-consulting-hyderabad/ [R=301,L]
+RewriteRule ^Branding(?:Phone[23]?)?\.dc\.html$ /newweb/branding-digital-marketing-agency-hyderabad/ [R=301,L]
+RewriteRule ^Technology(?:Phone[23]?)?\.dc\.html$ /newweb/website-app-crm-development-hyderabad/ [R=301,L]
+RewriteRule ^RoutePush(?:Phone[23]?)?\.dc\.html$ /newweb/ai-calling-agent-route-push/ [R=301,L]
+RewriteRule ^Work(?:Phone[23]?)?\.dc\.html$ /newweb/digital-marketing-case-studies/ [R=301,L]
+RewriteRule ^Careers(?:Phone[23]?)?\.dc\.html$ /newweb/careers-hyderabad/ [R=301,L]
+RewriteRule ^Audit(?:Phone[23]?)?\.dc\.html$ /newweb/free-website-social-media-audit/ [R=301,L]
+RewriteRule ^Ideas(?:Phone[23]?)?\.dc\.html$ /newweb/blog/ [R=301,L]
+RewriteRule ^ArticleMarketing(?:Phone[23]?)?\.dc\.html$ /newweb/blog/business-strategy-vs-marketing-hyderabad/ [R=301,L]
+RewriteRule ^ArticleStartups(?:Phone[23]?)?\.dc\.html$ /newweb/blog/why-fast-growing-startups-fail/ [R=301,L]
+RewriteRule ^ArticleTata(?:Phone[23]?)?\.dc\.html$ /newweb/blog/ratan-tata-leadership-lessons/ [R=301,L]
+RewriteRule ^Privacy(?:Phone[23]?)?\.dc\.html$ /newweb/privacy-policy/ [R=301,L]
+RewriteRule ^Terms(?:Phone[23]?)?\.dc\.html$ /newweb/terms-and-conditions/ [R=301,L]
+RewriteRule ^Copyright(?:Phone[23]?)?\.dc\.html$ /newweb/copyright-notice/ [R=301,L]
+</IfModule>
+
+<IfModule mod_headers.c>
+<FilesMatch "\.(js|css|jpg|png|webp|mp4)$">
+Header set Cache-Control "public, max-age=2592000"
+</FilesMatch>
+<FilesMatch "\.html$">
+Header set Cache-Control "no-cache"
+</FilesMatch>
+</IfModule>
+
+<IfModule mod_deflate.c>
+AddOutputFilterByType DEFLATE text/html text/css application/javascript text/javascript application/xml
+</IfModule>
