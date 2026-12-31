@@ -1,10 +1,15 @@
 DirectoryIndex index.html index.php
 Options -Indexes
 ErrorDocument 404 /404.html
+ErrorDocument 410 /404.html
 
 <IfModule mod_rewrite.c>
 RewriteEngine On
 RewriteRule (^|/)\.git - [F,L]
+# One address only: www goes to the version without www
+RewriteCond %{HTTP_HOST} ^www\.keyblocksstrategy\.com$ [NC]
+RewriteRule ^(.*)$ https://keyblocksstrategy.com/$1 [R=301,L]
+
 RewriteRule ^(?:newweb/)?Keystone(?:Phone[23]?)?\.dc\.html$ / [R=301,L]
 RewriteRule ^(?:newweb/)?Main(?:Phone[23]?)?\.dc\.html$ / [R=301,L]
 RewriteRule ^(?:newweb/)?About(?:Phone[23]?)?\.dc\.html$ /about-keyblocks/ [R=301,L]
@@ -40,6 +45,17 @@ RewriteRule ^terms-conditions\.php$ /terms-and-conditions/ [R=301,L]
 RewriteRule ^business-strategy-consulting-hyderabad\.php$ /blog/business-strategy-vs-marketing-hyderabad/ [R=301,L]
 RewriteRule ^icarusmyth\.php$ /blog/why-fast-growing-startups-fail/ [R=301,L]
 RewriteRule ^anhonourtoratantatasleadership\.php$ /blog/ratan-tata-leadership-lessons/ [R=301,L]
+
+RewriteRule ^(?:pricing)\.php$ /business-consulting-digital-marketing-services/ [R=301,L]
+RewriteRule ^(?:industry-research)\.php$ /business-strategy-consulting-hyderabad/ [R=301,L]
+RewriteRule ^(?:brandkits|marketing-sales)\.php$ /branding-digital-marketing-agency-hyderabad/ [R=301,L]
+RewriteRule ^(?:websites)\.php$ /website-app-crm-development-hyderabad/ [R=301,L]
+RewriteRule ^(?:schedule)\.php$ /free-website-social-media-audit/ [R=301,L]
+RewriteRule ^(?:(?:business|brand|digital|technical|marketing|operational)_strategy_casestudies)\.php$ /digital-marketing-case-studies/ [R=301,L]
+RewriteRule ^(?:karnatakasgccpolicy)\.php$ /blog/ [R=301,L]
+RewriteRule ^(?:account-manager-opening|delivery-manager|digital-marketing-executive|digital-marketing-opening|python-fullstack-developer|video-editor|graphic-designer-opening|senior-react-nativemobile-developer-opening|senior-java-developer-opening|senior-python-developer-opening|business-development-associates-salesassociate-opening)\.php$ /careers-hyderabad/ [R=301,L]
+
+RewriteRule ^(?:webinars|webinars-appointment|media|it-staffing-consulting)\.php$ - [G,L]
 </IfModule>
 
 <IfModule mod_headers.c>
