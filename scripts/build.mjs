@@ -15,7 +15,7 @@ process.env.BASE = base;
 await build({ base, build: { outDir: out, emptyOutDir: true } });
 await build({ base, logLevel: 'warn', build: { ssr: 'src/entry-server.jsx', outDir: ssr, emptyOutDir: true, manifest: false, copyPublicDir: false } });
 
-const { PAGES, SITE_URL, NOT_FOUND, canonical, shareImage, structuredData, render } = await import(
+const { PAGES, SITE_URL, GOOGLE_TAG, LAST_UPDATED, NOT_FOUND, canonical, shareImage, structuredData, render } = await import(
   pathToFileURL(path.resolve(ssr, 'entry-server.js')).href
 );
 const template = fs.readFileSync(`${out}/index.html`, 'utf8');
@@ -43,6 +43,12 @@ function head(page, component) {
       `<script type="application/ld+json" id="structured-data">${JSON.stringify(structuredData(page)).replace(/</g, '\\u003c')}</script>`,
     );
   }
+  // Live site only: the preview build must not add visits to Google Analytics
+  if (!folder)
+    tags.push(
+      `<script async src="https://www.googletagmanager.com/gtag/js?id=${GOOGLE_TAG}"></script>`,
+      `<script>window.dataLayer = window.dataLayer || []; function gtag(){dataLayer.push(arguments);} gtag('js', new Date()); gtag('config', '${GOOGLE_TAG}');</script>`,
+    );
   const chunk = manifest[`src/pages/${component}.jsx`];
   for (const file of [chunk.file, ...(chunk.imports || []).map((i) => manifest[i].file)])
     tags.push(`<link rel="modulepreload" crossorigin href="${base}${file}" />`);
@@ -63,12 +69,15 @@ write(`${out}/404.html`, NOT_FOUND, 'NotFound', '/404/');
 if (folder) {
   fs.writeFileSync(`${out}/.htaccess`, htaccess(PAGES, base, true));
 } else {
-  const urls = Object.values(PAGES).map((p) => `  <url><loc>${canonical(p)}</loc></url>`);
+  const priority = (p) => (p === PAGES.home ? '1.0' : p.type === 'article' ? '0.6' : '0.8');
+  const urls = Object.values(PAGES).map(
+    (p) => `  <url>\n    <loc>${canonical(p)}</loc>\n    <lastmod>${LAST_UPDATED}</lastmod>\n    <priority>${priority(p)}</priority>\n  </url>`,
+  );
   fs.writeFileSync(
     `${out}/sitemap.xml`,
     `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.join('\n')}\n</urlset>\n`,
   );
-  fs.writeFileSync(`${out}/robots.txt`, `User-agent: *\nAllow: /\n\nSitemap: ${SITE_URL}/sitemap.xml\n`);
+  fs.writeFileSync(`${out}/robots.txt`, `User-agent: *\nAllow: /\n\nUser-agent: OAI-SearchBot\nAllow: /\n\nUser-agent: GPTBot\nDisallow: /\n\nSitemap: ${SITE_URL}/sitemap.xml\n`);
   fs.writeFileSync(`${out}/.htaccess`, htaccess(PAGES, base, false));
 }
 console.log(`\n${Object.keys(PAGES).length} pages written to ${out}/`);

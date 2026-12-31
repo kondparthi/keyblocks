@@ -2,6 +2,9 @@
 // To change a URL, edit "path" below: menus, links, sitemap and canonical tags all follow it.
 // If the site is already live, also add a redirect from the old path in scripts/htaccess.mjs.
 export const SITE_URL = 'https://keyblocksstrategy.com';
+export const GOOGLE_TAG = 'G-5YW034BYRD';
+// Shown to search engines in sitemap.xml. Change it when page content changes.
+export const LAST_UPDATED = '2026-12-31';
 
 export const PAGES = {
   home: {

@@ -1,7 +1,7 @@
 import { renderToString } from 'react-dom/server';
 import { StaticRouter } from 'react-router';
 
-export { PAGES, SITE_URL } from './routes.js';
+export { GOOGLE_TAG, LAST_UPDATED, PAGES, SITE_URL } from './routes.js';
 export { NOT_FOUND, canonical, shareImage, structuredData } from './lib/seo.js';
 
 const files = import.meta.glob('./pages/*.jsx', { eager: true });
