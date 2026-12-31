@@ -50,7 +50,7 @@ export default class Work extends SitePage {
                   fontFamily: 'Newsreader, Georgia, serif',
                   fontWeight: '400',
                   margin: '0',
-                  fontSize: 'clamp(44px, 5.5vw, 78px)',
+                  fontSize: 'var(--heading)',
                   lineHeight: '1',
                   letterSpacing: '-0.03em',
                   textWrap: 'balance',
@@ -63,7 +63,7 @@ export default class Work extends SitePage {
                 style={{
                   margin: '26px 0 0',
                   maxWidth: '440px',
-                  fontSize: 'clamp(18px, 1.5vw, 20px)',
+                  fontSize: 'var(--body)',
                   lineHeight: '1.5',
                 }}
               >
@@ -92,7 +92,7 @@ export default class Work extends SitePage {
                 letterSpacing: '-0.02em',
                 margin: '0',
                 maxWidth: '1100px',
-                fontSize: 'clamp(36px, 4.7vw, 64px)',
+                fontSize: 'var(--heading)',
                 lineHeight: '1.04',
                 color: '#171413',
                 textWrap: 'balance',
@@ -127,7 +127,7 @@ export default class Work extends SitePage {
                       letterSpacing: '-0.02em',
                       margin: '0',
                       display: 'block',
-                      fontSize: 'clamp(30px, 2.7vw, 38px)',
+                      fontSize: 'var(--subheading)',
                       lineHeight: '1.1',
                     }}
                   >
@@ -137,7 +137,7 @@ export default class Work extends SitePage {
                     style={{
                       display: 'block',
                       marginTop: '12px',
-                      fontSize: '18px',
+                      fontSize: 'var(--body)',
                       lineHeight: '1.4',
                       color: '#3B3634',
                     }}
@@ -149,7 +149,7 @@ export default class Work extends SitePage {
                       display: 'block',
                       marginTop: '18px',
                       maxWidth: '250px',
-                      fontSize: '17px',
+                      fontSize: 'var(--body)',
                       lineHeight: '1.5',
                       fontWeight: '600',
                       color: '#171413',
@@ -176,7 +176,7 @@ export default class Work extends SitePage {
                       letterSpacing: '-0.02em',
                       margin: '0',
                       display: 'block',
-                      fontSize: 'clamp(30px, 2.7vw, 38px)',
+                      fontSize: 'var(--subheading)',
                       lineHeight: '1.1',
                     }}
                   >
@@ -186,7 +186,7 @@ export default class Work extends SitePage {
                     style={{
                       display: 'block',
                       marginTop: '12px',
-                      fontSize: '18px',
+                      fontSize: 'var(--body)',
                       lineHeight: '1.4',
                       color: '#3B3634',
                     }}
@@ -198,7 +198,7 @@ export default class Work extends SitePage {
                       display: 'block',
                       marginTop: '18px',
                       maxWidth: '250px',
-                      fontSize: '17px',
+                      fontSize: 'var(--body)',
                       lineHeight: '1.5',
                       fontWeight: '600',
                       color: '#171413',
@@ -225,7 +225,7 @@ export default class Work extends SitePage {
                       letterSpacing: '-0.02em',
                       margin: '0',
                       display: 'block',
-                      fontSize: 'clamp(30px, 2.7vw, 38px)',
+                      fontSize: 'var(--subheading)',
                       lineHeight: '1.1',
                     }}
                   >
@@ -235,7 +235,7 @@ export default class Work extends SitePage {
                     style={{
                       display: 'block',
                       marginTop: '12px',
-                      fontSize: '18px',
+                      fontSize: 'var(--body)',
                       lineHeight: '1.4',
                       color: '#3B3634',
                     }}
@@ -247,7 +247,7 @@ export default class Work extends SitePage {
                       display: 'block',
                       marginTop: '18px',
                       maxWidth: '250px',
-                      fontSize: '17px',
+                      fontSize: 'var(--body)',
                       lineHeight: '1.5',
                       fontWeight: '600',
                       color: '#171413',
@@ -274,7 +274,7 @@ export default class Work extends SitePage {
                       letterSpacing: '-0.02em',
                       margin: '0',
                       display: 'block',
-                      fontSize: 'clamp(30px, 2.7vw, 38px)',
+                      fontSize: 'var(--subheading)',
                       lineHeight: '1.1',
                     }}
                   >
@@ -284,7 +284,7 @@ export default class Work extends SitePage {
                     style={{
                       display: 'block',
                       marginTop: '12px',
-                      fontSize: '18px',
+                      fontSize: 'var(--body)',
                       lineHeight: '1.4',
                       color: '#3B3634',
                     }}
@@ -296,7 +296,7 @@ export default class Work extends SitePage {
                       display: 'block',
                       marginTop: '18px',
                       maxWidth: '250px',
-                      fontSize: '17px',
+                      fontSize: 'var(--body)',
                       lineHeight: '1.5',
                       fontWeight: '600',
                       color: '#171413',
@@ -329,7 +329,7 @@ export default class Work extends SitePage {
                     fontWeight: '400',
                     letterSpacing: '-0.02em',
                     margin: '0',
-                    fontSize: 'clamp(30px, 2.7vw, 38px)',
+                    fontSize: 'var(--subheading)',
                     lineHeight: '1.1',
                     color: '#C9151E',
                   }}
@@ -343,7 +343,7 @@ export default class Work extends SitePage {
                     letterSpacing: '-0.02em',
                     margin: '0',
                     maxWidth: '900px',
-                    fontSize: 'clamp(36px, 4.3vw, 60px)',
+                    fontSize: 'var(--heading)',
                     lineHeight: '1.04',
                     color: '#171413',
                     textWrap: 'balance',
@@ -381,7 +381,7 @@ export default class Work extends SitePage {
                     fontFamily: 'Newsreader, Georgia, serif',
                     fontWeight: '400',
                     margin: '0',
-                    fontSize: 'clamp(84px, 9.6vw, 138px)',
+                    fontSize: 'var(--heading)',
                     lineHeight: '.9',
                     letterSpacing: '-0.045em',
                     whiteSpace: 'nowrap',
@@ -394,7 +394,7 @@ export default class Work extends SitePage {
                   style={{
                     margin: '10px 0 0',
                     maxWidth: '300px',
-                    fontSize: '20px',
+                    fontSize: 'var(--body)',
                     lineHeight: '1.4',
                     color: '#171413',
                   }}
@@ -416,14 +416,21 @@ export default class Work extends SitePage {
                         fontWeight: '400',
                         letterSpacing: '-0.02em',
                         margin: '0',
-                        fontSize: '42px',
+                        fontSize: 'var(--subheading)',
                         lineHeight: '1',
                         color: '#171413',
                       }}
                     >
                       60%
                     </p>
-                    <p style={{ margin: '8px 0 0', fontSize: '17px', lineHeight: '1.4', color: '#3B3634' }}>
+                    <p
+                      style={{
+                        margin: '8px 0 0',
+                        fontSize: 'var(--body)',
+                        lineHeight: '1.4',
+                        color: '#3B3634',
+                      }}
+                    >
                       more qualified admission enquiries
                     </p>
                   </div>
@@ -441,14 +448,21 @@ export default class Work extends SitePage {
                         fontWeight: '400',
                         letterSpacing: '-0.02em',
                         margin: '0',
-                        fontSize: '42px',
+                        fontSize: 'var(--subheading)',
                         lineHeight: '1',
                         color: '#171413',
                       }}
                     >
                       220%
                     </p>
-                    <p style={{ margin: '8px 0 0', fontSize: '17px', lineHeight: '1.4', color: '#3B3634' }}>
+                    <p
+                      style={{
+                        margin: '8px 0 0',
+                        fontSize: 'var(--body)',
+                        lineHeight: '1.4',
+                        color: '#3B3634',
+                      }}
+                    >
                       increase in online conversions from organic search
                     </p>
                   </div>
@@ -462,14 +476,21 @@ export default class Work extends SitePage {
                       fontWeight: '400',
                       letterSpacing: '-0.02em',
                       margin: '0',
-                      fontSize: '28px',
+                      fontSize: 'var(--subheading)',
                       lineHeight: '1.12',
                       color: '#171413',
                     }}
                   >
                     The situation
                   </h3>
-                  <p style={{ margin: '10px 0 0', fontSize: '18px', lineHeight: '1.55', color: '#3B3634' }}>
+                  <p
+                    style={{
+                      margin: '10px 0 0',
+                      fontSize: 'var(--body)',
+                      lineHeight: '1.55',
+                      color: '#3B3634',
+                    }}
+                  >
                     Kairos offers the Cambridge and CBSE curricula. Even so, enrolment had stalled. Few
                     parents could find the school online, and earlier digital marketing was not bringing in
                     qualified enquiries.
@@ -482,7 +503,7 @@ export default class Work extends SitePage {
                       fontWeight: '400',
                       letterSpacing: '-0.02em',
                       margin: '0',
-                      fontSize: '28px',
+                      fontSize: 'var(--subheading)',
                       lineHeight: '1.12',
                       color: '#171413',
                     }}
@@ -491,7 +512,12 @@ export default class Work extends SitePage {
                   </h3>
                   <ol style={{ listStyle: 'none', margin: '12px 0 0', padding: '0' }}>
                     <li
-                      style={{ padding: '0 0 11px', fontSize: '18px', lineHeight: '1.45', color: '#3B3634' }}
+                      style={{
+                        padding: '0 0 11px',
+                        fontSize: 'var(--body)',
+                        lineHeight: '1.45',
+                        color: '#3B3634',
+                      }}
                     >
                       Rebuilt the school’s search visibility from the ground up
                     </li>
@@ -499,7 +525,7 @@ export default class Work extends SitePage {
                       style={{
                         padding: '11px 0 11px',
                         borderTop: '1px solid #BDB8B4',
-                        fontSize: '18px',
+                        fontSize: 'var(--body)',
                         lineHeight: '1.45',
                         color: '#3B3634',
                       }}
@@ -510,7 +536,7 @@ export default class Work extends SitePage {
                       style={{
                         padding: '11px 0 11px',
                         borderTop: '1px solid #BDB8B4',
-                        fontSize: '18px',
+                        fontSize: 'var(--body)',
                         lineHeight: '1.45',
                         color: '#3B3634',
                       }}
@@ -526,14 +552,21 @@ export default class Work extends SitePage {
                       fontWeight: '400',
                       letterSpacing: '-0.02em',
                       margin: '0',
-                      fontSize: '28px',
+                      fontSize: 'var(--subheading)',
                       lineHeight: '1.12',
                       color: '#171413',
                     }}
                   >
                     The keystone
                   </h3>
-                  <p style={{ margin: '10px 0 0', fontSize: '18px', lineHeight: '1.55', color: '#3B3634' }}>
+                  <p
+                    style={{
+                      margin: '10px 0 0',
+                      fontSize: 'var(--body)',
+                      lineHeight: '1.55',
+                      color: '#3B3634',
+                    }}
+                  >
                     Being visible while parents are still choosing. A strong school cannot be shortlisted by a
                     family that never comes across it.
                   </p>
@@ -547,7 +580,7 @@ export default class Work extends SitePage {
                     alignSelf: 'start',
                     borderTop: '1px solid #171413',
                     paddingTop: '16px',
-                    fontSize: 'clamp(25px, 2vw, 28px)',
+                    fontSize: 'var(--subheading)',
                     lineHeight: '1.22',
                     color: '#171413',
                   }}
@@ -558,7 +591,7 @@ export default class Work extends SitePage {
               </div>
             </div>
             <div style={{ marginTop: 'clamp(48px, 4.4vw, 64px)' }}>
-              <p style={{ margin: '0 0 14px', fontSize: '17px', fontWeight: '600', color: '#3B3634' }}>
+              <p style={{ margin: '0 0 14px', fontSize: 'var(--body)', fontWeight: '600', color: '#3B3634' }}>
                 Also in education
               </p>
               <ul className="br" style={{ listStyle: 'none', margin: '0', padding: '0' }}>
@@ -706,7 +739,7 @@ export default class Work extends SitePage {
                     fontWeight: '400',
                     letterSpacing: '-0.02em',
                     margin: '0',
-                    fontSize: 'clamp(30px, 2.7vw, 38px)',
+                    fontSize: 'var(--subheading)',
                     lineHeight: '1.1',
                     color: '#C9151E',
                   }}
@@ -720,7 +753,7 @@ export default class Work extends SitePage {
                     letterSpacing: '-0.02em',
                     margin: '0',
                     maxWidth: '900px',
-                    fontSize: 'clamp(36px, 4.3vw, 60px)',
+                    fontSize: 'var(--heading)',
                     lineHeight: '1.04',
                     color: '#171413',
                     textWrap: 'balance',
@@ -753,7 +786,7 @@ export default class Work extends SitePage {
             </div>
             <div className="st">
               <div>
-                <h3 style={{ margin: '0', fontSize: '20px', fontWeight: '400', color: '#171413' }}>
+                <h3 style={{ margin: '0', fontSize: 'var(--body)', fontWeight: '400', color: '#171413' }}>
                   Digital revenue
                 </h3>
                 <div style={{ marginTop: '20px' }}>
@@ -765,13 +798,13 @@ export default class Work extends SitePage {
                       gap: '16px',
                     }}
                   >
-                    <span style={{ fontSize: '18px', color: '#3B3634' }}>Before</span>
+                    <span style={{ fontSize: 'var(--body)', color: '#3B3634' }}>Before</span>
                     <span
                       style={{
                         fontFamily: 'Newsreader, Georgia, serif',
                         fontWeight: '400',
                         margin: '0',
-                        fontSize: '42px',
+                        fontSize: 'var(--subheading)',
                         lineHeight: '.95',
                         letterSpacing: '-0.03em',
                         whiteSpace: 'nowrap',
@@ -794,13 +827,13 @@ export default class Work extends SitePage {
                       gap: '16px',
                     }}
                   >
-                    <span style={{ fontSize: '18px', color: '#3B3634' }}>After</span>
+                    <span style={{ fontSize: 'var(--body)', color: '#3B3634' }}>After</span>
                     <span
                       style={{
                         fontFamily: 'Newsreader, Georgia, serif',
                         fontWeight: '400',
                         margin: '0',
-                        fontSize: 'clamp(64px, 6vw, 86px)',
+                        fontSize: 'var(--heading)',
                         lineHeight: '.95',
                         letterSpacing: '-0.03em',
                         whiteSpace: 'nowrap',
@@ -829,14 +862,21 @@ export default class Work extends SitePage {
                         fontWeight: '400',
                         letterSpacing: '-0.02em',
                         margin: '0',
-                        fontSize: '42px',
+                        fontSize: 'var(--subheading)',
                         lineHeight: '1',
                         color: '#171413',
                       }}
                     >
                       65
                     </p>
-                    <p style={{ margin: '8px 0 0', fontSize: '17px', lineHeight: '1.4', color: '#3B3634' }}>
+                    <p
+                      style={{
+                        margin: '8px 0 0',
+                        fontSize: 'var(--body)',
+                        lineHeight: '1.4',
+                        color: '#3B3634',
+                      }}
+                    >
                       search terms on the first two pages of results
                     </p>
                   </div>
@@ -854,14 +894,21 @@ export default class Work extends SitePage {
                         fontWeight: '400',
                         letterSpacing: '-0.02em',
                         margin: '0',
-                        fontSize: '42px',
+                        fontSize: 'var(--subheading)',
                         lineHeight: '1',
                         color: '#171413',
                       }}
                     >
                       21%
                     </p>
-                    <p style={{ margin: '8px 0 0', fontSize: '17px', lineHeight: '1.4', color: '#3B3634' }}>
+                    <p
+                      style={{
+                        margin: '8px 0 0',
+                        fontSize: 'var(--body)',
+                        lineHeight: '1.4',
+                        color: '#3B3634',
+                      }}
+                    >
                       more email subscribers
                     </p>
                   </div>
@@ -875,14 +922,21 @@ export default class Work extends SitePage {
                       fontWeight: '400',
                       letterSpacing: '-0.02em',
                       margin: '0',
-                      fontSize: '28px',
+                      fontSize: 'var(--subheading)',
                       lineHeight: '1.12',
                       color: '#171413',
                     }}
                   >
                     The situation
                   </h3>
-                  <p style={{ margin: '10px 0 0', fontSize: '18px', lineHeight: '1.55', color: '#3B3634' }}>
+                  <p
+                    style={{
+                      margin: '10px 0 0',
+                      fontSize: 'var(--body)',
+                      lineHeight: '1.55',
+                      color: '#3B3634',
+                    }}
+                  >
                     Omega was already well known. But competition online was rising, and the hospital needed a
                     wider reach to bring in more patient enquiries.
                   </p>
@@ -894,7 +948,7 @@ export default class Work extends SitePage {
                       fontWeight: '400',
                       letterSpacing: '-0.02em',
                       margin: '0',
-                      fontSize: '28px',
+                      fontSize: 'var(--subheading)',
                       lineHeight: '1.12',
                       color: '#171413',
                     }}
@@ -903,7 +957,12 @@ export default class Work extends SitePage {
                   </h3>
                   <ol style={{ listStyle: 'none', margin: '12px 0 0', padding: '0' }}>
                     <li
-                      style={{ padding: '0 0 11px', fontSize: '18px', lineHeight: '1.45', color: '#3B3634' }}
+                      style={{
+                        padding: '0 0 11px',
+                        fontSize: 'var(--body)',
+                        lineHeight: '1.45',
+                        color: '#3B3634',
+                      }}
                     >
                       Audited the hospital’s existing marketing
                     </li>
@@ -911,7 +970,7 @@ export default class Work extends SitePage {
                       style={{
                         padding: '11px 0 11px',
                         borderTop: '1px solid #BDB8B4',
-                        fontSize: '18px',
+                        fontSize: 'var(--body)',
                         lineHeight: '1.45',
                         color: '#3B3634',
                       }}
@@ -922,7 +981,7 @@ export default class Work extends SitePage {
                       style={{
                         padding: '11px 0 11px',
                         borderTop: '1px solid #BDB8B4',
-                        fontSize: '18px',
+                        fontSize: 'var(--body)',
                         lineHeight: '1.45',
                         color: '#3B3634',
                       }}
@@ -933,7 +992,7 @@ export default class Work extends SitePage {
                       style={{
                         padding: '11px 0 11px',
                         borderTop: '1px solid #BDB8B4',
-                        fontSize: '18px',
+                        fontSize: 'var(--body)',
                         lineHeight: '1.45',
                         color: '#3B3634',
                       }}
@@ -949,14 +1008,21 @@ export default class Work extends SitePage {
                       fontWeight: '400',
                       letterSpacing: '-0.02em',
                       margin: '0',
-                      fontSize: '28px',
+                      fontSize: 'var(--subheading)',
                       lineHeight: '1.12',
                       color: '#171413',
                     }}
                   >
                     The keystone
                   </h3>
-                  <p style={{ margin: '10px 0 0', fontSize: '18px', lineHeight: '1.55', color: '#3B3634' }}>
+                  <p
+                    style={{
+                      margin: '10px 0 0',
+                      fontSize: 'var(--body)',
+                      lineHeight: '1.55',
+                      color: '#3B3634',
+                    }}
+                  >
                     Carrying an established reputation into search. The name was trusted. It now had to appear
                     when a patient went looking for care.
                   </p>
@@ -970,7 +1036,7 @@ export default class Work extends SitePage {
                     alignSelf: 'start',
                     borderTop: '1px solid #171413',
                     paddingTop: '16px',
-                    fontSize: 'clamp(25px, 2vw, 28px)',
+                    fontSize: 'var(--subheading)',
                     lineHeight: '1.22',
                     color: '#171413',
                   }}
@@ -980,7 +1046,7 @@ export default class Work extends SitePage {
               </div>
             </div>
             <div style={{ marginTop: 'clamp(48px, 4.4vw, 64px)' }}>
-              <p style={{ margin: '0 0 14px', fontSize: '17px', fontWeight: '600', color: '#3B3634' }}>
+              <p style={{ margin: '0 0 14px', fontSize: 'var(--body)', fontWeight: '600', color: '#3B3634' }}>
                 Also in healthcare
               </p>
               <ul className="br" style={{ listStyle: 'none', margin: '0', padding: '0' }}>
@@ -1128,7 +1194,7 @@ export default class Work extends SitePage {
                     fontWeight: '400',
                     letterSpacing: '-0.02em',
                     margin: '0',
-                    fontSize: 'clamp(30px, 2.7vw, 38px)',
+                    fontSize: 'var(--subheading)',
                     lineHeight: '1.1',
                     color: '#C9151E',
                   }}
@@ -1142,7 +1208,7 @@ export default class Work extends SitePage {
                     letterSpacing: '-0.02em',
                     margin: '0',
                     maxWidth: '900px',
-                    fontSize: 'clamp(36px, 4.3vw, 60px)',
+                    fontSize: 'var(--heading)',
                     lineHeight: '1.04',
                     color: '#171413',
                     textWrap: 'balance',
@@ -1171,7 +1237,9 @@ export default class Work extends SitePage {
                   alt=""
                   style={{ display: 'block', width: '60px', height: '58px' }}
                 />
-                <span style={{ fontSize: '18px', fontWeight: '600', lineHeight: '1.15', color: '#171413' }}>
+                <span
+                  style={{ fontSize: 'var(--body)', fontWeight: '600', lineHeight: '1.15', color: '#171413' }}
+                >
                   Ridhira
                   <br />
                   Zen
@@ -1185,7 +1253,7 @@ export default class Work extends SitePage {
                     fontFamily: 'Newsreader, Georgia, serif',
                     fontWeight: '400',
                     margin: '0',
-                    fontSize: 'clamp(84px, 9.6vw, 138px)',
+                    fontSize: 'var(--heading)',
                     lineHeight: '.9',
                     letterSpacing: '-0.045em',
                     whiteSpace: 'nowrap',
@@ -1198,7 +1266,7 @@ export default class Work extends SitePage {
                   style={{
                     margin: '10px 0 0',
                     maxWidth: '300px',
-                    fontSize: '20px',
+                    fontSize: 'var(--body)',
                     lineHeight: '1.4',
                     color: '#171413',
                   }}
@@ -1214,14 +1282,21 @@ export default class Work extends SitePage {
                       fontWeight: '400',
                       letterSpacing: '-0.02em',
                       margin: '0',
-                      fontSize: '28px',
+                      fontSize: 'var(--subheading)',
                       lineHeight: '1.12',
                       color: '#171413',
                     }}
                   >
                     The situation
                   </h3>
-                  <p style={{ margin: '10px 0 0', fontSize: '18px', lineHeight: '1.55', color: '#3B3634' }}>
+                  <p
+                    style={{
+                      margin: '10px 0 0',
+                      fontSize: 'var(--body)',
+                      lineHeight: '1.55',
+                      color: '#3B3634',
+                    }}
+                  >
                     Ridhira Zen offers wellness-led luxury property. Its website drew little traffic and was
                     not set up to turn visitors into enquiries.
                   </p>
@@ -1233,7 +1308,7 @@ export default class Work extends SitePage {
                       fontWeight: '400',
                       letterSpacing: '-0.02em',
                       margin: '0',
-                      fontSize: '28px',
+                      fontSize: 'var(--subheading)',
                       lineHeight: '1.12',
                       color: '#171413',
                     }}
@@ -1242,7 +1317,12 @@ export default class Work extends SitePage {
                   </h3>
                   <ol style={{ listStyle: 'none', margin: '12px 0 0', padding: '0' }}>
                     <li
-                      style={{ padding: '0 0 11px', fontSize: '18px', lineHeight: '1.45', color: '#3B3634' }}
+                      style={{
+                        padding: '0 0 11px',
+                        fontSize: 'var(--body)',
+                        lineHeight: '1.45',
+                        color: '#3B3634',
+                      }}
                     >
                       Researched the words buyers use when they search
                     </li>
@@ -1250,7 +1330,7 @@ export default class Work extends SitePage {
                       style={{
                         padding: '11px 0 11px',
                         borderTop: '1px solid #BDB8B4',
-                        fontSize: '18px',
+                        fontSize: 'var(--body)',
                         lineHeight: '1.45',
                         color: '#3B3634',
                       }}
@@ -1261,7 +1341,7 @@ export default class Work extends SitePage {
                       style={{
                         padding: '11px 0 11px',
                         borderTop: '1px solid #BDB8B4',
-                        fontSize: '18px',
+                        fontSize: 'var(--body)',
                         lineHeight: '1.45',
                         color: '#3B3634',
                       }}
@@ -1277,14 +1357,21 @@ export default class Work extends SitePage {
                       fontWeight: '400',
                       letterSpacing: '-0.02em',
                       margin: '0',
-                      fontSize: '28px',
+                      fontSize: 'var(--subheading)',
                       lineHeight: '1.12',
                       color: '#171413',
                     }}
                   >
                     The keystone
                   </h3>
-                  <p style={{ margin: '10px 0 0', fontSize: '18px', lineHeight: '1.55', color: '#3B3634' }}>
+                  <p
+                    style={{
+                      margin: '10px 0 0',
+                      fontSize: 'var(--body)',
+                      lineHeight: '1.55',
+                      color: '#3B3634',
+                    }}
+                  >
                     The website. Until it could be found and could capture an enquiry, money spent on
                     promotion had nowhere to land.
                   </p>
@@ -1298,7 +1385,7 @@ export default class Work extends SitePage {
                     alignSelf: 'start',
                     borderTop: '1px solid #171413',
                     paddingTop: '16px',
-                    fontSize: 'clamp(25px, 2vw, 28px)',
+                    fontSize: 'var(--subheading)',
                     lineHeight: '1.22',
                     color: '#171413',
                   }}
@@ -1308,7 +1395,7 @@ export default class Work extends SitePage {
               </div>
             </div>
             <div style={{ marginTop: 'clamp(48px, 4.4vw, 64px)' }}>
-              <p style={{ margin: '0 0 14px', fontSize: '17px', fontWeight: '600', color: '#3B3634' }}>
+              <p style={{ margin: '0 0 14px', fontSize: 'var(--body)', fontWeight: '600', color: '#3B3634' }}>
                 Also in real estate
               </p>
               <ul className="br" style={{ listStyle: 'none', margin: '0', padding: '0' }}>
@@ -1456,7 +1543,7 @@ export default class Work extends SitePage {
                     fontWeight: '400',
                     letterSpacing: '-0.02em',
                     margin: '0',
-                    fontSize: 'clamp(30px, 2.7vw, 38px)',
+                    fontSize: 'var(--subheading)',
                     lineHeight: '1.1',
                     color: '#C9151E',
                   }}
@@ -1470,7 +1557,7 @@ export default class Work extends SitePage {
                     letterSpacing: '-0.02em',
                     margin: '0',
                     maxWidth: '900px',
-                    fontSize: 'clamp(36px, 4.3vw, 60px)',
+                    fontSize: 'var(--heading)',
                     lineHeight: '1.04',
                     color: '#171413',
                     textWrap: 'balance',
@@ -1508,7 +1595,7 @@ export default class Work extends SitePage {
                     fontFamily: 'Newsreader, Georgia, serif',
                     fontWeight: '400',
                     margin: '0',
-                    fontSize: 'clamp(84px, 9.6vw, 138px)',
+                    fontSize: 'var(--heading)',
                     lineHeight: '.9',
                     letterSpacing: '-0.045em',
                     whiteSpace: 'nowrap',
@@ -1521,7 +1608,7 @@ export default class Work extends SitePage {
                   style={{
                     margin: '10px 0 0',
                     maxWidth: '300px',
-                    fontSize: '20px',
+                    fontSize: 'var(--body)',
                     lineHeight: '1.4',
                     color: '#171413',
                   }}
@@ -1543,14 +1630,21 @@ export default class Work extends SitePage {
                         fontWeight: '400',
                         letterSpacing: '-0.02em',
                         margin: '0',
-                        fontSize: '42px',
+                        fontSize: 'var(--subheading)',
                         lineHeight: '1',
                         color: '#171413',
                       }}
                     >
                       58%
                     </p>
-                    <p style={{ margin: '8px 0 0', fontSize: '17px', lineHeight: '1.4', color: '#3B3634' }}>
+                    <p
+                      style={{
+                        margin: '8px 0 0',
+                        fontSize: 'var(--body)',
+                        lineHeight: '1.4',
+                        color: '#3B3634',
+                      }}
+                    >
                       more referral traffic
                     </p>
                   </div>
@@ -1564,14 +1658,21 @@ export default class Work extends SitePage {
                       fontWeight: '400',
                       letterSpacing: '-0.02em',
                       margin: '0',
-                      fontSize: '28px',
+                      fontSize: 'var(--subheading)',
                       lineHeight: '1.12',
                       color: '#171413',
                     }}
                   >
                     The situation
                   </h3>
-                  <p style={{ margin: '10px 0 0', fontSize: '18px', lineHeight: '1.55', color: '#3B3634' }}>
+                  <p
+                    style={{
+                      margin: '10px 0 0',
+                      fontSize: 'var(--body)',
+                      lineHeight: '1.55',
+                      color: '#3B3634',
+                    }}
+                  >
                     TruSpice sells traditional homemade pickles and spice powders, and exports them worldwide.
                     It already sold online, but had too little traffic and too few leads to grow.
                   </p>
@@ -1583,7 +1684,7 @@ export default class Work extends SitePage {
                       fontWeight: '400',
                       letterSpacing: '-0.02em',
                       margin: '0',
-                      fontSize: '28px',
+                      fontSize: 'var(--subheading)',
                       lineHeight: '1.12',
                       color: '#171413',
                     }}
@@ -1592,7 +1693,12 @@ export default class Work extends SitePage {
                   </h3>
                   <ol style={{ listStyle: 'none', margin: '12px 0 0', padding: '0' }}>
                     <li
-                      style={{ padding: '0 0 11px', fontSize: '18px', lineHeight: '1.45', color: '#3B3634' }}
+                      style={{
+                        padding: '0 0 11px',
+                        fontSize: 'var(--body)',
+                        lineHeight: '1.45',
+                        color: '#3B3634',
+                      }}
                     >
                       Earned links from other websites to lift search rankings
                     </li>
@@ -1600,7 +1706,7 @@ export default class Work extends SitePage {
                       style={{
                         padding: '11px 0 11px',
                         borderTop: '1px solid #BDB8B4',
-                        fontSize: '18px',
+                        fontSize: 'var(--body)',
                         lineHeight: '1.45',
                         color: '#3B3634',
                       }}
@@ -1611,7 +1717,7 @@ export default class Work extends SitePage {
                       style={{
                         padding: '11px 0 11px',
                         borderTop: '1px solid #BDB8B4',
-                        fontSize: '18px',
+                        fontSize: 'var(--body)',
                         lineHeight: '1.45',
                         color: '#3B3634',
                       }}
@@ -1627,14 +1733,21 @@ export default class Work extends SitePage {
                       fontWeight: '400',
                       letterSpacing: '-0.02em',
                       margin: '0',
-                      fontSize: '28px',
+                      fontSize: 'var(--subheading)',
                       lineHeight: '1.12',
                       color: '#171413',
                     }}
                   >
                     The keystone
                   </h3>
-                  <p style={{ margin: '10px 0 0', fontSize: '18px', lineHeight: '1.55', color: '#3B3634' }}>
+                  <p
+                    style={{
+                      margin: '10px 0 0',
+                      fontSize: 'var(--body)',
+                      lineHeight: '1.55',
+                      color: '#3B3634',
+                    }}
+                  >
                     A steady flow of the right buyers. The product and the store were in place. Demand was the
                     missing block.
                   </p>
@@ -1648,7 +1761,7 @@ export default class Work extends SitePage {
                     alignSelf: 'start',
                     borderTop: '1px solid #171413',
                     paddingTop: '16px',
-                    fontSize: 'clamp(25px, 2vw, 28px)',
+                    fontSize: 'var(--subheading)',
                     lineHeight: '1.22',
                     color: '#171413',
                   }}
@@ -1659,7 +1772,7 @@ export default class Work extends SitePage {
               </div>
             </div>
             <div style={{ marginTop: 'clamp(48px, 4.4vw, 64px)' }}>
-              <p style={{ margin: '0 0 14px', fontSize: '17px', fontWeight: '600', color: '#3B3634' }}>
+              <p style={{ margin: '0 0 14px', fontSize: 'var(--body)', fontWeight: '600', color: '#3B3634' }}>
                 Also in food and beverage
               </p>
               <ul className="br" style={{ listStyle: 'none', margin: '0', padding: '0' }}>
@@ -1805,7 +1918,7 @@ export default class Work extends SitePage {
               letterSpacing: '-0.02em',
               margin: '0',
               maxWidth: '820px',
-              fontSize: 'clamp(36px, 4.7vw, 64px)',
+              fontSize: 'var(--heading)',
               lineHeight: '1.04',
               color: '#171413',
               textWrap: 'balance',
@@ -1834,8 +1947,15 @@ export default class Work extends SitePage {
                 }}
               >
                 <div style={{ minWidth: '0' }}>
-                  <p style={{ margin: '0', fontSize: '17px', color: '#5B5552' }}>Education</p>
-                  <h3 style={{ margin: '4px 0 0', fontSize: '20px', lineHeight: '1.3', fontWeight: '600' }}>
+                  <p style={{ margin: '0', fontSize: 'var(--body)', color: '#5B5552' }}>Education</p>
+                  <h3
+                    style={{
+                      margin: '4px 0 0',
+                      fontSize: 'var(--body)',
+                      lineHeight: '1.3',
+                      fontWeight: '600',
+                    }}
+                  >
                     Pallavi Group of Institutions
                   </h3>
                 </div>
@@ -1852,7 +1972,7 @@ export default class Work extends SitePage {
                   letterSpacing: '-0.02em',
                   margin: '0',
                   marginTop: '28px',
-                  fontSize: 'clamp(56px, 5.6vw, 80px)',
+                  fontSize: 'var(--heading)',
                   lineHeight: '1',
                   color: '#C9151E',
                 }}
@@ -1863,7 +1983,7 @@ export default class Work extends SitePage {
                 style={{
                   margin: '14px 0 0',
                   maxWidth: '270px',
-                  fontSize: '18px',
+                  fontSize: 'var(--body)',
                   lineHeight: '1.45',
                   color: '#3B3634',
                 }}
@@ -1884,8 +2004,15 @@ export default class Work extends SitePage {
                 }}
               >
                 <div style={{ minWidth: '0' }}>
-                  <p style={{ margin: '0', fontSize: '17px', color: '#5B5552' }}>Healthcare</p>
-                  <h3 style={{ margin: '4px 0 0', fontSize: '20px', lineHeight: '1.3', fontWeight: '600' }}>
+                  <p style={{ margin: '0', fontSize: 'var(--body)', color: '#5B5552' }}>Healthcare</p>
+                  <h3
+                    style={{
+                      margin: '4px 0 0',
+                      fontSize: 'var(--body)',
+                      lineHeight: '1.3',
+                      fontWeight: '600',
+                    }}
+                  >
                     Click2Clinic
                   </h3>
                 </div>
@@ -1902,7 +2029,7 @@ export default class Work extends SitePage {
                   letterSpacing: '-0.02em',
                   margin: '0',
                   marginTop: '28px',
-                  fontSize: 'clamp(56px, 5.6vw, 80px)',
+                  fontSize: 'var(--heading)',
                   lineHeight: '1',
                   color: '#C9151E',
                 }}
@@ -1913,7 +2040,7 @@ export default class Work extends SitePage {
                 style={{
                   margin: '14px 0 0',
                   maxWidth: '270px',
-                  fontSize: '18px',
+                  fontSize: 'var(--body)',
                   lineHeight: '1.45',
                   color: '#3B3634',
                 }}
@@ -1934,8 +2061,15 @@ export default class Work extends SitePage {
                 }}
               >
                 <div style={{ minWidth: '0' }}>
-                  <p style={{ margin: '0', fontSize: '17px', color: '#5B5552' }}>Real estate</p>
-                  <h3 style={{ margin: '4px 0 0', fontSize: '20px', lineHeight: '1.3', fontWeight: '600' }}>
+                  <p style={{ margin: '0', fontSize: 'var(--body)', color: '#5B5552' }}>Real estate</p>
+                  <h3
+                    style={{
+                      margin: '4px 0 0',
+                      fontSize: 'var(--body)',
+                      lineHeight: '1.3',
+                      fontWeight: '600',
+                    }}
+                  >
                     Tricolour Properties
                   </h3>
                 </div>
@@ -1952,7 +2086,7 @@ export default class Work extends SitePage {
                   letterSpacing: '-0.02em',
                   margin: '0',
                   marginTop: '28px',
-                  fontSize: 'clamp(56px, 5.6vw, 80px)',
+                  fontSize: 'var(--heading)',
                   lineHeight: '1',
                   color: '#C9151E',
                 }}
@@ -1963,7 +2097,7 @@ export default class Work extends SitePage {
                 style={{
                   margin: '14px 0 0',
                   maxWidth: '270px',
-                  fontSize: '18px',
+                  fontSize: 'var(--body)',
                   lineHeight: '1.45',
                   color: '#3B3634',
                 }}

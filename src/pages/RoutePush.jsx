@@ -506,7 +506,7 @@ export default class RoutePush extends SitePage {
                     borderRadius: '8px',
                     background: '#C9151E',
                     color: '#FFFFFF',
-                    fontSize: '17px',
+                    fontSize: 'var(--body)',
                   }}
                 >
                   rp
@@ -526,8 +526,8 @@ export default class RoutePush extends SitePage {
                   display: 'inline-flex',
                   alignItems: 'center',
                   minHeight: '44px',
-                  fontSize: '16px',
-                  fontWeight: '500',
+                  fontSize: 'var(--body)',
+                  fontWeight: '400',
                   textDecoration: 'none',
                   color: '#FFFFFF',
                 }}
@@ -540,8 +540,8 @@ export default class RoutePush extends SitePage {
                   display: 'inline-flex',
                   alignItems: 'center',
                   minHeight: '44px',
-                  fontSize: '16px',
-                  fontWeight: '500',
+                  fontSize: 'var(--body)',
+                  fontWeight: '400',
                   textDecoration: 'none',
                   color: '#FFFFFF',
                 }}
@@ -554,8 +554,8 @@ export default class RoutePush extends SitePage {
                   display: 'inline-flex',
                   alignItems: 'center',
                   minHeight: '44px',
-                  fontSize: '16px',
-                  fontWeight: '500',
+                  fontSize: 'var(--body)',
+                  fontWeight: '400',
                   textDecoration: 'none',
                   color: '#FFFFFF',
                 }}
@@ -568,8 +568,8 @@ export default class RoutePush extends SitePage {
                   display: 'inline-flex',
                   alignItems: 'center',
                   minHeight: '44px',
-                  fontSize: '16px',
-                  fontWeight: '500',
+                  fontSize: 'var(--body)',
+                  fontWeight: '400',
                   textDecoration: 'none',
                   color: '#FFFFFF',
                 }}
@@ -601,7 +601,7 @@ export default class RoutePush extends SitePage {
                   fontFamily: 'Newsreader, Georgia, serif',
                   fontWeight: '400',
                   margin: '0',
-                  fontSize: 'clamp(46px, 6.6vw, 96px)',
+                  fontSize: 'var(--heading)',
                   lineHeight: '0.98',
                   letterSpacing: '-0.03em',
                   textWrap: 'balance',
@@ -611,7 +611,7 @@ export default class RoutePush extends SitePage {
               </h1>
             </div>
             <div style={{ flex: '1 1 320px', minWidth: '0', margin: '0 0 8px' }}>
-              <p style={{ margin: '0 0 26px', fontSize: '20px', lineHeight: '1.5', color: '#D6D0CD' }}>
+              <p style={{ margin: '0 0 26px', fontSize: 'var(--body)', lineHeight: '1.5', color: '#D6D0CD' }}>
                 AI calling and messaging, with a live dashboard that shows the owner where every lead stands.
                 Set up around the way your business sells.
               </p>
@@ -626,7 +626,7 @@ export default class RoutePush extends SitePage {
                     minHeight: '54px',
                     padding: '0 28px',
                     boxSizing: 'border-box',
-                    fontSize: '17px',
+                    fontSize: 'var(--body)',
                     fontWeight: '600',
                     textDecoration: 'none',
                     background: '#C9151E',
@@ -657,7 +657,7 @@ export default class RoutePush extends SitePage {
                     minHeight: '54px',
                     padding: '0 28px',
                     boxSizing: 'border-box',
-                    fontSize: '17px',
+                    fontSize: 'var(--body)',
                     fontWeight: '600',
                     textDecoration: 'none',
                     background: 'transparent',
@@ -2742,34 +2742,42 @@ export default class RoutePush extends SitePage {
           >
             <ol className="four" style={{ listStyle: 'none', margin: '0', padding: '0' }}>
               <li style={{ borderTop: '1px solid #5A524F', paddingTop: '18px' }}>
-                <h2 style={{ margin: '0', fontSize: '21px', lineHeight: '1.25', fontWeight: '650' }}>
+                <h2 style={{ margin: '0', fontSize: 'var(--body)', lineHeight: '1.25', fontWeight: '600' }}>
                   An enquiry arrives
                 </h2>
-                <p style={{ margin: '8px 0 0', fontSize: '18px', lineHeight: '1.45', color: '#D6D0CD' }}>
+                <p
+                  style={{ margin: '8px 0 0', fontSize: 'var(--body)', lineHeight: '1.45', color: '#D6D0CD' }}
+                >
                   From your website, an ad, WhatsApp or a missed call.
                 </p>
               </li>
               <li style={{ borderTop: '1px solid #5A524F', paddingTop: '18px' }}>
-                <h2 style={{ margin: '0', fontSize: '21px', lineHeight: '1.25', fontWeight: '650' }}>
+                <h2 style={{ margin: '0', fontSize: 'var(--body)', lineHeight: '1.25', fontWeight: '600' }}>
                   Route Push calls
                 </h2>
-                <p style={{ margin: '8px 0 0', fontSize: '18px', lineHeight: '1.45', color: '#D6D0CD' }}>
+                <p
+                  style={{ margin: '8px 0 0', fontSize: 'var(--body)', lineHeight: '1.45', color: '#D6D0CD' }}
+                >
                   It speaks naturally, answers questions and finds out what the person needs.
                 </p>
               </li>
               <li style={{ borderTop: '1px solid #FF7B76', paddingTop: '18px' }}>
-                <h2 style={{ margin: '0', fontSize: '21px', lineHeight: '1.25', fontWeight: '650' }}>
+                <h2 style={{ margin: '0', fontSize: 'var(--body)', lineHeight: '1.25', fontWeight: '600' }}>
                   Details and quotation go out
                 </h2>
-                <p style={{ margin: '8px 0 0', fontSize: '18px', lineHeight: '1.45', color: '#D6D0CD' }}>
+                <p
+                  style={{ margin: '8px 0 0', fontSize: 'var(--body)', lineHeight: '1.45', color: '#D6D0CD' }}
+                >
                   Sent on WhatsApp, SMS or email, while interest is high.
                 </p>
               </li>
               <li style={{ borderTop: '1px solid #5A524F', paddingTop: '18px' }}>
-                <h2 style={{ margin: '0', fontSize: '21px', lineHeight: '1.25', fontWeight: '650' }}>
+                <h2 style={{ margin: '0', fontSize: 'var(--body)', lineHeight: '1.25', fontWeight: '600' }}>
                   You see everything
                 </h2>
-                <p style={{ margin: '8px 0 0', fontSize: '18px', lineHeight: '1.45', color: '#D6D0CD' }}>
+                <p
+                  style={{ margin: '8px 0 0', fontSize: 'var(--body)', lineHeight: '1.45', color: '#D6D0CD' }}
+                >
                   Every call, message and recording lands on one screen.
                 </p>
               </li>
@@ -2797,7 +2805,7 @@ export default class RoutePush extends SitePage {
                   margin: '0',
                   flex: '1.7 1 480px',
                   minWidth: '0',
-                  fontSize: 'clamp(36px, 4.7vw, 64px)',
+                  fontSize: 'var(--heading)',
                   lineHeight: '1.04',
                   textWrap: 'balance',
                 }}
@@ -2809,7 +2817,7 @@ export default class RoutePush extends SitePage {
                   flex: '1 1 320px',
                   minWidth: '0',
                   margin: '0 0 6px',
-                  fontSize: '20px',
+                  fontSize: 'var(--body)',
                   lineHeight: '1.5',
                   color: '#3B3634',
                 }}
@@ -2861,7 +2869,7 @@ export default class RoutePush extends SitePage {
                         borderRadius: '8px',
                         background: '#C9151E',
                         color: '#FFFFFF',
-                        fontSize: '12px',
+                        fontSize: 'var(--body)',
                       }}
                     >
                       rp
@@ -2872,24 +2880,34 @@ export default class RoutePush extends SitePage {
                   </span>
                 </div>
                 <ul style={{ listStyle: 'none', margin: '0', padding: '0' }}>
-                  <li style={{ padding: '10px 12px', fontSize: '16px', color: '#D6D0CD' }}>Dashboard</li>
+                  <li style={{ padding: '10px 12px', fontSize: 'var(--body)', color: '#D6D0CD' }}>
+                    Dashboard
+                  </li>
                   <li
                     style={{
                       padding: '10px 12px',
-                      fontSize: '16px',
+                      fontSize: 'var(--body)',
                       background: '#C9151E',
                       color: '#FFFFFF',
-                      fontWeight: '700',
+                      fontWeight: '600',
                     }}
                   >
                     Leads
                   </li>
-                  <li style={{ padding: '10px 12px', fontSize: '16px', color: '#D6D0CD' }}>Calls</li>
-                  <li style={{ padding: '10px 12px', fontSize: '16px', color: '#D6D0CD' }}>Messages</li>
-                  <li style={{ padding: '10px 12px', fontSize: '16px', color: '#D6D0CD' }}>Recordings</li>
-                  <li style={{ padding: '10px 12px', fontSize: '16px', color: '#D6D0CD' }}>Campaigns</li>
-                  <li style={{ padding: '10px 12px', fontSize: '16px', color: '#D6D0CD' }}>Voice agents</li>
-                  <li style={{ padding: '10px 12px', fontSize: '16px', color: '#D6D0CD' }}>Reports</li>
+                  <li style={{ padding: '10px 12px', fontSize: 'var(--body)', color: '#D6D0CD' }}>Calls</li>
+                  <li style={{ padding: '10px 12px', fontSize: 'var(--body)', color: '#D6D0CD' }}>
+                    Messages
+                  </li>
+                  <li style={{ padding: '10px 12px', fontSize: 'var(--body)', color: '#D6D0CD' }}>
+                    Recordings
+                  </li>
+                  <li style={{ padding: '10px 12px', fontSize: 'var(--body)', color: '#D6D0CD' }}>
+                    Campaigns
+                  </li>
+                  <li style={{ padding: '10px 12px', fontSize: 'var(--body)', color: '#D6D0CD' }}>
+                    Voice agents
+                  </li>
+                  <li style={{ padding: '10px 12px', fontSize: 'var(--body)', color: '#D6D0CD' }}>Reports</li>
                 </ul>
               </div>
               <div
@@ -2910,8 +2928,17 @@ export default class RoutePush extends SitePage {
                     marginBottom: '16px',
                   }}
                 >
-                  <p style={{ margin: '0', fontSize: '24px', fontWeight: '700' }}>Leads</p>
-                  <p style={{ margin: '0', fontSize: '15px', color: '#55504D' }}>
+                  <p
+                    style={{
+                      margin: '0',
+                      fontSize: 'var(--subheading)',
+                      fontFamily: 'Newsreader, Georgia, serif',
+                      fontWeight: '400',
+                    }}
+                  >
+                    Leads
+                  </p>
+                  <p style={{ margin: '0', fontSize: 'var(--body)', color: '#55504D' }}>
                     Sample data for a property developer
                   </p>
                 </div>
@@ -2938,7 +2965,7 @@ export default class RoutePush extends SitePage {
                             display: 'flex',
                             alignItems: 'center',
                             gap: '9px',
-                            fontSize: '16px',
+                            fontSize: 'var(--body)',
                             fontWeight: '600',
                           }}
                         >
@@ -2958,14 +2985,22 @@ export default class RoutePush extends SitePage {
                           style={{
                             display: 'block',
                             marginTop: '6px',
-                            fontSize: '32px',
-                            fontWeight: '700',
+                            fontSize: 'var(--subheading)',
+                            fontFamily: 'Newsreader, Georgia, serif',
+                            fontWeight: '400',
                             lineHeight: '1.05',
                           }}
                         >
                           {t.count}
                         </span>
-                        <span style={{ display: 'block', marginTop: '4px', fontSize: '15px', color: t.sub }}>
+                        <span
+                          style={{
+                            display: 'block',
+                            marginTop: '4px',
+                            fontSize: 'var(--body)',
+                            color: t.sub,
+                          }}
+                        >
                           {t.note}
                         </span>
                       </button>
@@ -2991,10 +3026,10 @@ export default class RoutePush extends SitePage {
                       marginBottom: '14px',
                     }}
                   >
-                    <h3 style={{ margin: '0', fontSize: '18px', fontWeight: '700' }}>
+                    <h3 style={{ margin: '0', fontSize: 'var(--body)', fontWeight: '600' }}>
                       Movement between stages
                     </h3>
-                    <p style={{ margin: '0', fontSize: '15px', color: '#55504D' }}>212 active leads</p>
+                    <p style={{ margin: '0', fontSize: 'var(--body)', color: '#55504D' }}>212 active leads</p>
                   </div>
                   <ol
                     style={{
@@ -3007,12 +3042,13 @@ export default class RoutePush extends SitePage {
                     }}
                   >
                     <li style={{ flex: '1 1 100px', minWidth: '0' }}>
-                      <p style={{ margin: '0', fontSize: '15px', color: '#55504D' }}>New</p>
+                      <p style={{ margin: '0', fontSize: 'var(--body)', color: '#55504D' }}>New</p>
                       <p
                         style={{
                           margin: '2px 0 8px',
-                          fontSize: '26px',
-                          fontWeight: '700',
+                          fontSize: 'var(--subheading)',
+                          fontFamily: 'Newsreader, Georgia, serif',
+                          fontWeight: '400',
                           lineHeight: '1.1',
                         }}
                       >
@@ -3024,7 +3060,7 @@ export default class RoutePush extends SitePage {
                       <p
                         style={{
                           margin: '7px 0 0',
-                          fontSize: '15px',
+                          fontSize: 'var(--body)',
                           fontWeight: '600',
                           minHeight: '22px',
                           color: '#A81119',
@@ -3032,12 +3068,13 @@ export default class RoutePush extends SitePage {
                       ></p>
                     </li>
                     <li style={{ flex: '1 1 100px', minWidth: '0' }}>
-                      <p style={{ margin: '0', fontSize: '15px', color: '#55504D' }}>Contacted</p>
+                      <p style={{ margin: '0', fontSize: 'var(--body)', color: '#55504D' }}>Contacted</p>
                       <p
                         style={{
                           margin: '2px 0 8px',
-                          fontSize: '26px',
-                          fontWeight: '700',
+                          fontSize: 'var(--subheading)',
+                          fontFamily: 'Newsreader, Georgia, serif',
+                          fontWeight: '400',
                           lineHeight: '1.1',
                         }}
                       >
@@ -3049,7 +3086,7 @@ export default class RoutePush extends SitePage {
                       <p
                         style={{
                           margin: '7px 0 0',
-                          fontSize: '15px',
+                          fontSize: 'var(--body)',
                           fontWeight: '600',
                           minHeight: '22px',
                           color: '#A81119',
@@ -3059,12 +3096,13 @@ export default class RoutePush extends SitePage {
                       </p>
                     </li>
                     <li style={{ flex: '1 1 100px', minWidth: '0' }}>
-                      <p style={{ margin: '0', fontSize: '15px', color: '#55504D' }}>Qualified</p>
+                      <p style={{ margin: '0', fontSize: 'var(--body)', color: '#55504D' }}>Qualified</p>
                       <p
                         style={{
                           margin: '2px 0 8px',
-                          fontSize: '26px',
-                          fontWeight: '700',
+                          fontSize: 'var(--subheading)',
+                          fontFamily: 'Newsreader, Georgia, serif',
+                          fontWeight: '400',
                           lineHeight: '1.1',
                         }}
                       >
@@ -3076,7 +3114,7 @@ export default class RoutePush extends SitePage {
                       <p
                         style={{
                           margin: '7px 0 0',
-                          fontSize: '15px',
+                          fontSize: 'var(--body)',
                           fontWeight: '600',
                           minHeight: '22px',
                           color: '#A81119',
@@ -3086,12 +3124,13 @@ export default class RoutePush extends SitePage {
                       </p>
                     </li>
                     <li style={{ flex: '1 1 100px', minWidth: '0' }}>
-                      <p style={{ margin: '0', fontSize: '15px', color: '#55504D' }}>Site visit</p>
+                      <p style={{ margin: '0', fontSize: 'var(--body)', color: '#55504D' }}>Site visit</p>
                       <p
                         style={{
                           margin: '2px 0 8px',
-                          fontSize: '26px',
-                          fontWeight: '700',
+                          fontSize: 'var(--subheading)',
+                          fontFamily: 'Newsreader, Georgia, serif',
+                          fontWeight: '400',
                           lineHeight: '1.1',
                         }}
                       >
@@ -3103,7 +3142,7 @@ export default class RoutePush extends SitePage {
                       <p
                         style={{
                           margin: '7px 0 0',
-                          fontSize: '15px',
+                          fontSize: 'var(--body)',
                           fontWeight: '600',
                           minHeight: '22px',
                           color: '#A81119',
@@ -3113,12 +3152,13 @@ export default class RoutePush extends SitePage {
                       </p>
                     </li>
                     <li style={{ flex: '1 1 100px', minWidth: '0' }}>
-                      <p style={{ margin: '0', fontSize: '15px', color: '#55504D' }}>Quotation</p>
+                      <p style={{ margin: '0', fontSize: 'var(--body)', color: '#55504D' }}>Quotation</p>
                       <p
                         style={{
                           margin: '2px 0 8px',
-                          fontSize: '26px',
-                          fontWeight: '700',
+                          fontSize: 'var(--subheading)',
+                          fontFamily: 'Newsreader, Georgia, serif',
+                          fontWeight: '400',
                           lineHeight: '1.1',
                         }}
                       >
@@ -3130,7 +3170,7 @@ export default class RoutePush extends SitePage {
                       <p
                         style={{
                           margin: '7px 0 0',
-                          fontSize: '15px',
+                          fontSize: 'var(--body)',
                           fontWeight: '600',
                           minHeight: '22px',
                           color: '#A81119',
@@ -3140,12 +3180,13 @@ export default class RoutePush extends SitePage {
                       </p>
                     </li>
                     <li style={{ flex: '1 1 100px', minWidth: '0' }}>
-                      <p style={{ margin: '0', fontSize: '15px', color: '#55504D' }}>Won</p>
+                      <p style={{ margin: '0', fontSize: 'var(--body)', color: '#55504D' }}>Won</p>
                       <p
                         style={{
                           margin: '2px 0 8px',
-                          fontSize: '26px',
-                          fontWeight: '700',
+                          fontSize: 'var(--subheading)',
+                          fontFamily: 'Newsreader, Georgia, serif',
+                          fontWeight: '400',
                           lineHeight: '1.1',
                         }}
                       >
@@ -3157,7 +3198,7 @@ export default class RoutePush extends SitePage {
                       <p
                         style={{
                           margin: '7px 0 0',
-                          fontSize: '15px',
+                          fontSize: 'var(--body)',
                           fontWeight: '600',
                           minHeight: '22px',
                           color: '#A81119',
@@ -3181,21 +3222,21 @@ export default class RoutePush extends SitePage {
                     gap: '6px 32px',
                   }}
                 >
-                  <h3 style={{ margin: '0', fontSize: '18px', fontWeight: '700' }}>Today</h3>
-                  <p style={{ margin: '0', fontSize: '16px', color: '#3B3634' }}>
-                    <span style={{ fontSize: '22px', fontWeight: '700', color: '#171413' }}>312</span>
+                  <h3 style={{ margin: '0', fontSize: 'var(--body)', fontWeight: '600' }}>Today</h3>
+                  <p style={{ margin: '0', fontSize: 'var(--body)', color: '#3B3634' }}>
+                    <span style={{ fontSize: 'var(--body)', fontWeight: '600', color: '#171413' }}>312</span>
                     {' calls made'}
                   </p>
-                  <p style={{ margin: '0', fontSize: '16px', color: '#3B3634' }}>
-                    <span style={{ fontSize: '22px', fontWeight: '700', color: '#171413' }}>141</span>
+                  <p style={{ margin: '0', fontSize: 'var(--body)', color: '#3B3634' }}>
+                    <span style={{ fontSize: 'var(--body)', fontWeight: '600', color: '#171413' }}>141</span>
                     {' answered'}
                   </p>
-                  <p style={{ margin: '0', fontSize: '16px', color: '#3B3634' }}>
-                    <span style={{ fontSize: '22px', fontWeight: '700', color: '#171413' }}>208</span>
+                  <p style={{ margin: '0', fontSize: 'var(--body)', color: '#3B3634' }}>
+                    <span style={{ fontSize: 'var(--body)', fontWeight: '600', color: '#171413' }}>208</span>
                     {' messages sent'}
                   </p>
-                  <p style={{ margin: '0', fontSize: '16px', color: '#3B3634' }}>
-                    <span style={{ fontSize: '22px', fontWeight: '700', color: '#171413' }}>141</span>
+                  <p style={{ margin: '0', fontSize: 'var(--body)', color: '#3B3634' }}>
+                    <span style={{ fontSize: 'var(--body)', fontWeight: '600', color: '#171413' }}>141</span>
                     {' recordings saved'}
                   </p>
                 </div>
@@ -3214,13 +3255,18 @@ export default class RoutePush extends SitePage {
                           padding: '16px 16px 10px',
                         }}
                       >
-                        <h3 style={{ margin: '0', fontSize: '18px', fontWeight: '700' }}>Lead list</h3>
-                        <p style={{ margin: '0', fontSize: '15px', color: '#55504D' }}>{v.showing}</p>
+                        <h3 style={{ margin: '0', fontSize: 'var(--body)', fontWeight: '600' }}>Lead list</h3>
+                        <p style={{ margin: '0', fontSize: 'var(--body)', color: '#55504D' }}>{v.showing}</p>
                       </div>
                       <div style={{ overflowX: 'auto' }}>
                         <table
                           className="leads"
-                          style={{ width: '100%', minWidth: '480px', fontSize: '16px', lineHeight: '1.35' }}
+                          style={{
+                            width: '100%',
+                            minWidth: '480px',
+                            fontSize: 'var(--body)',
+                            lineHeight: '1.35',
+                          }}
                         >
                           <thead>
                             <tr>
@@ -3230,8 +3276,8 @@ export default class RoutePush extends SitePage {
                                   width: '29%',
                                   padding: '10px 12px',
                                   textAlign: 'left',
-                                  fontSize: '15px',
-                                  fontWeight: '500',
+                                  fontSize: 'var(--body)',
+                                  fontWeight: '400',
                                   color: '#55504D',
                                 }}
                               >
@@ -3243,8 +3289,8 @@ export default class RoutePush extends SitePage {
                                   width: '16%',
                                   padding: '10px 12px',
                                   textAlign: 'left',
-                                  fontSize: '15px',
-                                  fontWeight: '500',
+                                  fontSize: 'var(--body)',
+                                  fontWeight: '400',
                                   color: '#55504D',
                                 }}
                               >
@@ -3256,8 +3302,8 @@ export default class RoutePush extends SitePage {
                                   width: '19%',
                                   padding: '10px 12px',
                                   textAlign: 'left',
-                                  fontSize: '15px',
-                                  fontWeight: '500',
+                                  fontSize: 'var(--body)',
+                                  fontWeight: '400',
                                   color: '#55504D',
                                 }}
                               >
@@ -3269,8 +3315,8 @@ export default class RoutePush extends SitePage {
                                   width: '36%',
                                   padding: '10px 12px',
                                   textAlign: 'left',
-                                  fontSize: '15px',
-                                  fontWeight: '500',
+                                  fontSize: 'var(--body)',
+                                  fontWeight: '400',
                                   color: '#55504D',
                                 }}
                               >
@@ -3305,7 +3351,7 @@ export default class RoutePush extends SitePage {
                                         background: 'transparent',
                                         color: '#171413',
                                         font: 'inherit',
-                                        fontWeight: '700',
+                                        fontWeight: '600',
                                         textAlign: 'left',
                                         textDecoration: 'underline',
                                         textDecorationColor: '#A9A39F',
@@ -3333,8 +3379,8 @@ export default class RoutePush extends SitePage {
                                         border: `1px solid ${r.bd}`,
                                         background: r.bg,
                                         color: r.fg,
-                                        fontSize: '15px',
-                                        fontWeight: '700',
+                                        fontSize: 'var(--body)',
+                                        fontWeight: '600',
                                         lineHeight: '1.3',
                                       }}
                                     >
@@ -3379,8 +3425,8 @@ export default class RoutePush extends SitePage {
                         style={{
                           margin: '0',
                           padding: '16px 16px 12px',
-                          fontSize: '18px',
-                          fontWeight: '700',
+                          fontSize: 'var(--body)',
+                          fontWeight: '600',
                         }}
                       >
                         Call these people now
@@ -3403,14 +3449,14 @@ export default class RoutePush extends SitePage {
                               background: 'transparent',
                               color: '#171413',
                               fontFamily: 'inherit',
-                              fontSize: '16px',
+                              fontSize: 'var(--body)',
                               textAlign: 'left',
                               cursor: 'pointer',
                             }}
                           >
-                            <span style={{ flex: '1 1 130px', fontWeight: '700' }}>{q.name}</span>
+                            <span style={{ flex: '1 1 130px', fontWeight: '600' }}>{q.name}</span>
                             <span style={{ flex: '2 1 160px', color: '#3B3634' }}>{q.why}</span>
-                            <span style={{ flex: 'none', color: '#A81119', fontWeight: '700' }}>
+                            <span style={{ flex: 'none', color: '#A81119', fontWeight: '600' }}>
                               {q.wait}
                               {' waiting'}
                             </span>
@@ -3437,10 +3483,20 @@ export default class RoutePush extends SitePage {
                       }}
                     >
                       <div>
-                        <h3 style={{ margin: '0', fontSize: '25px', lineHeight: '1.15', fontWeight: '700' }}>
+                        <h3
+                          style={{
+                            margin: '0',
+                            fontSize: 'var(--subheading)',
+                            lineHeight: '1.15',
+                            fontFamily: 'Newsreader, Georgia, serif',
+                            fontWeight: '400',
+                          }}
+                        >
                           {v.sel.name}
                         </h3>
-                        <p style={{ margin: '5px 0 0', fontSize: '16px', color: '#55504D' }}>{v.sel.phone}</p>
+                        <p style={{ margin: '5px 0 0', fontSize: 'var(--body)', color: '#55504D' }}>
+                          {v.sel.phone}
+                        </p>
                       </div>
                       <span
                         style={{
@@ -3449,8 +3505,8 @@ export default class RoutePush extends SitePage {
                           border: `1px solid ${v.sel.bd}`,
                           background: v.sel.bg,
                           color: v.sel.fg,
-                          fontSize: '15px',
-                          fontWeight: '700',
+                          fontSize: 'var(--body)',
+                          fontWeight: '600',
                           lineHeight: '1.3',
                         }}
                       >
@@ -3468,8 +3524,8 @@ export default class RoutePush extends SitePage {
                               padding: '0 18px',
                               borderRadius: '0',
                               fontFamily: 'inherit',
-                              fontSize: '16px',
-                              fontWeight: '700',
+                              fontSize: 'var(--body)',
+                              fontWeight: '600',
                               cursor: 'pointer',
                               background: '#C9151E',
                               color: '#FFFFFF',
@@ -3486,8 +3542,8 @@ export default class RoutePush extends SitePage {
                               padding: '0 18px',
                               borderRadius: '0',
                               fontFamily: 'inherit',
-                              fontSize: '16px',
-                              fontWeight: '700',
+                              fontSize: 'var(--body)',
+                              fontWeight: '600',
                               cursor: 'pointer',
                               background: '#FFFFFF',
                               color: '#171413',
@@ -3506,8 +3562,8 @@ export default class RoutePush extends SitePage {
                             margin: '16px 0 0',
                             padding: '11px 14px 12px',
                             border: '1px solid #8C8581',
-                            fontSize: '16px',
-                            fontWeight: '700',
+                            fontSize: 'var(--body)',
+                            fontWeight: '600',
                           }}
                         >
                           On the do-not-call list
@@ -3516,7 +3572,12 @@ export default class RoutePush extends SitePage {
                     )}
                     <p
                       role="status"
-                      style={{ margin: '8px 0 0', fontSize: '15px', lineHeight: '1.4', color: '#A81119' }}
+                      style={{
+                        margin: '8px 0 0',
+                        fontSize: 'var(--body)',
+                        lineHeight: '1.4',
+                        color: '#A81119',
+                      }}
                     >
                       {v.note}
                     </p>
@@ -3524,14 +3585,16 @@ export default class RoutePush extends SitePage {
                       <h4
                         style={{
                           margin: '0 0 10px',
-                          fontSize: '16px',
-                          fontWeight: '700',
+                          fontSize: 'var(--body)',
+                          fontWeight: '600',
                           marginBottom: '4px',
                         }}
                       >
                         AI summary
                       </h4>
-                      <p style={{ margin: '0', fontSize: '17px', lineHeight: '1.45', color: '#3B3634' }}>
+                      <p
+                        style={{ margin: '0', fontSize: 'var(--body)', lineHeight: '1.45', color: '#3B3634' }}
+                      >
                         {v.sel.summary}
                       </p>
                     </div>
@@ -3546,11 +3609,11 @@ export default class RoutePush extends SitePage {
                       {v.sel.facts.map((x, i) => (
                         <Fragment key={i}>
                           <div>
-                            <dt style={{ fontSize: '15px', color: '#55504D' }}>{x.k}</dt>
+                            <dt style={{ fontSize: 'var(--body)', color: '#55504D' }}>{x.k}</dt>
                             <dd
                               style={{
                                 margin: '1px 0 0',
-                                fontSize: '16px',
+                                fontSize: 'var(--body)',
                                 fontWeight: '600',
                                 lineHeight: '1.35',
                               }}
@@ -3562,7 +3625,7 @@ export default class RoutePush extends SitePage {
                       ))}
                     </dl>
                     <div style={{ marginTop: '20px', borderTop: '1px solid #DCD9D5', paddingTop: '16px' }}>
-                      <h4 style={{ margin: '0 0 10px', fontSize: '16px', fontWeight: '700' }}>
+                      <h4 style={{ margin: '0 0 10px', fontSize: 'var(--body)', fontWeight: '600' }}>
                         {'Call recording, '}
                         {v.sel.length}{' '}
                         <span style={{ fontWeight: '400', color: '#55504D' }}>(sample, no sound)</span>
@@ -3631,19 +3694,19 @@ export default class RoutePush extends SitePage {
                                 margin: '0',
                                 padding: '6px 8px',
                                 background: l.bg,
-                                fontSize: '16px',
+                                fontSize: 'var(--body)',
                                 lineHeight: '1.4',
                                 color: '#3B3634',
                               }}
                             >
-                              <span style={{ fontWeight: '700', color: '#171413' }}>{l.who}:</span> {l.text}
+                              <span style={{ fontWeight: '600', color: '#171413' }}>{l.who}:</span> {l.text}
                             </p>
                           </Fragment>
                         ))}
                       </div>
                     </div>
                     <div style={{ marginTop: '16px', borderTop: '1px solid #DCD9D5', paddingTop: '16px' }}>
-                      <h4 style={{ margin: '0 0 10px', fontSize: '16px', fontWeight: '700' }}>
+                      <h4 style={{ margin: '0 0 10px', fontSize: 'var(--body)', fontWeight: '600' }}>
                         Everything that happened
                       </h4>
                       {v.sel.story.map((s, i) => (
@@ -3653,7 +3716,7 @@ export default class RoutePush extends SitePage {
                               display: 'flex',
                               gap: '14px',
                               padding: '5px 0',
-                              fontSize: '16px',
+                              fontSize: 'var(--body)',
                               lineHeight: '1.4',
                             }}
                           >
@@ -3690,7 +3753,7 @@ export default class RoutePush extends SitePage {
                   margin: '0',
                   flex: '1.7 1 480px',
                   minWidth: '0',
-                  fontSize: 'clamp(36px, 4.7vw, 64px)',
+                  fontSize: 'var(--heading)',
                   lineHeight: '1.04',
                   textWrap: 'balance',
                 }}
@@ -3702,7 +3765,7 @@ export default class RoutePush extends SitePage {
                   flex: '1 1 320px',
                   minWidth: '0',
                   margin: '0 0 6px',
-                  fontSize: '20px',
+                  fontSize: 'var(--body)',
                   lineHeight: '1.5',
                   color: '#D6D0CD',
                 }}
@@ -3714,7 +3777,7 @@ export default class RoutePush extends SitePage {
             <div style={{ overflowX: 'auto', marginTop: '44px' }}>
               <table
                 className="spec"
-                style={{ width: '100%', minWidth: '960px', fontSize: '18px', lineHeight: '1.4' }}
+                style={{ width: '100%', minWidth: '960px', fontSize: 'var(--body)', lineHeight: '1.4' }}
               >
                 <thead>
                   <tr>
@@ -3730,7 +3793,7 @@ export default class RoutePush extends SitePage {
                         fontFamily: 'Newsreader, Georgia, serif',
                         fontWeight: '400',
                         letterSpacing: '-0.02em',
-                        fontSize: '33px',
+                        fontSize: 'var(--subheading)',
                         lineHeight: '1.1',
                       }}
                     >
@@ -3745,7 +3808,7 @@ export default class RoutePush extends SitePage {
                         fontFamily: 'Newsreader, Georgia, serif',
                         fontWeight: '400',
                         letterSpacing: '-0.02em',
-                        fontSize: '33px',
+                        fontSize: 'var(--subheading)',
                         lineHeight: '1.1',
                       }}
                     >
@@ -3760,7 +3823,7 @@ export default class RoutePush extends SitePage {
                         fontFamily: 'Newsreader, Georgia, serif',
                         fontWeight: '400',
                         letterSpacing: '-0.02em',
-                        fontSize: '33px',
+                        fontSize: 'var(--subheading)',
                         lineHeight: '1.1',
                       }}
                     >
@@ -3775,7 +3838,7 @@ export default class RoutePush extends SitePage {
                         fontFamily: 'Newsreader, Georgia, serif',
                         fontWeight: '400',
                         letterSpacing: '-0.02em',
-                        fontSize: '33px',
+                        fontSize: 'var(--subheading)',
                         lineHeight: '1.1',
                       }}
                     >
@@ -4071,7 +4134,7 @@ export default class RoutePush extends SitePage {
                 gap: '18px 28px',
               }}
             >
-              <p style={{ margin: '0', fontSize: '18px', color: '#D6D0CD' }}>Also yours to decide</p>
+              <p style={{ margin: '0', fontSize: 'var(--body)', color: '#D6D0CD' }}>Also yours to decide</p>
               <ul
                 style={{
                   listStyle: 'none',
@@ -4086,7 +4149,7 @@ export default class RoutePush extends SitePage {
                   style={{
                     border: '1px solid #A9A39F',
                     padding: '9px 16px 10px',
-                    fontSize: '17px',
+                    fontSize: 'var(--body)',
                     fontWeight: '600',
                   }}
                 >
@@ -4096,7 +4159,7 @@ export default class RoutePush extends SitePage {
                   style={{
                     border: '1px solid #A9A39F',
                     padding: '9px 16px 10px',
-                    fontSize: '17px',
+                    fontSize: 'var(--body)',
                     fontWeight: '600',
                   }}
                 >
@@ -4106,7 +4169,7 @@ export default class RoutePush extends SitePage {
                   style={{
                     border: '1px solid #A9A39F',
                     padding: '9px 16px 10px',
-                    fontSize: '17px',
+                    fontSize: 'var(--body)',
                     fontWeight: '600',
                   }}
                 >
@@ -4116,7 +4179,7 @@ export default class RoutePush extends SitePage {
                   style={{
                     border: '1px solid #A9A39F',
                     padding: '9px 16px 10px',
-                    fontSize: '17px',
+                    fontSize: 'var(--body)',
                     fontWeight: '600',
                   }}
                 >
@@ -4126,7 +4189,7 @@ export default class RoutePush extends SitePage {
                   style={{
                     border: '1px solid #A9A39F',
                     padding: '9px 16px 10px',
-                    fontSize: '17px',
+                    fontSize: 'var(--body)',
                     fontWeight: '600',
                   }}
                 >
@@ -4136,7 +4199,7 @@ export default class RoutePush extends SitePage {
                   style={{
                     border: '1px solid #A9A39F',
                     padding: '9px 16px 10px',
-                    fontSize: '17px',
+                    fontSize: 'var(--body)',
                     fontWeight: '600',
                   }}
                 >
@@ -4146,7 +4209,7 @@ export default class RoutePush extends SitePage {
                   style={{
                     border: '1px solid #A9A39F',
                     padding: '9px 16px 10px',
-                    fontSize: '17px',
+                    fontSize: 'var(--body)',
                     fontWeight: '600',
                   }}
                 >
@@ -4156,7 +4219,7 @@ export default class RoutePush extends SitePage {
                   style={{
                     border: '1px solid #A9A39F',
                     padding: '9px 16px 10px',
-                    fontSize: '17px',
+                    fontSize: 'var(--body)',
                     fontWeight: '600',
                   }}
                 >
@@ -4194,7 +4257,7 @@ export default class RoutePush extends SitePage {
                 letterSpacing: '-0.02em',
                 margin: '0',
                 maxWidth: '720px',
-                fontSize: 'clamp(36px, 4.7vw, 64px)',
+                fontSize: 'var(--heading)',
                 lineHeight: '1.04',
                 textWrap: 'balance',
               }}
@@ -4220,7 +4283,7 @@ export default class RoutePush extends SitePage {
                       background: t.bg,
                       color: t.fg,
                       fontFamily: 'inherit',
-                      fontSize: '17px',
+                      fontSize: 'var(--body)',
                       fontWeight: '600',
                       cursor: 'pointer',
                     }}
@@ -4249,7 +4312,7 @@ export default class RoutePush extends SitePage {
                   marginBottom: '24px',
                 }}
               >
-                <p style={{ margin: '0', fontSize: '16px', lineHeight: '1.4', color: '#D6D0CD' }}>
+                <p style={{ margin: '0', fontSize: 'var(--body)', lineHeight: '1.4', color: '#D6D0CD' }}>
                   Example conversation, not a real recording
                 </p>
                 <div
@@ -4290,10 +4353,12 @@ export default class RoutePush extends SitePage {
                         color: l.fg,
                       }}
                     >
-                      <p style={{ margin: '0', fontSize: '15px', fontWeight: '700', color: l.tag }}>
+                      <p style={{ margin: '0', fontSize: 'var(--body)', fontWeight: '600', color: l.tag }}>
                         {l.who}
                       </p>
-                      <p style={{ margin: '4px 0 0', fontSize: '18px', lineHeight: '1.45' }}>{l.text}</p>
+                      <p style={{ margin: '4px 0 0', fontSize: 'var(--body)', lineHeight: '1.45' }}>
+                        {l.text}
+                      </p>
                     </div>
                   </Fragment>
                 ))}
@@ -4302,7 +4367,7 @@ export default class RoutePush extends SitePage {
             <div
               style={{ background: '#E6E4E1', padding: 'clamp(22px, 2.6vw, 38px)', boxSizing: 'border-box' }}
             >
-              <p style={{ margin: '0 0 24px', fontSize: '16px', lineHeight: '1.4', color: '#3B3634' }}>
+              <p style={{ margin: '0 0 24px', fontSize: 'var(--body)', lineHeight: '1.4', color: '#3B3634' }}>
                 What happens next, without anyone typing
               </p>
               {v.sent.map((m, i) => (
@@ -4315,7 +4380,7 @@ export default class RoutePush extends SitePage {
                       margin: '0',
                       borderTop: '1px solid #A9A39F',
                       padding: '18px 0 20px',
-                      fontSize: 'clamp(25px, 2.1vw, 30px)',
+                      fontSize: 'var(--subheading)',
                       lineHeight: '1.18',
                     }}
                   >
@@ -4348,7 +4413,7 @@ export default class RoutePush extends SitePage {
                 fontFamily: 'Newsreader, Georgia, serif',
                 fontWeight: '400',
                 margin: '0',
-                fontSize: 'clamp(68px, 11vw, 158px)',
+                fontSize: 'var(--heading)',
                 lineHeight: '0.88',
                 letterSpacing: '-0.04em',
                 whiteSpace: 'nowrap',
@@ -4362,7 +4427,7 @@ export default class RoutePush extends SitePage {
                 minWidth: '0',
                 maxWidth: '480px',
                 margin: '0',
-                fontSize: 'clamp(20px, 1.8vw, 24px)',
+                fontSize: 'var(--body)',
                 lineHeight: '1.4',
               }}
             >
@@ -4392,7 +4457,7 @@ export default class RoutePush extends SitePage {
                 letterSpacing: '-0.02em',
                 margin: '0',
                 maxWidth: '460px',
-                fontSize: 'clamp(36px, 4.7vw, 64px)',
+                fontSize: 'var(--heading)',
                 lineHeight: '1.04',
                 textWrap: 'balance',
               }}
@@ -4403,7 +4468,7 @@ export default class RoutePush extends SitePage {
               style={{
                 margin: '24px 0 0',
                 maxWidth: '400px',
-                fontSize: '20px',
+                fontSize: 'var(--body)',
                 lineHeight: '1.5',
                 color: '#3B3634',
               }}
@@ -4428,13 +4493,13 @@ export default class RoutePush extends SitePage {
                   fontWeight: '400',
                   letterSpacing: '-0.02em',
                   margin: '0',
-                  fontSize: 'clamp(26px, 2.3vw, 33px)',
+                  fontSize: 'var(--subheading)',
                   lineHeight: '1.14',
                 }}
               >
                 Nobody picks up
               </p>
-              <p style={{ margin: '0', fontSize: '19px', lineHeight: '1.45', color: '#3B3634' }}>
+              <p style={{ margin: '0', fontSize: 'var(--body)', lineHeight: '1.45', color: '#3B3634' }}>
                 A WhatsApp or SMS goes out straight away.
               </p>
             </li>
@@ -4445,13 +4510,13 @@ export default class RoutePush extends SitePage {
                   fontWeight: '400',
                   letterSpacing: '-0.02em',
                   margin: '0',
-                  fontSize: 'clamp(26px, 2.3vw, 33px)',
+                  fontSize: 'var(--subheading)',
                   lineHeight: '1.14',
                 }}
               >
                 They ask for the brochure
               </p>
-              <p style={{ margin: '0', fontSize: '19px', lineHeight: '1.45', color: '#3B3634' }}>
+              <p style={{ margin: '0', fontSize: 'var(--body)', lineHeight: '1.45', color: '#3B3634' }}>
                 It arrives on WhatsApp during the call.
               </p>
             </li>
@@ -4462,13 +4527,13 @@ export default class RoutePush extends SitePage {
                   fontWeight: '400',
                   letterSpacing: '-0.02em',
                   margin: '0',
-                  fontSize: 'clamp(26px, 2.3vw, 33px)',
+                  fontSize: 'var(--subheading)',
                   lineHeight: '1.14',
                 }}
               >
                 They reply to a message later
               </p>
-              <p style={{ margin: '0', fontSize: '19px', lineHeight: '1.45', color: '#3B3634' }}>
+              <p style={{ margin: '0', fontSize: 'var(--body)', lineHeight: '1.45', color: '#3B3634' }}>
                 Route Push calls them back.
               </p>
             </li>
@@ -4479,13 +4544,13 @@ export default class RoutePush extends SitePage {
                   fontWeight: '400',
                   letterSpacing: '-0.02em',
                   margin: '0',
-                  fontSize: 'clamp(26px, 2.3vw, 33px)',
+                  fontSize: 'var(--subheading)',
                   lineHeight: '1.14',
                 }}
               >
                 They are ready to buy
               </p>
-              <p style={{ margin: '0', fontSize: '19px', lineHeight: '1.45', color: '#3B3634' }}>
+              <p style={{ margin: '0', fontSize: 'var(--body)', lineHeight: '1.45', color: '#3B3634' }}>
                 A person on your team joins the call.
               </p>
             </li>
@@ -4496,13 +4561,13 @@ export default class RoutePush extends SitePage {
                   fontWeight: '400',
                   letterSpacing: '-0.02em',
                   margin: '0',
-                  fontSize: 'clamp(26px, 2.3vw, 33px)',
+                  fontSize: 'var(--subheading)',
                   lineHeight: '1.14',
                 }}
               >
                 They get frustrated
               </p>
-              <p style={{ margin: '0', fontSize: '19px', lineHeight: '1.45', color: '#3B3634' }}>
+              <p style={{ margin: '0', fontSize: 'var(--body)', lineHeight: '1.45', color: '#3B3634' }}>
                 The call is handed over, and nothing has to be repeated.
               </p>
             </li>
@@ -4529,7 +4594,7 @@ export default class RoutePush extends SitePage {
                   margin: '0',
                   flex: '1.7 1 480px',
                   minWidth: '0',
-                  fontSize: 'clamp(36px, 4.7vw, 64px)',
+                  fontSize: 'var(--heading)',
                   lineHeight: '1.04',
                   textWrap: 'balance',
                 }}
@@ -4541,7 +4606,7 @@ export default class RoutePush extends SitePage {
                   flex: '1 1 320px',
                   minWidth: '0',
                   margin: '0 0 6px',
-                  fontSize: '20px',
+                  fontSize: 'var(--body)',
                   lineHeight: '1.5',
                   color: '#D6D0CD',
                 }}
@@ -4560,14 +4625,14 @@ export default class RoutePush extends SitePage {
                     alignItems: 'center',
                     fontFamily:
                       "Newsreader, 'Noto Serif Devanagari', 'Noto Serif Telugu', 'Noto Serif Tamil', 'Noto Serif Kannada', 'Noto Naskh Arabic', serif",
-                    fontSize: 'clamp(36px, 3.3vw, 48px)',
+                    fontSize: 'var(--subheading)',
                     lineHeight: '1.3',
                     whiteSpace: 'nowrap',
                   }}
                 >
                   हिन्दी
                 </p>
-                <p style={{ margin: '4px 0 0', fontSize: '17px', color: '#D6D0CD' }}>Hindi</p>
+                <p style={{ margin: '4px 0 0', fontSize: 'var(--body)', color: '#D6D0CD' }}>Hindi</p>
               </li>
               <li style={{ borderTop: '1px solid #5A524F', padding: '16px 0 6px' }}>
                 <p
@@ -4579,14 +4644,14 @@ export default class RoutePush extends SitePage {
                     alignItems: 'center',
                     fontFamily:
                       "Newsreader, 'Noto Serif Devanagari', 'Noto Serif Telugu', 'Noto Serif Tamil', 'Noto Serif Kannada', 'Noto Naskh Arabic', serif",
-                    fontSize: 'clamp(36px, 3.3vw, 48px)',
+                    fontSize: 'var(--subheading)',
                     lineHeight: '1.3',
                     whiteSpace: 'nowrap',
                   }}
                 >
                   తెలుగు
                 </p>
-                <p style={{ margin: '4px 0 0', fontSize: '17px', color: '#D6D0CD' }}>Telugu</p>
+                <p style={{ margin: '4px 0 0', fontSize: 'var(--body)', color: '#D6D0CD' }}>Telugu</p>
               </li>
               <li style={{ borderTop: '1px solid #5A524F', padding: '16px 0 6px' }}>
                 <p
@@ -4598,14 +4663,14 @@ export default class RoutePush extends SitePage {
                     alignItems: 'center',
                     fontFamily:
                       "Newsreader, 'Noto Serif Devanagari', 'Noto Serif Telugu', 'Noto Serif Tamil', 'Noto Serif Kannada', 'Noto Naskh Arabic', serif",
-                    fontSize: 'clamp(36px, 3.3vw, 48px)',
+                    fontSize: 'var(--subheading)',
                     lineHeight: '1.3',
                     whiteSpace: 'nowrap',
                   }}
                 >
                   தமிழ்
                 </p>
-                <p style={{ margin: '4px 0 0', fontSize: '17px', color: '#D6D0CD' }}>Tamil</p>
+                <p style={{ margin: '4px 0 0', fontSize: 'var(--body)', color: '#D6D0CD' }}>Tamil</p>
               </li>
               <li style={{ borderTop: '1px solid #5A524F', padding: '16px 0 6px' }}>
                 <p
@@ -4617,14 +4682,14 @@ export default class RoutePush extends SitePage {
                     alignItems: 'center',
                     fontFamily:
                       "Newsreader, 'Noto Serif Devanagari', 'Noto Serif Telugu', 'Noto Serif Tamil', 'Noto Serif Kannada', 'Noto Naskh Arabic', serif",
-                    fontSize: 'clamp(36px, 3.3vw, 48px)',
+                    fontSize: 'var(--subheading)',
                     lineHeight: '1.3',
                     whiteSpace: 'nowrap',
                   }}
                 >
                   ಕನ್ನಡ
                 </p>
-                <p style={{ margin: '4px 0 0', fontSize: '17px', color: '#D6D0CD' }}>Kannada</p>
+                <p style={{ margin: '4px 0 0', fontSize: 'var(--body)', color: '#D6D0CD' }}>Kannada</p>
               </li>
               <li style={{ borderTop: '1px solid #5A524F', padding: '16px 0 6px' }}>
                 <p
@@ -4636,14 +4701,14 @@ export default class RoutePush extends SitePage {
                     alignItems: 'center',
                     fontFamily:
                       "Newsreader, 'Noto Serif Devanagari', 'Noto Serif Telugu', 'Noto Serif Tamil', 'Noto Serif Kannada', 'Noto Naskh Arabic', serif",
-                    fontSize: 'clamp(36px, 3.3vw, 48px)',
+                    fontSize: 'var(--subheading)',
                     lineHeight: '1.3',
                     whiteSpace: 'nowrap',
                   }}
                 >
                   اردو
                 </p>
-                <p style={{ margin: '4px 0 0', fontSize: '17px', color: '#D6D0CD' }}>Urdu</p>
+                <p style={{ margin: '4px 0 0', fontSize: 'var(--body)', color: '#D6D0CD' }}>Urdu</p>
               </li>
               <li style={{ borderTop: '1px solid #5A524F', padding: '16px 0 6px' }}>
                 <p
@@ -4655,14 +4720,14 @@ export default class RoutePush extends SitePage {
                     alignItems: 'center',
                     fontFamily:
                       "Newsreader, 'Noto Serif Devanagari', 'Noto Serif Telugu', 'Noto Serif Tamil', 'Noto Serif Kannada', 'Noto Naskh Arabic', serif",
-                    fontSize: 'clamp(36px, 3.3vw, 48px)',
+                    fontSize: 'var(--subheading)',
                     lineHeight: '1.3',
                     whiteSpace: 'nowrap',
                   }}
                 >
                   English
                 </p>
-                <p style={{ margin: '4px 0 0', fontSize: '17px', color: '#D6D0CD' }}>English</p>
+                <p style={{ margin: '4px 0 0', fontSize: 'var(--body)', color: '#D6D0CD' }}>English</p>
               </li>
             </ul>
           </section>
@@ -4686,7 +4751,7 @@ export default class RoutePush extends SitePage {
                 letterSpacing: '-0.02em',
                 margin: '0',
                 maxWidth: '820px',
-                fontSize: 'clamp(36px, 4.7vw, 64px)',
+                fontSize: 'var(--heading)',
                 lineHeight: '1.04',
                 textWrap: 'balance',
               }}
@@ -4695,70 +4760,130 @@ export default class RoutePush extends SitePage {
             </h2>
             <div className="four" style={{ marginTop: '44px' }}>
               <div style={{ borderTop: '1px solid #171413', paddingTop: '18px' }}>
-                <h3 style={{ margin: '0 0 12px', fontSize: '21px', lineHeight: '1.25', fontWeight: '650' }}>
+                <h3
+                  style={{
+                    margin: '0 0 12px',
+                    fontSize: 'var(--body)',
+                    lineHeight: '1.25',
+                    fontWeight: '600',
+                  }}
+                >
                   Calling
                 </h3>
-                <p style={{ margin: '0 0 9px', fontSize: '18px', lineHeight: '1.4', color: '#3B3634' }}>
+                <p
+                  style={{ margin: '0 0 9px', fontSize: 'var(--body)', lineHeight: '1.4', color: '#3B3634' }}
+                >
                   Inbound and outbound calls
                 </p>
-                <p style={{ margin: '0 0 9px', fontSize: '18px', lineHeight: '1.4', color: '#3B3634' }}>
+                <p
+                  style={{ margin: '0 0 9px', fontSize: 'var(--body)', lineHeight: '1.4', color: '#3B3634' }}
+                >
                   Local caller ID
                 </p>
-                <p style={{ margin: '0 0 9px', fontSize: '18px', lineHeight: '1.4', color: '#3B3634' }}>
+                <p
+                  style={{ margin: '0 0 9px', fontSize: 'var(--body)', lineHeight: '1.4', color: '#3B3634' }}
+                >
                   Truecaller business identity
                 </p>
-                <p style={{ margin: '0 0 9px', fontSize: '18px', lineHeight: '1.4', color: '#3B3634' }}>
+                <p
+                  style={{ margin: '0 0 9px', fontSize: 'var(--body)', lineHeight: '1.4', color: '#3B3634' }}
+                >
                   Broadcasts and IVR menus
                 </p>
               </div>
               <div style={{ borderTop: '1px solid #171413', paddingTop: '18px' }}>
-                <h3 style={{ margin: '0 0 12px', fontSize: '21px', lineHeight: '1.25', fontWeight: '650' }}>
+                <h3
+                  style={{
+                    margin: '0 0 12px',
+                    fontSize: 'var(--body)',
+                    lineHeight: '1.25',
+                    fontWeight: '600',
+                  }}
+                >
                   Messaging
                 </h3>
-                <p style={{ margin: '0 0 9px', fontSize: '18px', lineHeight: '1.4', color: '#3B3634' }}>
+                <p
+                  style={{ margin: '0 0 9px', fontSize: 'var(--body)', lineHeight: '1.4', color: '#3B3634' }}
+                >
                   WhatsApp Business
                 </p>
-                <p style={{ margin: '0 0 9px', fontSize: '18px', lineHeight: '1.4', color: '#3B3634' }}>
+                <p
+                  style={{ margin: '0 0 9px', fontSize: 'var(--body)', lineHeight: '1.4', color: '#3B3634' }}
+                >
                   SMS
                 </p>
-                <p style={{ margin: '0 0 9px', fontSize: '18px', lineHeight: '1.4', color: '#3B3634' }}>
+                <p
+                  style={{ margin: '0 0 9px', fontSize: 'var(--body)', lineHeight: '1.4', color: '#3B3634' }}
+                >
                   RCS
                 </p>
-                <p style={{ margin: '0 0 9px', fontSize: '18px', lineHeight: '1.4', color: '#3B3634' }}>
+                <p
+                  style={{ margin: '0 0 9px', fontSize: 'var(--body)', lineHeight: '1.4', color: '#3B3634' }}
+                >
                   Email
                 </p>
               </div>
               <div style={{ borderTop: '1px solid #171413', paddingTop: '18px' }}>
-                <h3 style={{ margin: '0 0 12px', fontSize: '21px', lineHeight: '1.25', fontWeight: '650' }}>
+                <h3
+                  style={{
+                    margin: '0 0 12px',
+                    fontSize: 'var(--body)',
+                    lineHeight: '1.25',
+                    fontWeight: '600',
+                  }}
+                >
                   Understanding
                 </h3>
-                <p style={{ margin: '0 0 9px', fontSize: '18px', lineHeight: '1.4', color: '#3B3634' }}>
+                <p
+                  style={{ margin: '0 0 9px', fontSize: 'var(--body)', lineHeight: '1.4', color: '#3B3634' }}
+                >
                   Intent and sentiment
                 </p>
-                <p style={{ margin: '0 0 9px', fontSize: '18px', lineHeight: '1.4', color: '#3B3634' }}>
+                <p
+                  style={{ margin: '0 0 9px', fontSize: 'var(--body)', lineHeight: '1.4', color: '#3B3634' }}
+                >
                   Hot, warm and cold scoring
                 </p>
-                <p style={{ margin: '0 0 9px', fontSize: '18px', lineHeight: '1.4', color: '#3B3634' }}>
+                <p
+                  style={{ margin: '0 0 9px', fontSize: 'var(--body)', lineHeight: '1.4', color: '#3B3634' }}
+                >
                   A written summary of every call
                 </p>
-                <p style={{ margin: '0 0 9px', fontSize: '18px', lineHeight: '1.4', color: '#3B3634' }}>
+                <p
+                  style={{ margin: '0 0 9px', fontSize: 'var(--body)', lineHeight: '1.4', color: '#3B3634' }}
+                >
                   Common objections, tagged
                 </p>
               </div>
               <div style={{ borderTop: '1px solid #171413', paddingTop: '18px' }}>
-                <h3 style={{ margin: '0 0 12px', fontSize: '21px', lineHeight: '1.25', fontWeight: '650' }}>
+                <h3
+                  style={{
+                    margin: '0 0 12px',
+                    fontSize: 'var(--body)',
+                    lineHeight: '1.25',
+                    fontWeight: '600',
+                  }}
+                >
                   Your systems
                 </h3>
-                <p style={{ margin: '0 0 9px', fontSize: '18px', lineHeight: '1.4', color: '#3B3634' }}>
+                <p
+                  style={{ margin: '0 0 9px', fontSize: 'var(--body)', lineHeight: '1.4', color: '#3B3634' }}
+                >
                   CRM and helpdesk connections
                 </p>
-                <p style={{ margin: '0 0 9px', fontSize: '18px', lineHeight: '1.4', color: '#3B3634' }}>
+                <p
+                  style={{ margin: '0 0 9px', fontSize: 'var(--body)', lineHeight: '1.4', color: '#3B3634' }}
+                >
                   Open APIs and webhooks
                 </p>
-                <p style={{ margin: '0 0 9px', fontSize: '18px', lineHeight: '1.4', color: '#3B3634' }}>
+                <p
+                  style={{ margin: '0 0 9px', fontSize: 'var(--body)', lineHeight: '1.4', color: '#3B3634' }}
+                >
                   Live campaign dashboards
                 </p>
-                <p style={{ margin: '0 0 9px', fontSize: '18px', lineHeight: '1.4', color: '#3B3634' }}>
+                <p
+                  style={{ margin: '0 0 9px', fontSize: 'var(--body)', lineHeight: '1.4', color: '#3B3634' }}
+                >
                   Access roles, audit trails
                 </p>
               </div>
@@ -4783,7 +4908,7 @@ export default class RoutePush extends SitePage {
               fontWeight: '400',
               letterSpacing: '-0.02em',
               margin: '0',
-              fontSize: 'clamp(36px, 4.7vw, 64px)',
+              fontSize: 'var(--heading)',
               lineHeight: '1.04',
               textWrap: 'balance',
             }}
@@ -4798,7 +4923,7 @@ export default class RoutePush extends SitePage {
                   fontWeight: '400',
                   letterSpacing: '-0.02em',
                   margin: '0',
-                  fontSize: 'clamp(26px, 2.2vw, 31px)',
+                  fontSize: 'var(--subheading)',
                   lineHeight: '1.15',
                 }}
               >
@@ -4808,7 +4933,7 @@ export default class RoutePush extends SitePage {
                 style={{
                   margin: '12px 0 0',
                   maxWidth: '560px',
-                  fontSize: '18px',
+                  fontSize: 'var(--body)',
                   lineHeight: '1.55',
                   color: '#3B3634',
                 }}
@@ -4823,7 +4948,7 @@ export default class RoutePush extends SitePage {
                   fontWeight: '400',
                   letterSpacing: '-0.02em',
                   margin: '0',
-                  fontSize: 'clamp(26px, 2.2vw, 31px)',
+                  fontSize: 'var(--subheading)',
                   lineHeight: '1.15',
                 }}
               >
@@ -4833,7 +4958,7 @@ export default class RoutePush extends SitePage {
                 style={{
                   margin: '12px 0 0',
                   maxWidth: '560px',
-                  fontSize: '18px',
+                  fontSize: 'var(--body)',
                   lineHeight: '1.55',
                   color: '#3B3634',
                 }}
@@ -4848,7 +4973,7 @@ export default class RoutePush extends SitePage {
                   fontWeight: '400',
                   letterSpacing: '-0.02em',
                   margin: '0',
-                  fontSize: 'clamp(26px, 2.2vw, 31px)',
+                  fontSize: 'var(--subheading)',
                   lineHeight: '1.15',
                 }}
               >
@@ -4858,7 +4983,7 @@ export default class RoutePush extends SitePage {
                 style={{
                   margin: '12px 0 0',
                   maxWidth: '560px',
-                  fontSize: '18px',
+                  fontSize: 'var(--body)',
                   lineHeight: '1.55',
                   color: '#3B3634',
                 }}
@@ -4873,7 +4998,7 @@ export default class RoutePush extends SitePage {
                   fontWeight: '400',
                   letterSpacing: '-0.02em',
                   margin: '0',
-                  fontSize: 'clamp(26px, 2.2vw, 31px)',
+                  fontSize: 'var(--subheading)',
                   lineHeight: '1.15',
                 }}
               >
@@ -4883,7 +5008,7 @@ export default class RoutePush extends SitePage {
                 style={{
                   margin: '12px 0 0',
                   maxWidth: '560px',
-                  fontSize: '18px',
+                  fontSize: 'var(--body)',
                   lineHeight: '1.55',
                   color: '#3B3634',
                 }}
@@ -4914,7 +5039,7 @@ export default class RoutePush extends SitePage {
                 fontFamily: 'Newsreader, Georgia, serif',
                 fontWeight: '400',
                 margin: '0',
-                fontSize: 'clamp(40px, 4.5vw, 66px)',
+                fontSize: 'var(--heading)',
                 lineHeight: '1.02',
                 letterSpacing: '-0.03em',
                 textWrap: 'balance',
@@ -4935,7 +5060,7 @@ export default class RoutePush extends SitePage {
                   background: '#C9151E',
                   color: '#FFFFFF',
                   border: '1px solid #C9151E',
-                  fontSize: '17px',
+                  fontSize: 'var(--body)',
                   fontWeight: '600',
                   textDecoration: 'none',
                 }}
@@ -4955,7 +5080,7 @@ export default class RoutePush extends SitePage {
                   background: '#171413',
                   color: '#FFFFFF',
                   border: '1px solid #171413',
-                  fontSize: '17px',
+                  fontSize: 'var(--body)',
                   fontWeight: '600',
                   textDecoration: 'none',
                 }}

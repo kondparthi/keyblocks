@@ -39,14 +39,14 @@ export default function FloatingActions() {
               fontWeight: '400',
               letterSpacing: '-0.02em',
               margin: '0',
-              fontSize: '36px',
+              fontSize: 'var(--subheading)',
               lineHeight: '1.08',
               paddingRight: '30px',
             }}
           >
             Request a call
           </h2>
-          <p style={{ margin: '10px 0 0', fontSize: '17px', lineHeight: '1.45' }}>
+          <p style={{ margin: '10px 0 0', fontSize: 'var(--body)', lineHeight: '1.45' }}>
             Leave your details and our team will call you.
           </p>
           <label>
@@ -80,7 +80,7 @@ export default function FloatingActions() {
           <button type="submit" className="go">
             Request my call
           </button>
-          <p style={{ margin: '14px 0 0', fontSize: '15px', lineHeight: '1.5', color: '#5B5552' }}>
+          <p style={{ margin: '14px 0 0', fontSize: 'var(--body)', lineHeight: '1.5', color: '#5B5552' }}>
             {'By sending this form, you agree that Keyblocks may use these details to call you. See our '}
             <Link to={PATHS.privacy} style={{ color: 'inherit', textUnderlineOffset: '3px' }}>
               privacy policy
@@ -95,14 +95,14 @@ export default function FloatingActions() {
               fontWeight: '400',
               letterSpacing: '-0.02em',
               margin: '0',
-              fontSize: '36px',
+              fontSize: 'var(--subheading)',
               lineHeight: '1.08',
               paddingRight: '30px',
             }}
           >
             Thank you.
           </p>
-          <p style={{ margin: '12px 0 0', fontSize: '18px', lineHeight: '1.45' }}>
+          <p style={{ margin: '12px 0 0', fontSize: 'var(--body)', lineHeight: '1.45' }}>
             Our team will call you soon.
           </p>
         </div>

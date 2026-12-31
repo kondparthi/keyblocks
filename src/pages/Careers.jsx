@@ -119,7 +119,7 @@ export default class Careers extends SitePage {
                   fontFamily: 'Newsreader, Georgia, serif',
                   fontWeight: '400',
                   margin: '0',
-                  fontSize: 'clamp(46px, 5.8vw, 84px)',
+                  fontSize: 'var(--heading)',
                   lineHeight: '1',
                   letterSpacing: '-0.03em',
                   textWrap: 'balance',
@@ -131,7 +131,7 @@ export default class Careers extends SitePage {
                 style={{
                   margin: '26px 0 0',
                   maxWidth: '420px',
-                  fontSize: 'clamp(18px, 1.5vw, 20px)',
+                  fontSize: 'var(--body)',
                   lineHeight: '1.5',
                 }}
               >
@@ -147,7 +147,7 @@ export default class Careers extends SitePage {
                   padding: '0 28px',
                   background: '#C9151E',
                   color: '#FFFFFF',
-                  fontSize: '17px',
+                  fontSize: 'var(--body)',
                   fontWeight: '600',
                   textDecoration: 'none',
                 }}
@@ -191,14 +191,14 @@ export default class Careers extends SitePage {
                   fontWeight: '400',
                   letterSpacing: '-0.02em',
                   margin: '0',
-                  fontSize: 'clamp(36px, 3.4vw, 48px)',
+                  fontSize: 'var(--heading)',
                   lineHeight: '1',
                   whiteSpace: 'nowrap',
                 }}
               >
                 100+
               </span>
-              <span style={{ fontSize: '17px', lineHeight: '1.3' }}>people, all full-time</span>
+              <span style={{ fontSize: 'var(--body)', lineHeight: '1.3' }}>people, all full-time</span>
             </div>
             <div
               style={{
@@ -216,14 +216,14 @@ export default class Careers extends SitePage {
                   fontWeight: '400',
                   letterSpacing: '-0.02em',
                   margin: '0',
-                  fontSize: 'clamp(36px, 3.4vw, 48px)',
+                  fontSize: 'var(--heading)',
                   lineHeight: '1',
                   whiteSpace: 'nowrap',
                 }}
               >
                 Gachibowli
               </span>
-              <span style={{ fontSize: '17px', lineHeight: '1.3' }}>our Hyderabad office</span>
+              <span style={{ fontSize: 'var(--body)', lineHeight: '1.3' }}>our Hyderabad office</span>
             </div>
           </div>
         </section>
@@ -254,7 +254,7 @@ export default class Careers extends SitePage {
                 fontWeight: '400',
                 letterSpacing: '-0.02em',
                 margin: '0',
-                fontSize: 'clamp(36px, 4.7vw, 64px)',
+                fontSize: 'var(--heading)',
                 lineHeight: '1.04',
                 textWrap: 'balance',
               }}
@@ -301,8 +301,8 @@ export default class Careers extends SitePage {
                     minWidth: '0',
                     margin: '0',
                     paddingTop: '24px',
-                    fontSize: '18px',
-                    fontWeight: '700',
+                    fontSize: 'var(--body)',
+                    fontWeight: '600',
                     color: '#C9151E',
                   }}
                 >
@@ -326,13 +326,13 @@ export default class Careers extends SitePage {
                               letterSpacing: '-0.02em',
                               margin: '0',
                               flex: '1 1 260px',
-                              fontSize: 'clamp(24px, 2.1vw, 30px)',
+                              fontSize: 'var(--subheading)',
                               lineHeight: '1.15',
                             }}
                           >
                             Account Manager
                           </h4>
-                          <span style={{ flex: '0 0 auto', fontSize: '17px', color: '#5B5552' }}>
+                          <span style={{ flex: '0 0 auto', fontSize: 'var(--body)', color: '#5B5552' }}>
                             1+ years
                           </span>
                           <svg
@@ -353,7 +353,7 @@ export default class Careers extends SitePage {
                           style={{
                             padding: '0 0 30px',
                             maxWidth: '620px',
-                            fontSize: '18px',
+                            fontSize: 'var(--body)',
                             lineHeight: '1.5',
                             color: '#3B3634',
                           }}
@@ -380,7 +380,7 @@ export default class Careers extends SitePage {
                               padding: '0 24px',
                               background: '#C9151E',
                               color: '#FFFFFF',
-                              fontSize: '17px',
+                              fontSize: 'var(--body)',
                               fontWeight: '600',
                               textDecoration: 'none',
                             }}
@@ -402,13 +402,13 @@ export default class Careers extends SitePage {
                               letterSpacing: '-0.02em',
                               margin: '0',
                               flex: '1 1 260px',
-                              fontSize: 'clamp(24px, 2.1vw, 30px)',
+                              fontSize: 'var(--subheading)',
                               lineHeight: '1.15',
                             }}
                           >
                             Digital Marketing Account Manager
                           </h4>
-                          <span style={{ flex: '0 0 auto', fontSize: '17px', color: '#5B5552' }}>
+                          <span style={{ flex: '0 0 auto', fontSize: 'var(--body)', color: '#5B5552' }}>
                             2+ years
                           </span>
                           <svg
@@ -429,7 +429,7 @@ export default class Careers extends SitePage {
                           style={{
                             padding: '0 0 30px',
                             maxWidth: '620px',
-                            fontSize: '18px',
+                            fontSize: 'var(--body)',
                             lineHeight: '1.5',
                             color: '#3B3634',
                           }}
@@ -454,7 +454,7 @@ export default class Careers extends SitePage {
                               padding: '0 24px',
                               background: '#C9151E',
                               color: '#FFFFFF',
-                              fontSize: '17px',
+                              fontSize: 'var(--body)',
                               fontWeight: '600',
                               textDecoration: 'none',
                             }}
@@ -476,13 +476,13 @@ export default class Careers extends SitePage {
                               letterSpacing: '-0.02em',
                               margin: '0',
                               flex: '1 1 260px',
-                              fontSize: 'clamp(24px, 2.1vw, 30px)',
+                              fontSize: 'var(--subheading)',
                               lineHeight: '1.15',
                             }}
                           >
                             Delivery Manager
                           </h4>
-                          <span style={{ flex: '0 0 auto', fontSize: '17px', color: '#5B5552' }}>
+                          <span style={{ flex: '0 0 auto', fontSize: 'var(--body)', color: '#5B5552' }}>
                             3 to 6 years
                           </span>
                           <svg
@@ -503,7 +503,7 @@ export default class Careers extends SitePage {
                           style={{
                             padding: '0 0 30px',
                             maxWidth: '620px',
-                            fontSize: '18px',
+                            fontSize: 'var(--body)',
                             lineHeight: '1.5',
                             color: '#3B3634',
                           }}
@@ -528,7 +528,7 @@ export default class Careers extends SitePage {
                               padding: '0 24px',
                               background: '#C9151E',
                               color: '#FFFFFF',
-                              fontSize: '17px',
+                              fontSize: 'var(--body)',
                               fontWeight: '600',
                               textDecoration: 'none',
                             }}
@@ -550,13 +550,13 @@ export default class Careers extends SitePage {
                               letterSpacing: '-0.02em',
                               margin: '0',
                               flex: '1 1 260px',
-                              fontSize: 'clamp(24px, 2.1vw, 30px)',
+                              fontSize: 'var(--subheading)',
                               lineHeight: '1.15',
                             }}
                           >
                             Digital Marketing Executive
                           </h4>
-                          <span style={{ flex: '0 0 auto', fontSize: '17px', color: '#5B5552' }}>
+                          <span style={{ flex: '0 0 auto', fontSize: 'var(--body)', color: '#5B5552' }}>
                             0 to 2 years
                           </span>
                           <svg
@@ -577,7 +577,7 @@ export default class Careers extends SitePage {
                           style={{
                             padding: '0 0 30px',
                             maxWidth: '620px',
-                            fontSize: '18px',
+                            fontSize: 'var(--body)',
                             lineHeight: '1.5',
                             color: '#3B3634',
                           }}
@@ -601,7 +601,7 @@ export default class Careers extends SitePage {
                               padding: '0 24px',
                               background: '#C9151E',
                               color: '#FFFFFF',
-                              fontSize: '17px',
+                              fontSize: 'var(--body)',
                               fontWeight: '600',
                               textDecoration: 'none',
                             }}
@@ -623,13 +623,13 @@ export default class Careers extends SitePage {
                               letterSpacing: '-0.02em',
                               margin: '0',
                               flex: '1 1 260px',
-                              fontSize: 'clamp(24px, 2.1vw, 30px)',
+                              fontSize: 'var(--subheading)',
                               lineHeight: '1.15',
                             }}
                           >
                             Business Development and Sales Associate
                           </h4>
-                          <span style={{ flex: '0 0 auto', fontSize: '17px', color: '#5B5552' }}>
+                          <span style={{ flex: '0 0 auto', fontSize: 'var(--body)', color: '#5B5552' }}>
                             Fresh graduates welcome
                           </span>
                           <svg
@@ -650,7 +650,7 @@ export default class Careers extends SitePage {
                           style={{
                             padding: '0 0 30px',
                             maxWidth: '620px',
-                            fontSize: '18px',
+                            fontSize: 'var(--body)',
                             lineHeight: '1.5',
                             color: '#3B3634',
                           }}
@@ -680,7 +680,7 @@ export default class Careers extends SitePage {
                               padding: '0 24px',
                               background: '#C9151E',
                               color: '#FFFFFF',
-                              fontSize: '17px',
+                              fontSize: 'var(--body)',
                               fontWeight: '600',
                               textDecoration: 'none',
                             }}
@@ -704,8 +704,8 @@ export default class Careers extends SitePage {
                     minWidth: '0',
                     margin: '0',
                     paddingTop: '24px',
-                    fontSize: '18px',
-                    fontWeight: '700',
+                    fontSize: 'var(--body)',
+                    fontWeight: '600',
                     color: '#C9151E',
                   }}
                 >
@@ -729,13 +729,13 @@ export default class Careers extends SitePage {
                               letterSpacing: '-0.02em',
                               margin: '0',
                               flex: '1 1 260px',
-                              fontSize: 'clamp(24px, 2.1vw, 30px)',
+                              fontSize: 'var(--subheading)',
                               lineHeight: '1.15',
                             }}
                           >
                             Graphic Designer
                           </h4>
-                          <span style={{ flex: '0 0 auto', fontSize: '17px', color: '#5B5552' }}>
+                          <span style={{ flex: '0 0 auto', fontSize: 'var(--body)', color: '#5B5552' }}>
                             Freshers to 5 years
                           </span>
                           <svg
@@ -756,7 +756,7 @@ export default class Careers extends SitePage {
                           style={{
                             padding: '0 0 30px',
                             maxWidth: '620px',
-                            fontSize: '18px',
+                            fontSize: 'var(--body)',
                             lineHeight: '1.5',
                             color: '#3B3634',
                           }}
@@ -781,7 +781,7 @@ export default class Careers extends SitePage {
                               padding: '0 24px',
                               background: '#C9151E',
                               color: '#FFFFFF',
-                              fontSize: '17px',
+                              fontSize: 'var(--body)',
                               fontWeight: '600',
                               textDecoration: 'none',
                             }}
@@ -803,13 +803,13 @@ export default class Careers extends SitePage {
                               letterSpacing: '-0.02em',
                               margin: '0',
                               flex: '1 1 260px',
-                              fontSize: 'clamp(24px, 2.1vw, 30px)',
+                              fontSize: 'var(--subheading)',
                               lineHeight: '1.15',
                             }}
                           >
                             Video Editor
                           </h4>
-                          <span style={{ flex: '0 0 auto', fontSize: '17px', color: '#5B5552' }}>
+                          <span style={{ flex: '0 0 auto', fontSize: 'var(--body)', color: '#5B5552' }}>
                             1 to 3 years
                           </span>
                           <svg
@@ -830,7 +830,7 @@ export default class Careers extends SitePage {
                           style={{
                             padding: '0 0 30px',
                             maxWidth: '620px',
-                            fontSize: '18px',
+                            fontSize: 'var(--body)',
                             lineHeight: '1.5',
                             color: '#3B3634',
                           }}
@@ -855,7 +855,7 @@ export default class Careers extends SitePage {
                               padding: '0 24px',
                               background: '#C9151E',
                               color: '#FFFFFF',
-                              fontSize: '17px',
+                              fontSize: 'var(--body)',
                               fontWeight: '600',
                               textDecoration: 'none',
                             }}
@@ -879,8 +879,8 @@ export default class Careers extends SitePage {
                     minWidth: '0',
                     margin: '0',
                     paddingTop: '24px',
-                    fontSize: '18px',
-                    fontWeight: '700',
+                    fontSize: 'var(--body)',
+                    fontWeight: '600',
                     color: '#C9151E',
                   }}
                 >
@@ -904,13 +904,13 @@ export default class Careers extends SitePage {
                               letterSpacing: '-0.02em',
                               margin: '0',
                               flex: '1 1 260px',
-                              fontSize: 'clamp(24px, 2.1vw, 30px)',
+                              fontSize: 'var(--subheading)',
                               lineHeight: '1.15',
                             }}
                           >
                             Python Full Stack Developer
                           </h4>
-                          <span style={{ flex: '0 0 auto', fontSize: '17px', color: '#5B5552' }}>
+                          <span style={{ flex: '0 0 auto', fontSize: 'var(--body)', color: '#5B5552' }}>
                             3 to 6 years
                           </span>
                           <svg
@@ -931,7 +931,7 @@ export default class Careers extends SitePage {
                           style={{
                             padding: '0 0 30px',
                             maxWidth: '620px',
-                            fontSize: '18px',
+                            fontSize: 'var(--body)',
                             lineHeight: '1.5',
                             color: '#3B3634',
                           }}
@@ -956,7 +956,7 @@ export default class Careers extends SitePage {
                               padding: '0 24px',
                               background: '#C9151E',
                               color: '#FFFFFF',
-                              fontSize: '17px',
+                              fontSize: 'var(--body)',
                               fontWeight: '600',
                               textDecoration: 'none',
                             }}
@@ -978,13 +978,13 @@ export default class Careers extends SitePage {
                               letterSpacing: '-0.02em',
                               margin: '0',
                               flex: '1 1 260px',
-                              fontSize: 'clamp(24px, 2.1vw, 30px)',
+                              fontSize: 'var(--subheading)',
                               lineHeight: '1.15',
                             }}
                           >
                             Senior Python Developer
                           </h4>
-                          <span style={{ flex: '0 0 auto', fontSize: '17px', color: '#5B5552' }}>
+                          <span style={{ flex: '0 0 auto', fontSize: 'var(--body)', color: '#5B5552' }}>
                             6+ years
                           </span>
                           <svg
@@ -1005,7 +1005,7 @@ export default class Careers extends SitePage {
                           style={{
                             padding: '0 0 30px',
                             maxWidth: '620px',
-                            fontSize: '18px',
+                            fontSize: 'var(--body)',
                             lineHeight: '1.5',
                             color: '#3B3634',
                           }}
@@ -1034,7 +1034,7 @@ export default class Careers extends SitePage {
                               padding: '0 24px',
                               background: '#C9151E',
                               color: '#FFFFFF',
-                              fontSize: '17px',
+                              fontSize: 'var(--body)',
                               fontWeight: '600',
                               textDecoration: 'none',
                             }}
@@ -1056,13 +1056,13 @@ export default class Careers extends SitePage {
                               letterSpacing: '-0.02em',
                               margin: '0',
                               flex: '1 1 260px',
-                              fontSize: 'clamp(24px, 2.1vw, 30px)',
+                              fontSize: 'var(--subheading)',
                               lineHeight: '1.15',
                             }}
                           >
                             Senior Java Developer
                           </h4>
-                          <span style={{ flex: '0 0 auto', fontSize: '17px', color: '#5B5552' }}>
+                          <span style={{ flex: '0 0 auto', fontSize: 'var(--body)', color: '#5B5552' }}>
                             5+ years
                           </span>
                           <svg
@@ -1083,7 +1083,7 @@ export default class Careers extends SitePage {
                           style={{
                             padding: '0 0 30px',
                             maxWidth: '620px',
-                            fontSize: '18px',
+                            fontSize: 'var(--body)',
                             lineHeight: '1.5',
                             color: '#3B3634',
                           }}
@@ -1112,7 +1112,7 @@ export default class Careers extends SitePage {
                               padding: '0 24px',
                               background: '#C9151E',
                               color: '#FFFFFF',
-                              fontSize: '17px',
+                              fontSize: 'var(--body)',
                               fontWeight: '600',
                               textDecoration: 'none',
                             }}
@@ -1134,13 +1134,13 @@ export default class Careers extends SitePage {
                               letterSpacing: '-0.02em',
                               margin: '0',
                               flex: '1 1 260px',
-                              fontSize: 'clamp(24px, 2.1vw, 30px)',
+                              fontSize: 'var(--subheading)',
                               lineHeight: '1.15',
                             }}
                           >
                             Senior React Native Developer
                           </h4>
-                          <span style={{ flex: '0 0 auto', fontSize: '17px', color: '#5B5552' }}>
+                          <span style={{ flex: '0 0 auto', fontSize: 'var(--body)', color: '#5B5552' }}>
                             3+ years
                           </span>
                           <svg
@@ -1161,7 +1161,7 @@ export default class Careers extends SitePage {
                           style={{
                             padding: '0 0 30px',
                             maxWidth: '620px',
-                            fontSize: '18px',
+                            fontSize: 'var(--body)',
                             lineHeight: '1.5',
                             color: '#3B3634',
                           }}
@@ -1189,7 +1189,7 @@ export default class Careers extends SitePage {
                               padding: '0 24px',
                               background: '#C9151E',
                               color: '#FFFFFF',
-                              fontSize: '17px',
+                              fontSize: 'var(--body)',
                               fontWeight: '600',
                               textDecoration: 'none',
                             }}
@@ -1216,7 +1216,7 @@ export default class Careers extends SitePage {
                     marginTop: '44px',
                     borderTop: '1px solid #171413',
                     paddingTop: '26px',
-                    fontSize: 'clamp(24px, 2.1vw, 30px)',
+                    fontSize: 'var(--subheading)',
                     lineHeight: '1.25',
                   }}
                 >
@@ -1246,7 +1246,7 @@ export default class Careers extends SitePage {
                   fontWeight: '400',
                   letterSpacing: '-0.02em',
                   margin: '0',
-                  fontSize: 'clamp(30px, 2.9vw, 42px)',
+                  fontSize: 'var(--subheading)',
                   lineHeight: '1.08',
                   textWrap: 'balance',
                 }}
@@ -1257,7 +1257,7 @@ export default class Careers extends SitePage {
                 style={{
                   margin: '14px 0 0',
                   maxWidth: '380px',
-                  fontSize: '18px',
+                  fontSize: 'var(--body)',
                   lineHeight: '1.5',
                   color: '#D6D0CD',
                 }}
@@ -1278,7 +1278,7 @@ export default class Careers extends SitePage {
                   boxSizing: 'border-box',
                   background: '#C9151E',
                   color: '#FFFFFF',
-                  fontSize: '17px',
+                  fontSize: 'var(--body)',
                   fontWeight: '600',
                   textDecoration: 'none',
                 }}
@@ -1315,7 +1315,7 @@ export default class Careers extends SitePage {
                   fontWeight: '400',
                   letterSpacing: '-0.02em',
                   margin: '0',
-                  fontSize: 'clamp(36px, 4.7vw, 64px)',
+                  fontSize: 'var(--heading)',
                   lineHeight: '1.04',
                   textWrap: 'balance',
                   flex: '1 1 420px',
@@ -1329,7 +1329,7 @@ export default class Careers extends SitePage {
                   flex: '1 1 340px',
                   maxWidth: '460px',
                   margin: '0',
-                  fontSize: '20px',
+                  fontSize: 'var(--body)',
                   lineHeight: '1.5',
                   color: '#3B3634',
                 }}
@@ -1389,7 +1389,7 @@ export default class Careers extends SitePage {
               fontWeight: '400',
               letterSpacing: '-0.02em',
               margin: '0',
-              fontSize: 'clamp(36px, 4.7vw, 64px)',
+              fontSize: 'var(--heading)',
               lineHeight: '1.04',
               textWrap: 'balance',
               flex: '1 1 320px',
@@ -1424,7 +1424,7 @@ export default class Careers extends SitePage {
                   letterSpacing: '-0.02em',
                   margin: '0',
                   flex: '0 0 200px',
-                  fontSize: 'clamp(28px, 2.4vw, 34px)',
+                  fontSize: 'var(--subheading)',
                   lineHeight: '1.1',
                 }}
               >
@@ -1434,7 +1434,7 @@ export default class Careers extends SitePage {
                 style={{
                   flex: '1 1 240px',
                   margin: '0',
-                  fontSize: '18px',
+                  fontSize: 'var(--body)',
                   lineHeight: '1.5',
                   color: '#3B3634',
                 }}
@@ -1459,7 +1459,7 @@ export default class Careers extends SitePage {
                   letterSpacing: '-0.02em',
                   margin: '0',
                   flex: '0 0 200px',
-                  fontSize: 'clamp(28px, 2.4vw, 34px)',
+                  fontSize: 'var(--subheading)',
                   lineHeight: '1.1',
                 }}
               >
@@ -1469,7 +1469,7 @@ export default class Careers extends SitePage {
                 style={{
                   flex: '1 1 240px',
                   margin: '0',
-                  fontSize: '18px',
+                  fontSize: 'var(--body)',
                   lineHeight: '1.5',
                   color: '#3B3634',
                 }}
@@ -1494,7 +1494,7 @@ export default class Careers extends SitePage {
                   letterSpacing: '-0.02em',
                   margin: '0',
                   flex: '0 0 200px',
-                  fontSize: 'clamp(28px, 2.4vw, 34px)',
+                  fontSize: 'var(--subheading)',
                   lineHeight: '1.1',
                 }}
               >
@@ -1504,7 +1504,7 @@ export default class Careers extends SitePage {
                 style={{
                   flex: '1 1 240px',
                   margin: '0',
-                  fontSize: '18px',
+                  fontSize: 'var(--body)',
                   lineHeight: '1.5',
                   color: '#3B3634',
                 }}
@@ -1536,14 +1536,16 @@ export default class Careers extends SitePage {
                   fontWeight: '400',
                   letterSpacing: '-0.02em',
                   margin: '0',
-                  fontSize: 'clamp(36px, 4.7vw, 64px)',
+                  fontSize: 'var(--heading)',
                   lineHeight: '1.04',
                   textWrap: 'balance',
                 }}
               >
                 Tell us what you want to build.
               </h2>
-              <p style={{ margin: '24px 0 0', maxWidth: '400px', fontSize: '20px', lineHeight: '1.5' }}>
+              <p
+                style={{ margin: '24px 0 0', maxWidth: '400px', fontSize: 'var(--body)', lineHeight: '1.5' }}
+              >
                 Pick a role and send your resume.
               </p>
             </div>
@@ -1686,7 +1688,14 @@ export default class Careers extends SitePage {
                     <button className="sub" type="submit" style={{ marginTop: '28px' }}>
                       Send my application
                     </button>
-                    <p style={{ margin: '14px 0 0', fontSize: '15px', lineHeight: '1.5', color: '#5B5552' }}>
+                    <p
+                      style={{
+                        margin: '14px 0 0',
+                        fontSize: 'var(--body)',
+                        lineHeight: '1.5',
+                        color: '#5B5552',
+                      }}
+                    >
                       {
                         'By sending this form, you agree that Keyblocks may use these details to consider you for work and contact you about it. See our '
                       }
@@ -1715,13 +1724,20 @@ export default class Careers extends SitePage {
                         fontWeight: '400',
                         letterSpacing: '-0.02em',
                         margin: '0',
-                        fontSize: 'clamp(36px, 3.6vw, 52px)',
+                        fontSize: 'var(--heading)',
                         lineHeight: '1.05',
                       }}
                     >
                       Thank you for applying.
                     </h3>
-                    <p style={{ margin: '20px 0 0', fontSize: '20px', lineHeight: '1.5', color: '#3B3634' }}>
+                    <p
+                      style={{
+                        margin: '20px 0 0',
+                        fontSize: 'var(--body)',
+                        lineHeight: '1.5',
+                        color: '#3B3634',
+                      }}
+                    >
                       If it fits the role, our team will contact you by phone or email.
                     </p>
                   </div>

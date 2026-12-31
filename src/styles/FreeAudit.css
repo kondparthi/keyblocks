@@ -44,7 +44,7 @@ body {
   background: #fff;
   padding: 0 16px;
   font:
-    500 17px 'Hanken Grotesk',
+    400 var(--body) 'Hanken Grotesk',
     Arial,
     sans-serif;
   color: #171413;
@@ -78,7 +78,7 @@ body {
   padding: 0 18px;
   box-sizing: border-box;
   border: 1px solid #6f6763;
-  font-size: 17px;
+  font-size: var(--body);
   font-weight: 600;
   color: #171413;
   background: #fff;
@@ -96,7 +96,7 @@ body {
   background: #c9151e;
   color: #fff;
   font:
-    600 18px 'Hanken Grotesk',
+    600 var(--body) 'Hanken Grotesk',
     Arial,
     sans-serif;
   cursor: pointer;
@@ -198,17 +198,17 @@ body {
   flex-wrap: wrap;
   justify-content: space-between;
   gap: 2px 20px;
-  font-size: 15px;
+  font-size: var(--body);
   color: #5b5552;
 }
 .rk .hd b {
   color: #c9151e;
-  font-weight: 700;
+  font-weight: 600;
 }
 .rk h3 {
   margin: 12px 0 0;
   font:
-    400 clamp(29px, 2.8vw, 40px)/1.08 Newsreader,
+    400 var(--subheading)/1.08 Newsreader,
     Georgia,
     serif;
   letter-spacing: -0.02em;
@@ -216,7 +216,7 @@ body {
 .rk .de {
   margin: 8px 0 18px;
   max-width: 520px;
-  font-size: 17px;
+  font-size: var(--body);
   line-height: 1.45;
   color: #3b3634;
 }
@@ -229,11 +229,11 @@ body {
   align-items: baseline;
   justify-content: space-between;
   gap: 16px;
-  font-size: 17px;
+  font-size: var(--body);
   font-weight: 600;
 }
 .mt .h small {
-  font-size: 15px;
+  font-size: var(--body);
   font-weight: 400;
   color: #5b5552;
   margin-left: 8px;
@@ -242,7 +242,7 @@ body {
 .mt .h strong {
   white-space: nowrap;
   font:
-    400 31px/1 Newsreader,
+    400 var(--subheading)/1 Newsreader,
     Georgia,
     serif;
 }
@@ -268,7 +268,7 @@ body {
 }
 .key {
   margin: 0;
-  font-size: 15px;
+  font-size: var(--body);
   color: #5b5552;
 }
 .n3 {
@@ -281,12 +281,12 @@ body {
 .n3 strong {
   display: block;
   font:
-    400 31px/1.1 Newsreader,
+    400 var(--subheading)/1.1 Newsreader,
     Georgia,
     serif;
 }
 .n3 span {
-  font-size: 15px;
+  font-size: var(--body);
   line-height: 1.35;
   color: #5b5552;
 }
@@ -304,7 +304,7 @@ body {
   break-inside: avoid;
   border-top: 1px solid #e6e4e1;
   padding: 6px 0;
-  font-size: 15px;
+  font-size: var(--body);
   line-height: 1.3;
 }
 .ck svg {
@@ -317,7 +317,7 @@ body {
   transform: translateY(1px);
 }
 .ck .no {
-  font-weight: 700;
+  font-weight: 600;
   color: #c9151e;
 }
 .ck .no svg {
@@ -326,7 +326,7 @@ body {
 .ct {
   width: 100%;
   border-collapse: collapse;
-  font-size: 16px;
+  font-size: var(--body);
 }
 .ct th,
 .ct td {
@@ -339,7 +339,7 @@ body {
 .ct thead th {
   border: 0;
   padding-top: 0;
-  font-size: 15px;
+  font-size: var(--body);
   color: #5b5552;
 }
 .ct tbody th {
@@ -357,13 +357,13 @@ body {
   margin: 0;
   padding-top: 11px;
   border-top: 1px solid #171413;
-  font-size: 17px;
-  font-weight: 700;
+  font-size: var(--body);
+  font-weight: 600;
 }
 .fx ul {
   margin: 6px 0 0;
   padding-left: 18px;
-  font-size: 16px;
+  font-size: var(--body);
   line-height: 1.4;
   color: #3b3634;
 }
@@ -413,7 +413,7 @@ body {
 }
 .rcb p {
   margin: 0 0 0 10px;
-  font-size: 17px;
+  font-size: var(--body);
   font-weight: 600;
   font-variant-numeric: tabular-nums;
 }
@@ -478,7 +478,7 @@ body {
     padding-bottom: 11px;
   }
   .fx ul {
-    font-size: 17px;
+    font-size: var(--body);
   }
   .fx li {
     padding: 6px 0;
@@ -498,7 +498,7 @@ body {
     padding: 0;
     background: none;
     font:
-      400 23px/1.2 Newsreader,
+      400 var(--subheading)/1.2 Newsreader,
       Georgia,
       serif;
     letter-spacing: -0.01em;

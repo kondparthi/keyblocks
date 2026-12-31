@@ -42,7 +42,7 @@ export default class ArticleTata extends SitePage {
                 alignItems: 'center',
                 minHeight: '44px',
                 color: '#171413',
-                fontSize: '17px',
+                fontSize: 'var(--body)',
                 fontWeight: '600',
                 textUnderlineOffset: '5px',
                 textDecorationColor: '#C9151E',
@@ -50,7 +50,7 @@ export default class ArticleTata extends SitePage {
             >
               All ideas
             </Link>
-            <p style={{ margin: '22px 0 0', fontSize: '18px', fontWeight: '600', color: '#C9151E' }}>
+            <p style={{ margin: '22px 0 0', fontSize: 'var(--body)', fontWeight: '600', color: '#C9151E' }}>
               Leadership
             </p>
             <h1
@@ -60,7 +60,7 @@ export default class ArticleTata extends SitePage {
                 margin: '0',
                 marginTop: '18px',
                 maxWidth: '1040px',
-                fontSize: 'clamp(42px, 5.3vw, 76px)',
+                fontSize: 'var(--heading)',
                 lineHeight: '1.02',
                 letterSpacing: '-0.03em',
                 textWrap: 'balance',
@@ -72,7 +72,7 @@ export default class ArticleTata extends SitePage {
               style={{
                 margin: '24px 0 0',
                 maxWidth: '700px',
-                fontSize: 'clamp(20px, 1.7vw, 23px)',
+                fontSize: 'var(--body)',
                 lineHeight: '1.45',
                 color: '#3B3634',
               }}
@@ -100,19 +100,33 @@ export default class ArticleTata extends SitePage {
           >
             <aside className="meta" aria-label="About this article">
               <div style={{ borderTop: '1px solid #171413', padding: '12px 0 18px' }}>
-                <p style={{ margin: '0', fontSize: '16px', color: '#5B5552' }}>Written by</p>
-                <p style={{ margin: '3px 0 0', fontSize: '17px', fontWeight: '600', lineHeight: '1.35' }}>
+                <p style={{ margin: '0', fontSize: 'var(--body)', color: '#5B5552' }}>Written by</p>
+                <p
+                  style={{
+                    margin: '3px 0 0',
+                    fontSize: 'var(--body)',
+                    fontWeight: '600',
+                    lineHeight: '1.35',
+                  }}
+                >
                   Keyblocks
                 </p>
               </div>
               <div style={{ borderTop: '1px solid #171413', padding: '12px 0 18px' }}>
-                <p style={{ margin: '0', fontSize: '16px', color: '#5B5552' }}>Reading time</p>
-                <p style={{ margin: '3px 0 0', fontSize: '17px', fontWeight: '600', lineHeight: '1.35' }}>
+                <p style={{ margin: '0', fontSize: 'var(--body)', color: '#5B5552' }}>Reading time</p>
+                <p
+                  style={{
+                    margin: '3px 0 0',
+                    fontSize: 'var(--body)',
+                    fontWeight: '600',
+                    lineHeight: '1.35',
+                  }}
+                >
                   2 minutes
                 </p>
               </div>
               <div style={{ borderTop: '1px solid #171413', paddingTop: '12px' }}>
-                <p style={{ margin: '0', fontSize: '16px', color: '#5B5552' }}>Share</p>
+                <p style={{ margin: '0', fontSize: 'var(--body)', color: '#5B5552' }}>Share</p>
                 <a
                   href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fkeyblocksstrategy.com%2Fblog%2Fratan-tata-leadership-lessons%2F"
                   style={{
@@ -121,7 +135,7 @@ export default class ArticleTata extends SitePage {
                     minHeight: '44px',
                     marginRight: '22px',
                     color: '#171413',
-                    fontSize: '17px',
+                    fontSize: 'var(--body)',
                     fontWeight: '600',
                     textUnderlineOffset: '5px',
                     textDecorationColor: '#C9151E',
@@ -137,7 +151,7 @@ export default class ArticleTata extends SitePage {
                     minHeight: '44px',
                     marginRight: '22px',
                     color: '#171413',
-                    fontSize: '17px',
+                    fontSize: 'var(--body)',
                     fontWeight: '600',
                     textUnderlineOffset: '5px',
                     textDecorationColor: '#C9151E',
@@ -148,11 +162,15 @@ export default class ArticleTata extends SitePage {
               </div>
             </aside>
             <div>
-              <p style={{ margin: '0 0 22px', fontSize: '19px', lineHeight: '1.62', color: '#2B2725' }}>
+              <p
+                style={{ margin: '0 0 22px', fontSize: 'var(--body)', lineHeight: '1.62', color: '#2B2725' }}
+              >
                 Ratan Tata, who died in October 2024, led the Tata group from 1991 to 2012. In that time it
                 grew from a largely Indian group into a global one.
               </p>
-              <p style={{ margin: '0 0 22px', fontSize: '19px', lineHeight: '1.62', color: '#2B2725' }}>
+              <p
+                style={{ margin: '0 0 22px', fontSize: 'var(--body)', lineHeight: '1.62', color: '#2B2725' }}
+              >
                 It is easy to remember only the wins. The more useful lesson is how the decisions were made,
                 and how long they were given to work.
               </p>
@@ -162,19 +180,23 @@ export default class ArticleTata extends SitePage {
                   fontWeight: '400',
                   letterSpacing: '-0.02em',
                   margin: '46px 0 16px',
-                  fontSize: 'clamp(29px, 2.6vw, 36px)',
+                  fontSize: 'var(--subheading)',
                   lineHeight: '1.12',
                   textWrap: 'balance',
                 }}
               >
                 Give a good decision time
               </h2>
-              <p style={{ margin: '0 0 22px', fontSize: '19px', lineHeight: '1.62', color: '#2B2725' }}>
+              <p
+                style={{ margin: '0 0 22px', fontSize: 'var(--body)', lineHeight: '1.62', color: '#2B2725' }}
+              >
                 {
                   'Tata Motors bought Jaguar Land Rover from Ford in 2008 for US$2.3 billion. The timing looked terrible. Jaguar Land Rover lost £400 million that year, and Tata Motors reported its first loss in seven years.'
                 }
               </p>
-              <p style={{ margin: '0 0 22px', fontSize: '19px', lineHeight: '1.62', color: '#2B2725' }}>
+              <p
+                style={{ margin: '0 0 22px', fontSize: 'var(--body)', lineHeight: '1.62', color: '#2B2725' }}
+              >
                 {'The group kept going. By 2015 Jaguar Land Rover was reporting a profit of £2.6 billion.'}
               </p>
               <p
@@ -185,7 +207,7 @@ export default class ArticleTata extends SitePage {
                   margin: '44px 0',
                   padding: '26px 0 28px',
                   borderTop: '4px solid #C9151E',
-                  fontSize: 'clamp(28px, 2.7vw, 38px)',
+                  fontSize: 'var(--subheading)',
                   lineHeight: '1.16',
                   textWrap: 'balance',
                 }}
@@ -198,19 +220,23 @@ export default class ArticleTata extends SitePage {
                   fontWeight: '400',
                   letterSpacing: '-0.02em',
                   margin: '46px 0 16px',
-                  fontSize: 'clamp(29px, 2.6vw, 36px)',
+                  fontSize: 'var(--subheading)',
                   lineHeight: '1.12',
                   textWrap: 'balance',
                 }}
               >
                 Accept that some bets will fail
               </h2>
-              <p style={{ margin: '0 0 22px', fontSize: '19px', lineHeight: '1.62', color: '#2B2725' }}>
+              <p
+                style={{ margin: '0 0 22px', fontSize: 'var(--body)', lineHeight: '1.62', color: '#2B2725' }}
+              >
                 {
                   'Not every bold move paid off. Corus, the European steelmaker bought for about US$12 billion in 2007, struggled for years. The Nano, a car meant to put families within reach of safer travel, never sold in the numbers hoped for.'
                 }
               </p>
-              <p style={{ margin: '0 0 22px', fontSize: '19px', lineHeight: '1.62', color: '#2B2725' }}>
+              <p
+                style={{ margin: '0 0 22px', fontSize: 'var(--body)', lineHeight: '1.62', color: '#2B2725' }}
+              >
                 A company that wants new ideas has to survive the ones that do not work. That means sizing
                 each bet so the business can carry the loss.
               </p>
@@ -220,14 +246,16 @@ export default class ArticleTata extends SitePage {
                   fontWeight: '400',
                   letterSpacing: '-0.02em',
                   margin: '46px 0 16px',
-                  fontSize: 'clamp(29px, 2.6vw, 36px)',
+                  fontSize: 'var(--subheading)',
                   lineHeight: '1.12',
                   textWrap: 'balance',
                 }}
               >
                 Build the purpose into the structure
               </h2>
-              <p style={{ margin: '0 0 22px', fontSize: '19px', lineHeight: '1.62', color: '#2B2725' }}>
+              <p
+                style={{ margin: '0 0 22px', fontSize: 'var(--body)', lineHeight: '1.62', color: '#2B2725' }}
+              >
                 About 66% of Tata Sons, the group’s main holding company, belongs to charitable trusts. Giving
                 back is part of who owns the company, so it does not depend on a good year.
               </p>
@@ -238,7 +266,7 @@ export default class ArticleTata extends SitePage {
                     fontWeight: '400',
                     letterSpacing: '-0.02em',
                     margin: '0',
-                    fontSize: 'clamp(28px, 2.4vw, 34px)',
+                    fontSize: 'var(--subheading)',
                     lineHeight: '1.12',
                   }}
                 >
@@ -248,7 +276,7 @@ export default class ArticleTata extends SitePage {
                   style={{
                     margin: '20px 0 0',
                     paddingLeft: '24px',
-                    fontSize: '18px',
+                    fontSize: 'var(--body)',
                     lineHeight: '1.5',
                     color: '#2B2725',
                   }}
@@ -264,7 +292,9 @@ export default class ArticleTata extends SitePage {
                   </li>
                 </ol>
               </div>
-              <p style={{ margin: '30px 0 0', fontSize: '16px', lineHeight: '1.55', color: '#5B5552' }}>
+              <p
+                style={{ margin: '30px 0 0', fontSize: 'var(--body)', lineHeight: '1.55', color: '#5B5552' }}
+              >
                 {'Sources: '}
                 <a
                   href="https://www.autocarpro.in/news-international/tata-jlr-journey-billion-pounds-billion-pounds-29749"
@@ -317,7 +347,7 @@ export default class ArticleTata extends SitePage {
                 letterSpacing: '-0.02em',
                 margin: '0',
                 marginBottom: '34px',
-                fontSize: 'clamp(34px, 3.7vw, 52px)',
+                fontSize: 'var(--heading)',
                 lineHeight: '1.05',
               }}
             >
@@ -337,7 +367,9 @@ export default class ArticleTata extends SitePage {
                   }}
                 />
                 <div style={{ marginTop: '22px' }}>
-                  <span style={{ display: 'block', fontSize: '17px', fontWeight: '600', color: '#C9151E' }}>
+                  <span
+                    style={{ display: 'block', fontSize: 'var(--body)', fontWeight: '600', color: '#C9151E' }}
+                  >
                     Strategy
                   </span>
                   <h2
@@ -349,7 +381,7 @@ export default class ArticleTata extends SitePage {
                       margin: '0',
                       marginTop: '8px',
                       maxWidth: '560px',
-                      fontSize: 'clamp(29px, 2.6vw, 36px)',
+                      fontSize: 'var(--subheading)',
                       lineHeight: '1.1',
                       textWrap: 'balance',
                     }}
@@ -360,7 +392,7 @@ export default class ArticleTata extends SitePage {
                     style={{
                       margin: '14px 0 0',
                       maxWidth: '540px',
-                      fontSize: '18px',
+                      fontSize: 'var(--body)',
                       lineHeight: '1.5',
                       color: '#3B3634',
                     }}
@@ -368,7 +400,7 @@ export default class ArticleTata extends SitePage {
                     Campaigns can bring people to your door. What happens next depends on the rest of the
                     business.
                   </p>
-                  <p style={{ margin: '14px 0 0', fontSize: '16px', color: '#5B5552' }}>2 min read</p>
+                  <p style={{ margin: '14px 0 0', fontSize: 'var(--body)', color: '#5B5552' }}>2 min read</p>
                 </div>
               </Link>
               <Link className="card" to={PATHS.articleStartups} style={{ display: 'block' }}>
@@ -384,7 +416,9 @@ export default class ArticleTata extends SitePage {
                   }}
                 />
                 <div style={{ marginTop: '22px' }}>
-                  <span style={{ display: 'block', fontSize: '17px', fontWeight: '600', color: '#C9151E' }}>
+                  <span
+                    style={{ display: 'block', fontSize: 'var(--body)', fontWeight: '600', color: '#C9151E' }}
+                  >
                     Strategy
                   </span>
                   <h2
@@ -396,7 +430,7 @@ export default class ArticleTata extends SitePage {
                       margin: '0',
                       marginTop: '8px',
                       maxWidth: '560px',
-                      fontSize: 'clamp(29px, 2.6vw, 36px)',
+                      fontSize: 'var(--subheading)',
                       lineHeight: '1.1',
                       textWrap: 'balance',
                     }}
@@ -407,7 +441,7 @@ export default class ArticleTata extends SitePage {
                     style={{
                       margin: '14px 0 0',
                       maxWidth: '540px',
-                      fontSize: '18px',
+                      fontSize: 'var(--body)',
                       lineHeight: '1.5',
                       color: '#3B3634',
                     }}
@@ -415,7 +449,7 @@ export default class ArticleTata extends SitePage {
                     Growth can hide weak foundations. Founders can strengthen them early, while it is still
                     cheap.
                   </p>
-                  <p style={{ margin: '14px 0 0', fontSize: '16px', color: '#5B5552' }}>2 min read</p>
+                  <p style={{ margin: '14px 0 0', fontSize: 'var(--body)', color: '#5B5552' }}>2 min read</p>
                 </div>
               </Link>
             </div>

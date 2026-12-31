@@ -131,7 +131,7 @@ export default class About extends SitePage {
                   fontFamily: 'Newsreader, Georgia, serif',
                   fontWeight: '400',
                   margin: '0',
-                  fontSize: 'clamp(44px, 5.5vw, 78px)',
+                  fontSize: 'var(--heading)',
                   lineHeight: '1',
                   letterSpacing: '-0.03em',
                   textWrap: 'balance',
@@ -143,7 +143,7 @@ export default class About extends SitePage {
                 style={{
                   margin: '26px 0 0',
                   maxWidth: '480px',
-                  fontSize: 'clamp(18px, 1.5vw, 20px)',
+                  fontSize: 'var(--body)',
                   lineHeight: '1.5',
                 }}
               >
@@ -184,14 +184,14 @@ export default class About extends SitePage {
                   fontWeight: '400',
                   letterSpacing: '-0.02em',
                   margin: '0',
-                  fontSize: 'clamp(42px, 3.7vw, 52px)',
+                  fontSize: 'var(--heading)',
                   lineHeight: '1',
                   whiteSpace: 'nowrap',
                 }}
               >
                 2016
               </span>
-              <span style={{ fontSize: '17px', lineHeight: '1.3' }}>year founded</span>
+              <span style={{ fontSize: 'var(--body)', lineHeight: '1.3' }}>year founded</span>
             </div>
             <div
               style={{
@@ -209,14 +209,14 @@ export default class About extends SitePage {
                   fontWeight: '400',
                   letterSpacing: '-0.02em',
                   margin: '0',
-                  fontSize: 'clamp(42px, 3.7vw, 52px)',
+                  fontSize: 'var(--heading)',
                   lineHeight: '1',
                   whiteSpace: 'nowrap',
                 }}
               >
                 500+
               </span>
-              <span style={{ fontSize: '17px', lineHeight: '1.3' }}>clients</span>
+              <span style={{ fontSize: 'var(--body)', lineHeight: '1.3' }}>clients</span>
             </div>
             <div
               style={{
@@ -234,14 +234,14 @@ export default class About extends SitePage {
                   fontWeight: '400',
                   letterSpacing: '-0.02em',
                   margin: '0',
-                  fontSize: 'clamp(42px, 3.7vw, 52px)',
+                  fontSize: 'var(--heading)',
                   lineHeight: '1',
                   whiteSpace: 'nowrap',
                 }}
               >
                 100+
               </span>
-              <span style={{ fontSize: '17px', lineHeight: '1.3' }}>full-time people</span>
+              <span style={{ fontSize: 'var(--body)', lineHeight: '1.3' }}>full-time people</span>
             </div>
             <div
               style={{
@@ -259,14 +259,14 @@ export default class About extends SitePage {
                   fontWeight: '400',
                   letterSpacing: '-0.02em',
                   margin: '0',
-                  fontSize: 'clamp(42px, 3.7vw, 52px)',
+                  fontSize: 'var(--heading)',
                   lineHeight: '1',
                   whiteSpace: 'nowrap',
                 }}
               >
                 5
               </span>
-              <span style={{ fontSize: '17px', lineHeight: '1.3' }}>international markets</span>
+              <span style={{ fontSize: 'var(--body)', lineHeight: '1.3' }}>international markets</span>
             </div>
           </div>
         </section>
@@ -306,7 +306,7 @@ export default class About extends SitePage {
           >
             <div className="deck">
               <article className="vc on">
-                <p style={{ margin: '0', fontSize: '18px', fontWeight: '700', color: '#C9151E' }}>
+                <p style={{ margin: '0', fontSize: 'var(--body)', fontWeight: '600', color: '#C9151E' }}>
                   Our vision
                 </p>
                 <h2
@@ -316,20 +316,27 @@ export default class About extends SitePage {
                     letterSpacing: '-0.02em',
                     margin: '0',
                     marginTop: '16px',
-                    fontSize: 'clamp(33px, 3.3vw, 48px)',
+                    fontSize: 'var(--subheading)',
                     lineHeight: '1.07',
                     textWrap: 'balance',
                   }}
                 >
                   To be the growth platform for ambitious businesses worldwide
                 </h2>
-                <p style={{ margin: '20px 0 0', fontSize: '18px', lineHeight: '1.55', color: '#3B3634' }}>
+                <p
+                  style={{
+                    margin: '20px 0 0',
+                    fontSize: 'var(--body)',
+                    lineHeight: '1.55',
+                    color: '#3B3634',
+                  }}
+                >
                   Growth should not be reserved for industry giants. With the right strategy, any business can
                   be seen, explain its value and win.
                 </p>
               </article>
               <article className="vc">
-                <p style={{ margin: '0', fontSize: '18px', fontWeight: '700', color: '#C9151E' }}>
+                <p style={{ margin: '0', fontSize: 'var(--body)', fontWeight: '600', color: '#C9151E' }}>
                   Our mission
                 </p>
                 <h2
@@ -339,14 +346,21 @@ export default class About extends SitePage {
                     letterSpacing: '-0.02em',
                     margin: '0',
                     marginTop: '16px',
-                    fontSize: 'clamp(33px, 3.3vw, 48px)',
+                    fontSize: 'var(--subheading)',
                     lineHeight: '1.07',
                     textWrap: 'balance',
                   }}
                 >
                   To help growing businesses market what they do, clearly and consistently
                 </h2>
-                <p style={{ margin: '20px 0 0', fontSize: '18px', lineHeight: '1.55', color: '#3B3634' }}>
+                <p
+                  style={{
+                    margin: '20px 0 0',
+                    fontSize: 'var(--body)',
+                    lineHeight: '1.55',
+                    color: '#3B3634',
+                  }}
+                >
                   No fixed package and no borrowed template. We bring our full strategic, creative, digital
                   and technical skill to your goals and your audience.
                 </p>
@@ -381,7 +395,7 @@ export default class About extends SitePage {
               letterSpacing: '-0.02em',
               margin: '0',
               maxWidth: '820px',
-              fontSize: 'clamp(36px, 4.7vw, 64px)',
+              fontSize: 'var(--heading)',
               lineHeight: '1.04',
               color: '#171413',
               textWrap: 'balance',
@@ -413,8 +427,8 @@ export default class About extends SitePage {
               />
             </div>
             <div style={{ flex: '1.55 1 440px', minWidth: '0' }}>
-              <p style={{ margin: '0', fontSize: '21px', fontWeight: '700' }}>Ravitheja Mungara</p>
-              <p style={{ margin: '4px 0 0', fontSize: '18px', fontWeight: '600', color: '#C9151E' }}>
+              <p style={{ margin: '0', fontSize: 'var(--body)', fontWeight: '600' }}>Ravitheja Mungara</p>
+              <p style={{ margin: '4px 0 0', fontSize: 'var(--body)', fontWeight: '600', color: '#C9151E' }}>
                 Founder and CEO
               </p>
               <h3
@@ -425,7 +439,7 @@ export default class About extends SitePage {
                   margin: '0',
                   marginTop: '22px',
                   maxWidth: '600px',
-                  fontSize: 'clamp(31px, 3.1vw, 43px)',
+                  fontSize: 'var(--subheading)',
                   lineHeight: '1.08',
                   textWrap: 'balance',
                 }}
@@ -436,7 +450,7 @@ export default class About extends SitePage {
                 style={{
                   margin: '18px 0 0',
                   maxWidth: '620px',
-                  fontSize: '18px',
+                  fontSize: 'var(--body)',
                   lineHeight: '1.58',
                   color: '#3B3634',
                 }}
@@ -449,7 +463,7 @@ export default class About extends SitePage {
                 style={{
                   margin: '18px 0 0',
                   maxWidth: '620px',
-                  fontSize: '18px',
+                  fontSize: 'var(--body)',
                   lineHeight: '1.58',
                   color: '#3B3634',
                 }}
@@ -465,7 +479,7 @@ export default class About extends SitePage {
                   margin: '26px 0 0',
                   padding: '0',
                   maxWidth: '620px',
-                  fontSize: 'clamp(24px, 2vw, 28px)',
+                  fontSize: 'var(--subheading)',
                   lineHeight: '1.25',
                   color: '#C9151E',
                 }}
@@ -499,8 +513,8 @@ export default class About extends SitePage {
               />
             </div>
             <div style={{ flex: '1.55 1 440px', minWidth: '0' }}>
-              <p style={{ margin: '0', fontSize: '21px', fontWeight: '700' }}>Mohan Babu Sompalle</p>
-              <p style={{ margin: '4px 0 0', fontSize: '18px', fontWeight: '600', color: '#C9151E' }}>
+              <p style={{ margin: '0', fontSize: 'var(--body)', fontWeight: '600' }}>Mohan Babu Sompalle</p>
+              <p style={{ margin: '4px 0 0', fontSize: 'var(--body)', fontWeight: '600', color: '#C9151E' }}>
                 Co-Founder
               </p>
               <h3
@@ -511,7 +525,7 @@ export default class About extends SitePage {
                   margin: '0',
                   marginTop: '22px',
                   maxWidth: '600px',
-                  fontSize: 'clamp(31px, 3.1vw, 43px)',
+                  fontSize: 'var(--subheading)',
                   lineHeight: '1.08',
                   textWrap: 'balance',
                 }}
@@ -522,7 +536,7 @@ export default class About extends SitePage {
                 style={{
                   margin: '18px 0 0',
                   maxWidth: '620px',
-                  fontSize: '18px',
+                  fontSize: 'var(--body)',
                   lineHeight: '1.58',
                   color: '#3B3634',
                 }}
@@ -534,7 +548,7 @@ export default class About extends SitePage {
                 style={{
                   margin: '18px 0 0',
                   maxWidth: '620px',
-                  fontSize: '18px',
+                  fontSize: 'var(--body)',
                   lineHeight: '1.58',
                   color: '#3B3634',
                 }}
@@ -574,7 +588,7 @@ export default class About extends SitePage {
                     letterSpacing: '-0.02em',
                     margin: '0',
                     maxWidth: '520px',
-                    fontSize: 'clamp(36px, 4.7vw, 64px)',
+                    fontSize: 'var(--heading)',
                     lineHeight: '1.04',
                     color: '#171413',
                     textWrap: 'balance',
@@ -586,7 +600,7 @@ export default class About extends SitePage {
                   style={{
                     margin: '24px 0 0',
                     maxWidth: '560px',
-                    fontSize: '20px',
+                    fontSize: 'var(--body)',
                     lineHeight: '1.5',
                     color: '#3B3634',
                   }}
@@ -612,7 +626,7 @@ export default class About extends SitePage {
                         letterSpacing: '-0.02em',
                         margin: '0',
                         flex: '0 0 120px',
-                        fontSize: 'clamp(34px, 3vw, 42px)',
+                        fontSize: 'var(--subheading)',
                         lineHeight: '1',
                       }}
                     >
@@ -622,7 +636,7 @@ export default class About extends SitePage {
                       style={{
                         flex: '1 1 260px',
                         margin: '0',
-                        fontSize: '18px',
+                        fontSize: 'var(--body)',
                         lineHeight: '1.5',
                         color: '#3B3634',
                       }}
@@ -647,7 +661,7 @@ export default class About extends SitePage {
                         letterSpacing: '-0.02em',
                         margin: '0',
                         flex: '0 0 120px',
-                        fontSize: 'clamp(34px, 3vw, 42px)',
+                        fontSize: 'var(--subheading)',
                         lineHeight: '1',
                       }}
                     >
@@ -657,7 +671,7 @@ export default class About extends SitePage {
                       style={{
                         flex: '1 1 260px',
                         margin: '0',
-                        fontSize: '18px',
+                        fontSize: 'var(--body)',
                         lineHeight: '1.5',
                         color: '#3B3634',
                       }}
@@ -682,7 +696,7 @@ export default class About extends SitePage {
                         letterSpacing: '-0.02em',
                         margin: '0',
                         flex: '0 0 120px',
-                        fontSize: 'clamp(34px, 3vw, 42px)',
+                        fontSize: 'var(--subheading)',
                         lineHeight: '1',
                       }}
                     >
@@ -692,7 +706,7 @@ export default class About extends SitePage {
                       style={{
                         flex: '1 1 260px',
                         margin: '0',
-                        fontSize: '18px',
+                        fontSize: 'var(--body)',
                         lineHeight: '1.5',
                         color: '#3B3634',
                       }}
@@ -730,13 +744,15 @@ export default class About extends SitePage {
                     letterSpacing: '-0.02em',
                     margin: '0',
                     marginTop: '20px',
-                    fontSize: 'clamp(28px, 2.4vw, 33px)',
+                    fontSize: 'var(--subheading)',
                     lineHeight: '1.12',
                   }}
                 >
                   What a flat team changes
                 </h3>
-                <p style={{ margin: '12px 0 0', fontSize: '18px', lineHeight: '1.5', color: '#3B3634' }}>
+                <p
+                  style={{ margin: '12px 0 0', fontSize: 'var(--body)', lineHeight: '1.5', color: '#3B3634' }}
+                >
                   When there is no ladder to climb before you can speak, the best idea wins more often. It
                   also means everyone owns the result.
                 </p>
@@ -761,13 +777,15 @@ export default class About extends SitePage {
                     letterSpacing: '-0.02em',
                     margin: '0',
                     marginTop: '20px',
-                    fontSize: 'clamp(28px, 2.4vw, 33px)',
+                    fontSize: 'var(--subheading)',
                     lineHeight: '1.12',
                   }}
                 >
                   Learn, build, fail, go again
                 </h3>
-                <p style={{ margin: '12px 0 0', fontSize: '18px', lineHeight: '1.5', color: '#3B3634' }}>
+                <p
+                  style={{ margin: '12px 0 0', fontSize: 'var(--body)', lineHeight: '1.5', color: '#3B3634' }}
+                >
                   A team that is afraid of mistakes stops trying things. Here is why we treat a failed idea as
                   part of the work.
                 </p>
@@ -792,13 +810,15 @@ export default class About extends SitePage {
                     letterSpacing: '-0.02em',
                     margin: '0',
                     marginTop: '20px',
-                    fontSize: 'clamp(28px, 2.4vw, 33px)',
+                    fontSize: 'var(--subheading)',
                     lineHeight: '1.12',
                   }}
                 >
                   The days we put the laptops away
                 </h3>
-                <p style={{ margin: '12px 0 0', fontSize: '18px', lineHeight: '1.5', color: '#3B3634' }}>
+                <p
+                  style={{ margin: '12px 0 0', fontSize: 'var(--body)', lineHeight: '1.5', color: '#3B3634' }}
+                >
                   Our cultural events bring together people who rarely share a project. The conversations
                   carry on long after the day is over.
                 </p>
@@ -827,7 +847,7 @@ export default class About extends SitePage {
                     letterSpacing: '-0.02em',
                     margin: '0',
                     maxWidth: '460px',
-                    fontSize: 'clamp(36px, 4.7vw, 64px)',
+                    fontSize: 'var(--heading)',
                     lineHeight: '1.04',
                     color: '#FFFFFF',
                     textWrap: 'balance',
@@ -855,13 +875,13 @@ export default class About extends SitePage {
                       fontWeight: '400',
                       letterSpacing: '-0.02em',
                       margin: '0',
-                      fontSize: 'clamp(28px, 3vw, 42px)',
+                      fontSize: 'var(--subheading)',
                       lineHeight: '1.1',
                     }}
                   >
                     India
                   </span>
-                  <span style={{ fontSize: '17px', color: '#D6D0CD' }}></span>
+                  <span style={{ fontSize: 'var(--body)', color: '#D6D0CD' }}></span>
                 </li>
                 <li
                   style={{
@@ -879,13 +899,13 @@ export default class About extends SitePage {
                       fontWeight: '400',
                       letterSpacing: '-0.02em',
                       margin: '0',
-                      fontSize: 'clamp(28px, 3vw, 42px)',
+                      fontSize: 'var(--subheading)',
                       lineHeight: '1.1',
                     }}
                   >
                     United States
                   </span>
-                  <span style={{ fontSize: '17px', color: '#D6D0CD' }}>California</span>
+                  <span style={{ fontSize: 'var(--body)', color: '#D6D0CD' }}>California</span>
                 </li>
                 <li
                   style={{
@@ -903,13 +923,13 @@ export default class About extends SitePage {
                       fontWeight: '400',
                       letterSpacing: '-0.02em',
                       margin: '0',
-                      fontSize: 'clamp(28px, 3vw, 42px)',
+                      fontSize: 'var(--subheading)',
                       lineHeight: '1.1',
                     }}
                   >
                     United Arab Emirates
                   </span>
-                  <span style={{ fontSize: '17px', color: '#D6D0CD' }}>Dubai</span>
+                  <span style={{ fontSize: 'var(--body)', color: '#D6D0CD' }}>Dubai</span>
                 </li>
                 <li
                   style={{
@@ -927,13 +947,13 @@ export default class About extends SitePage {
                       fontWeight: '400',
                       letterSpacing: '-0.02em',
                       margin: '0',
-                      fontSize: 'clamp(28px, 3vw, 42px)',
+                      fontSize: 'var(--subheading)',
                       lineHeight: '1.1',
                     }}
                   >
                     Singapore
                   </span>
-                  <span style={{ fontSize: '17px', color: '#D6D0CD' }}></span>
+                  <span style={{ fontSize: 'var(--body)', color: '#D6D0CD' }}></span>
                 </li>
                 <li
                   style={{
@@ -951,13 +971,13 @@ export default class About extends SitePage {
                       fontWeight: '400',
                       letterSpacing: '-0.02em',
                       margin: '0',
-                      fontSize: 'clamp(28px, 3vw, 42px)',
+                      fontSize: 'var(--subheading)',
                       lineHeight: '1.1',
                     }}
                   >
                     Malaysia
                   </span>
-                  <span style={{ fontSize: '17px', color: '#D6D0CD' }}></span>
+                  <span style={{ fontSize: 'var(--body)', color: '#D6D0CD' }}></span>
                 </li>
               </ul>
             </div>
@@ -971,8 +991,8 @@ export default class About extends SitePage {
                   boxSizing: 'border-box',
                 }}
               >
-                <p style={{ margin: '0', fontSize: '19px', fontWeight: '700' }}>Google Partner</p>
-                <p style={{ margin: '6px 0 0', fontSize: '15px', color: '#D6D0CD' }}>Google Ads</p>
+                <p style={{ margin: '0', fontSize: 'var(--body)', fontWeight: '600' }}>Google Partner</p>
+                <p style={{ margin: '6px 0 0', fontSize: 'var(--body)', color: '#D6D0CD' }}>Google Ads</p>
               </div>
               <div
                 style={{
@@ -983,8 +1003,8 @@ export default class About extends SitePage {
                   boxSizing: 'border-box',
                 }}
               >
-                <p style={{ margin: '0', fontSize: '19px', fontWeight: '700' }}>Startup India</p>
-                <p style={{ margin: '6px 0 0', fontSize: '15px', color: '#D6D0CD' }}>DIPP112742</p>
+                <p style={{ margin: '0', fontSize: 'var(--body)', fontWeight: '600' }}>Startup India</p>
+                <p style={{ margin: '6px 0 0', fontSize: 'var(--body)', color: '#D6D0CD' }}>DIPP112742</p>
               </div>
               <div
                 style={{
@@ -995,8 +1015,8 @@ export default class About extends SitePage {
                   boxSizing: 'border-box',
                 }}
               >
-                <p style={{ margin: '0', fontSize: '19px', fontWeight: '700' }}>MSME registered</p>
-                <p style={{ margin: '6px 0 0', fontSize: '15px', color: '#D6D0CD' }}>
+                <p style={{ margin: '0', fontSize: 'var(--body)', fontWeight: '600' }}>MSME registered</p>
+                <p style={{ margin: '6px 0 0', fontSize: 'var(--body)', color: '#D6D0CD' }}>
                   Micro, small and medium enterprises
                 </p>
               </div>

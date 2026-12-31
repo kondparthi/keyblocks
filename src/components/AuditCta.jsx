@@ -25,7 +25,7 @@ export default function AuditCta() {
             fontFamily: 'Newsreader, Georgia, serif',
             fontWeight: '400',
             margin: '0',
-            fontSize: 'clamp(40px, 4.5vw, 66px)',
+            fontSize: 'var(--heading)',
             lineHeight: '1.02',
             letterSpacing: '-0.03em',
             textWrap: 'balance',
@@ -46,7 +46,7 @@ export default function AuditCta() {
               background: '#C9151E',
               color: '#FFFFFF',
               border: '1px solid #C9151E',
-              fontSize: '17px',
+              fontSize: 'var(--body)',
               fontWeight: '600',
               textDecoration: 'none',
             }}
@@ -66,7 +66,7 @@ export default function AuditCta() {
               background: '#171413',
               color: '#FFFFFF',
               border: '1px solid #171413',
-              fontSize: '17px',
+              fontSize: 'var(--body)',
               fontWeight: '600',
               textDecoration: 'none',
             }}

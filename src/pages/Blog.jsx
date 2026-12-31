@@ -52,7 +52,7 @@ export default class Blog extends SitePage {
                   fontFamily: 'Newsreader, Georgia, serif',
                   fontWeight: '400',
                   margin: '0',
-                  fontSize: 'clamp(44px, 5.5vw, 78px)',
+                  fontSize: 'var(--heading)',
                   lineHeight: '1',
                   letterSpacing: '-0.03em',
                   textWrap: 'balance',
@@ -64,7 +64,7 @@ export default class Blog extends SitePage {
                 style={{
                   margin: '26px 0 0',
                   maxWidth: '420px',
-                  fontSize: 'clamp(18px, 1.5vw, 20px)',
+                  fontSize: 'var(--body)',
                   lineHeight: '1.5',
                 }}
               >
@@ -98,7 +98,9 @@ export default class Blog extends SitePage {
               }}
             />
             <div>
-              <span style={{ display: 'block', fontSize: '17px', fontWeight: '600', color: '#C9151E' }}>
+              <span
+                style={{ display: 'block', fontSize: 'var(--body)', fontWeight: '600', color: '#C9151E' }}
+              >
                 Strategy
               </span>
               <h2
@@ -109,7 +111,7 @@ export default class Blog extends SitePage {
                   letterSpacing: '-0.02em',
                   margin: '0',
                   marginTop: '10px',
-                  fontSize: 'clamp(34px, 3.7vw, 52px)',
+                  fontSize: 'var(--heading)',
                   lineHeight: '1.05',
                   textWrap: 'balance',
                 }}
@@ -120,7 +122,7 @@ export default class Blog extends SitePage {
                 style={{
                   margin: '20px 0 0',
                   maxWidth: '480px',
-                  fontSize: '20px',
+                  fontSize: 'var(--body)',
                   lineHeight: '1.5',
                   color: '#3B3634',
                 }}
@@ -128,7 +130,7 @@ export default class Blog extends SitePage {
                 Campaigns can bring people to your door. What happens next depends on the rest of the
                 business.
               </p>
-              <p style={{ margin: '18px 0 0', fontSize: '16px', color: '#5B5552' }}>2 min read</p>
+              <p style={{ margin: '18px 0 0', fontSize: 'var(--body)', color: '#5B5552' }}>2 min read</p>
             </div>
           </Link>
           <div className="two" style={{ marginTop: 'clamp(56px, 5.6vw, 80px)' }}>
@@ -145,7 +147,9 @@ export default class Blog extends SitePage {
                 }}
               />
               <div style={{ marginTop: '22px' }}>
-                <span style={{ display: 'block', fontSize: '17px', fontWeight: '600', color: '#C9151E' }}>
+                <span
+                  style={{ display: 'block', fontSize: 'var(--body)', fontWeight: '600', color: '#C9151E' }}
+                >
                   Strategy
                 </span>
                 <h2
@@ -157,7 +161,7 @@ export default class Blog extends SitePage {
                     margin: '0',
                     marginTop: '8px',
                     maxWidth: '560px',
-                    fontSize: 'clamp(29px, 2.6vw, 36px)',
+                    fontSize: 'var(--subheading)',
                     lineHeight: '1.1',
                     textWrap: 'balance',
                   }}
@@ -168,7 +172,7 @@ export default class Blog extends SitePage {
                   style={{
                     margin: '14px 0 0',
                     maxWidth: '540px',
-                    fontSize: '18px',
+                    fontSize: 'var(--body)',
                     lineHeight: '1.5',
                     color: '#3B3634',
                   }}
@@ -176,7 +180,7 @@ export default class Blog extends SitePage {
                   Growth can hide weak foundations. Founders can strengthen them early, while it is still
                   cheap.
                 </p>
-                <p style={{ margin: '14px 0 0', fontSize: '16px', color: '#5B5552' }}>2 min read</p>
+                <p style={{ margin: '14px 0 0', fontSize: 'var(--body)', color: '#5B5552' }}>2 min read</p>
               </div>
             </Link>
             <Link className="card" to={PATHS.articleTata} style={{ display: 'block' }}>
@@ -192,7 +196,9 @@ export default class Blog extends SitePage {
                 }}
               />
               <div style={{ marginTop: '22px' }}>
-                <span style={{ display: 'block', fontSize: '17px', fontWeight: '600', color: '#C9151E' }}>
+                <span
+                  style={{ display: 'block', fontSize: 'var(--body)', fontWeight: '600', color: '#C9151E' }}
+                >
                   Leadership
                 </span>
                 <h2
@@ -204,7 +210,7 @@ export default class Blog extends SitePage {
                     margin: '0',
                     marginTop: '8px',
                     maxWidth: '560px',
-                    fontSize: 'clamp(29px, 2.6vw, 36px)',
+                    fontSize: 'var(--subheading)',
                     lineHeight: '1.1',
                     textWrap: 'balance',
                   }}
@@ -215,14 +221,14 @@ export default class Blog extends SitePage {
                   style={{
                     margin: '14px 0 0',
                     maxWidth: '540px',
-                    fontSize: '18px',
+                    fontSize: 'var(--body)',
                     lineHeight: '1.5',
                     color: '#3B3634',
                   }}
                 >
                   Three decisions, not all of them successful, and what a growing business can take from each.
                 </p>
-                <p style={{ margin: '14px 0 0', fontSize: '16px', color: '#5B5552' }}>2 min read</p>
+                <p style={{ margin: '14px 0 0', fontSize: 'var(--body)', color: '#5B5552' }}>2 min read</p>
               </div>
             </Link>
           </div>

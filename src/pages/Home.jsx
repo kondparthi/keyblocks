@@ -371,7 +371,7 @@ export default class Home extends SitePage {
                   fontFamily: 'Newsreader, Georgia, serif',
                   fontWeight: '400',
                   margin: '0',
-                  fontSize: 'clamp(44px, 5.5vw, 78px)',
+                  fontSize: 'var(--heading)',
                   lineHeight: '1',
                   letterSpacing: '-0.03em',
                   textWrap: 'balance',
@@ -383,7 +383,7 @@ export default class Home extends SitePage {
                 style={{
                   margin: '26px 0 0',
                   maxWidth: '470px',
-                  fontSize: 'clamp(18px, 1.5vw, 20px)',
+                  fontSize: 'var(--body)',
                   lineHeight: '1.5',
                 }}
               >
@@ -410,7 +410,7 @@ export default class Home extends SitePage {
                     background: '#C9151E',
                     color: '#FFFFFF',
                     border: '1px solid #C9151E',
-                    fontSize: '17px',
+                    fontSize: 'var(--body)',
                     fontWeight: '600',
                     textDecoration: 'none',
                   }}
@@ -424,7 +424,7 @@ export default class Home extends SitePage {
                     alignItems: 'center',
                     minHeight: '44px',
                     color: '#171413',
-                    fontSize: '17px',
+                    fontSize: 'var(--body)',
                     fontWeight: '600',
                     textDecoration: 'underline',
                     textDecorationThickness: '1px',
@@ -465,7 +465,7 @@ export default class Home extends SitePage {
                     fontWeight: '400',
                     letterSpacing: '-0.02em',
                     margin: '0',
-                    fontSize: 'clamp(42px, 3.9vw, 56px)',
+                    fontSize: 'var(--heading)',
                     lineHeight: '1',
                     whiteSpace: 'nowrap',
                   }}
@@ -473,7 +473,7 @@ export default class Home extends SitePage {
                 >
                   500+
                 </span>
-                <span style={{ fontSize: '18px', lineHeight: '1.35' }}>clients</span>
+                <span style={{ fontSize: 'var(--body)', lineHeight: '1.35' }}>clients</span>
               </div>
               <div
                 style={{
@@ -490,7 +490,7 @@ export default class Home extends SitePage {
                     fontWeight: '400',
                     letterSpacing: '-0.02em',
                     margin: '0',
-                    fontSize: 'clamp(42px, 3.9vw, 56px)',
+                    fontSize: 'var(--heading)',
                     lineHeight: '1',
                     whiteSpace: 'nowrap',
                   }}
@@ -498,7 +498,7 @@ export default class Home extends SitePage {
                 >
                   100+
                 </span>
-                <span style={{ fontSize: '18px', lineHeight: '1.35' }}>people in our team</span>
+                <span style={{ fontSize: 'var(--body)', lineHeight: '1.35' }}>people in our team</span>
               </div>
               <div
                 style={{
@@ -515,7 +515,7 @@ export default class Home extends SitePage {
                     fontWeight: '400',
                     letterSpacing: '-0.02em',
                     margin: '0',
-                    fontSize: 'clamp(42px, 3.9vw, 56px)',
+                    fontSize: 'var(--heading)',
                     lineHeight: '1',
                     whiteSpace: 'nowrap',
                   }}
@@ -523,7 +523,7 @@ export default class Home extends SitePage {
                 >
                   5
                 </span>
-                <span style={{ fontSize: '18px', lineHeight: '1.35' }}>international markets</span>
+                <span style={{ fontSize: 'var(--body)', lineHeight: '1.35' }}>international markets</span>
               </div>
             </div>
           </div>
@@ -698,7 +698,7 @@ export default class Home extends SitePage {
                 fontFamily: 'Newsreader, Georgia, serif',
                 fontWeight: '400',
                 margin: '0',
-                fontSize: 'clamp(42px, 5.5vw, 80px)',
+                fontSize: 'var(--heading)',
                 lineHeight: '1.02',
                 letterSpacing: '-0.03em',
                 textWrap: 'balance',
@@ -731,7 +731,7 @@ export default class Home extends SitePage {
                   alignItems: 'center',
                   minHeight: '44px',
                   color: '#171413',
-                  fontSize: '17px',
+                  fontSize: 'var(--body)',
                   fontWeight: '600',
                   textDecoration: 'underline',
                   textDecorationThickness: '1px',
@@ -761,7 +761,7 @@ export default class Home extends SitePage {
               fontFamily: 'Newsreader, Georgia, serif',
               fontWeight: '400',
               margin: '0',
-              fontSize: 'clamp(42px, 5.5vw, 80px)',
+              fontSize: 'var(--heading)',
               lineHeight: '1.02',
               letterSpacing: '-0.03em',
               color: '#171413',
@@ -833,7 +833,7 @@ export default class Home extends SitePage {
                   fontFamily: 'Newsreader, Georgia, serif',
                   fontWeight: '400',
                   margin: '0',
-                  fontSize: 'clamp(42px, 5.5vw, 80px)',
+                  fontSize: 'var(--heading)',
                   lineHeight: '1.02',
                   letterSpacing: '-0.03em',
                   color: '#FFFFFF',
@@ -846,7 +846,7 @@ export default class Home extends SitePage {
                 style={{
                   margin: '18px 0 0',
                   maxWidth: '480px',
-                  fontSize: '20px',
+                  fontSize: 'var(--body)',
                   lineHeight: '1.45',
                   color: '#D6D0CD',
                 }}
@@ -869,7 +869,7 @@ export default class Home extends SitePage {
                   style={{
                     display: 'block',
                     marginTop: '4px',
-                    fontSize: '16px',
+                    fontSize: 'var(--body)',
                     fontWeight: '400',
                     color: '#D6D0CD',
                   }}
@@ -902,7 +902,7 @@ export default class Home extends SitePage {
                   margin: '0',
                   marginTop: '10px',
                   maxWidth: '1080px',
-                  fontSize: 'clamp(27px, 2.9vw, 42px)',
+                  fontSize: 'var(--subheading)',
                   lineHeight: '1.2',
                 }}
               >
@@ -929,7 +929,7 @@ export default class Home extends SitePage {
                 margin: '12px 0 0',
                 paddingTop: '20px',
                 borderTop: '1px solid #5A524F',
-                fontSize: '18px',
+                fontSize: 'var(--body)',
                 lineHeight: '1.5',
                 color: '#D6D0CD',
               }}
@@ -949,7 +949,7 @@ export default class Home extends SitePage {
                   background: '#171413',
                   color: '#FFFFFF',
                   border: '1px solid #FFFFFF',
-                  fontSize: '17px',
+                  fontSize: 'var(--body)',
                   fontWeight: '600',
                   textDecoration: 'none',
                 }}

@@ -50,7 +50,7 @@ export default function Footer({ routePush = false }) {
                         borderRadius: '8px',
                         background: '#C9151E',
                         color: '#FFFFFF',
-                        fontSize: '17px',
+                        fontSize: 'var(--body)',
                       }}
                     >
                       rp

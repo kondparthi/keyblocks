@@ -1,0 +1,23 @@
+/* The whole website uses 2 fonts and 3 text styles. Change a size here and every page follows.
+   Heading:    Newsreader, regular
+   Subheading: Newsreader, regular
+   Body:       Hanken Grotesk, regular (semi-bold for buttons, labels and emphasis) */
+:root {
+  --heading: clamp(36px, 4.6vw, 66px);
+  --subheading: clamp(26px, 2.3vw, 32px);
+  --body: 17px;
+}
+b,
+strong,
+th {
+  font-weight: 600;
+}
+small {
+  font-size: var(--body);
+}
+body,
+button,
+input,
+select {
+  font-size: var(--body);
+}

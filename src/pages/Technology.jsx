@@ -899,7 +899,7 @@ export default class Technology extends SitePage {
             }}
           >
             <div className="hc">
-              <p style={{ margin: '0 0 18px', fontSize: '18px', fontWeight: '700', color: '#FFFFFF' }}>
+              <p style={{ margin: '0 0 18px', fontSize: 'var(--body)', fontWeight: '600', color: '#FFFFFF' }}>
                 <Link to={PATHS.services} style={{ color: 'inherit', textUnderlineOffset: '4px' }}>
                   Services
                 </Link>
@@ -1064,7 +1064,7 @@ export default class Technology extends SitePage {
                   fontFamily: 'Newsreader, Georgia, serif',
                   fontWeight: '400',
                   margin: '0',
-                  fontSize: 'clamp(42px, 5.9vw, 86px)',
+                  fontSize: 'var(--heading)',
                   lineHeight: '1',
                   letterSpacing: '-0.03em',
                   textWrap: 'balance',
@@ -1080,7 +1080,7 @@ export default class Technology extends SitePage {
                   minWidth: '0',
                   maxWidth: '420px',
                   margin: '0 0 8px',
-                  fontSize: '20px',
+                  fontSize: 'var(--body)',
                   lineHeight: '1.5',
                   color: '#3B3634',
                 }}
@@ -1604,7 +1604,7 @@ export default class Technology extends SitePage {
                 fontFamily: 'Newsreader, Georgia, serif',
                 fontWeight: '400',
                 margin: '0',
-                fontSize: 'clamp(42px, 5.9vw, 86px)',
+                fontSize: 'var(--heading)',
                 lineHeight: '1',
                 letterSpacing: '-0.03em',
                 textWrap: 'balance',
@@ -1620,7 +1620,7 @@ export default class Technology extends SitePage {
                 minWidth: '0',
                 maxWidth: '420px',
                 margin: '0 0 8px',
-                fontSize: '20px',
+                fontSize: 'var(--body)',
                 lineHeight: '1.5',
                 color: '#3B3634',
               }}
@@ -1891,7 +1891,7 @@ export default class Technology extends SitePage {
                     fontFamily: 'Newsreader, Georgia, serif',
                     fontWeight: '400',
                     margin: '0',
-                    fontSize: 'clamp(42px, 5.9vw, 86px)',
+                    fontSize: 'var(--heading)',
                     lineHeight: '1',
                     letterSpacing: '-0.03em',
                     textWrap: 'balance',
@@ -1905,7 +1905,7 @@ export default class Technology extends SitePage {
                   style={{
                     margin: '28px 0 28px',
                     maxWidth: '460px',
-                    fontSize: '20px',
+                    fontSize: 'var(--body)',
                     lineHeight: '1.5',
                     color: '#EDE9E6',
                   }}
@@ -1922,7 +1922,7 @@ export default class Technology extends SitePage {
                     padding: '0 28px',
                     background: '#C9151E',
                     color: '#FFFFFF',
-                    fontSize: '17px',
+                    fontSize: 'var(--body)',
                     fontWeight: '600',
                     textDecoration: 'none',
                   }}
@@ -1971,7 +1971,7 @@ export default class Technology extends SitePage {
               fontFamily: 'Newsreader, Georgia, serif',
               fontWeight: '400',
               margin: '0',
-              fontSize: 'clamp(42px, 5.9vw, 86px)',
+              fontSize: 'var(--heading)',
               lineHeight: '1',
               letterSpacing: '-0.03em',
               textWrap: 'balance',
@@ -2028,13 +2028,15 @@ export default class Technology extends SitePage {
                   letterSpacing: '-0.02em',
                   margin: '0',
                   display: 'block',
-                  fontSize: 'clamp(30px, 3vw, 42px)',
+                  fontSize: 'var(--subheading)',
                   lineHeight: '1.08',
                 }}
               >
                 Strategy
               </span>
-              <span style={{ display: 'block', marginTop: '10px', fontSize: '18px', lineHeight: '1.5' }}>
+              <span
+                style={{ display: 'block', marginTop: '10px', fontSize: 'var(--body)', lineHeight: '1.5' }}
+              >
                 When you are not sure what to fix first.
               </span>
             </Link>
@@ -2046,13 +2048,15 @@ export default class Technology extends SitePage {
                   letterSpacing: '-0.02em',
                   margin: '0',
                   display: 'block',
-                  fontSize: 'clamp(30px, 3vw, 42px)',
+                  fontSize: 'var(--subheading)',
                   lineHeight: '1.08',
                 }}
               >
                 Marketing and branding
               </span>
-              <span style={{ display: 'block', marginTop: '10px', fontSize: '18px', lineHeight: '1.5' }}>
+              <span
+                style={{ display: 'block', marginTop: '10px', fontSize: 'var(--body)', lineHeight: '1.5' }}
+              >
                 When people need to find you and remember you.
               </span>
             </Link>
@@ -2079,7 +2083,7 @@ export default class Technology extends SitePage {
                 fontFamily: 'Newsreader, Georgia, serif',
                 fontWeight: '400',
                 margin: '0',
-                fontSize: 'clamp(40px, 4.5vw, 66px)',
+                fontSize: 'var(--heading)',
                 lineHeight: '1.02',
                 letterSpacing: '-0.03em',
                 textWrap: 'balance',
@@ -2100,7 +2104,7 @@ export default class Technology extends SitePage {
                   background: '#C9151E',
                   color: '#FFFFFF',
                   border: '1px solid #C9151E',
-                  fontSize: '17px',
+                  fontSize: 'var(--body)',
                   fontWeight: '600',
                   textDecoration: 'none',
                 }}

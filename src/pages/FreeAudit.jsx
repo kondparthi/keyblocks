@@ -183,7 +183,7 @@ export default class FreeAudit extends SitePage {
                   fontWeight: '400',
                   margin: '0',
                   maxWidth: '560px',
-                  fontSize: 'clamp(44px, 5.2vw, 74px)',
+                  fontSize: 'var(--heading)',
                   lineHeight: '1',
                   letterSpacing: '-0.03em',
                   textWrap: 'balance',
@@ -191,7 +191,14 @@ export default class FreeAudit extends SitePage {
               >
                 Find the missing block, for free.
               </h1>
-              <p style={{ margin: '24px 0 32px', maxWidth: '480px', fontSize: '20px', lineHeight: '1.5' }}>
+              <p
+                style={{
+                  margin: '24px 0 32px',
+                  maxWidth: '480px',
+                  fontSize: 'var(--body)',
+                  lineHeight: '1.5',
+                }}
+              >
                 We review your website and social media, then send you a report on what is working and what to
                 change. It reaches you within one working day.
               </p>
@@ -213,7 +220,7 @@ export default class FreeAudit extends SitePage {
                       fontWeight: '400',
                       letterSpacing: '-0.02em',
                       margin: '0',
-                      fontSize: 'clamp(32px, 3vw, 42px)',
+                      fontSize: 'var(--subheading)',
                       lineHeight: '1.06',
                     }}
                   >
@@ -227,7 +234,7 @@ export default class FreeAudit extends SitePage {
                         letterSpacing: '-0.02em',
                         margin: '0',
                         padding: '0',
-                        fontSize: '27px',
+                        fontSize: 'var(--subheading)',
                         lineHeight: '1.15',
                       }}
                     >
@@ -237,7 +244,12 @@ export default class FreeAudit extends SitePage {
                       <div>
                         <label
                           htmlFor="website"
-                          style={{ display: 'block', margin: '0 0 8px', fontSize: '16px', fontWeight: '600' }}
+                          style={{
+                            display: 'block',
+                            margin: '0 0 8px',
+                            fontSize: 'var(--body)',
+                            fontWeight: '600',
+                          }}
                         >
                           Company website
                         </label>
@@ -254,7 +266,12 @@ export default class FreeAudit extends SitePage {
                       <div>
                         <label
                           htmlFor="social"
-                          style={{ display: 'block', margin: '0 0 8px', fontSize: '16px', fontWeight: '600' }}
+                          style={{
+                            display: 'block',
+                            margin: '0 0 8px',
+                            fontSize: 'var(--body)',
+                            fontWeight: '600',
+                          }}
                         >
                           {'Main social media page '}
                           <span style={{ fontWeight: '400', color: '#5B5552' }}>(optional)</span>
@@ -278,13 +295,13 @@ export default class FreeAudit extends SitePage {
                         letterSpacing: '-0.02em',
                         margin: '0',
                         padding: '0',
-                        fontSize: '27px',
+                        fontSize: 'var(--subheading)',
                         lineHeight: '1.15',
                       }}
                     >
                       Where do you need the most help?
                     </legend>
-                    <p style={{ margin: '6px 0 0', fontSize: '16px', color: '#5B5552' }}>
+                    <p style={{ margin: '6px 0 0', fontSize: 'var(--body)', color: '#5B5552' }}>
                       Choose as many as you like.
                     </p>
                     <div style={{ display: 'flex', flexWrap: 'wrap', gap: '10px', marginTop: '16px' }}>
@@ -326,7 +343,7 @@ export default class FreeAudit extends SitePage {
                         letterSpacing: '-0.02em',
                         margin: '0',
                         padding: '0',
-                        fontSize: '27px',
+                        fontSize: 'var(--subheading)',
                         lineHeight: '1.15',
                       }}
                     >
@@ -336,7 +353,12 @@ export default class FreeAudit extends SitePage {
                       <div>
                         <label
                           htmlFor="name"
-                          style={{ display: 'block', margin: '0 0 8px', fontSize: '16px', fontWeight: '600' }}
+                          style={{
+                            display: 'block',
+                            margin: '0 0 8px',
+                            fontSize: 'var(--body)',
+                            fontWeight: '600',
+                          }}
                         >
                           Your name
                         </label>
@@ -353,7 +375,12 @@ export default class FreeAudit extends SitePage {
                       <div>
                         <label
                           htmlFor="company"
-                          style={{ display: 'block', margin: '0 0 8px', fontSize: '16px', fontWeight: '600' }}
+                          style={{
+                            display: 'block',
+                            margin: '0 0 8px',
+                            fontSize: 'var(--body)',
+                            fontWeight: '600',
+                          }}
                         >
                           {'Company name '}
                           <span style={{ fontWeight: '400', color: '#5B5552' }}>(optional)</span>
@@ -370,7 +397,12 @@ export default class FreeAudit extends SitePage {
                       <div>
                         <label
                           htmlFor="email"
-                          style={{ display: 'block', margin: '0 0 8px', fontSize: '16px', fontWeight: '600' }}
+                          style={{
+                            display: 'block',
+                            margin: '0 0 8px',
+                            fontSize: 'var(--body)',
+                            fontWeight: '600',
+                          }}
                         >
                           Email
                         </label>
@@ -387,7 +419,12 @@ export default class FreeAudit extends SitePage {
                       <div>
                         <label
                           htmlFor="phone"
-                          style={{ display: 'block', margin: '0 0 8px', fontSize: '16px', fontWeight: '600' }}
+                          style={{
+                            display: 'block',
+                            margin: '0 0 8px',
+                            fontSize: 'var(--body)',
+                            fontWeight: '600',
+                          }}
                         >
                           Phone number
                         </label>
@@ -414,7 +451,7 @@ export default class FreeAudit extends SitePage {
                         letterSpacing: '-0.02em',
                         margin: '0',
                         padding: '0',
-                        fontSize: '27px',
+                        fontSize: 'var(--subheading)',
                         lineHeight: '1.15',
                       }}
                     >
@@ -442,7 +479,14 @@ export default class FreeAudit extends SitePage {
                   <button className="sub" type="submit" style={{ marginTop: '32px' }}>
                     Get my free audit
                   </button>
-                  <p style={{ margin: '14px 0 0', fontSize: '15px', lineHeight: '1.5', color: '#5B5552' }}>
+                  <p
+                    style={{
+                      margin: '14px 0 0',
+                      fontSize: 'var(--body)',
+                      lineHeight: '1.5',
+                      color: '#5B5552',
+                    }}
+                  >
                     {
                       'By sending this form, you agree that Keyblocks may use these details to prepare your audit and contact you about it. See our '
                     }
@@ -474,17 +518,31 @@ export default class FreeAudit extends SitePage {
                       fontWeight: '400',
                       letterSpacing: '-0.02em',
                       margin: '0',
-                      fontSize: 'clamp(36px, 3.6vw, 52px)',
+                      fontSize: 'var(--heading)',
                       lineHeight: '1.05',
                     }}
                   >
                     Thank you. We are on it.
                   </h2>
-                  <p style={{ margin: '20px 0 0', fontSize: '20px', lineHeight: '1.5', color: '#3B3634' }}>
+                  <p
+                    style={{
+                      margin: '20px 0 0',
+                      fontSize: 'var(--body)',
+                      lineHeight: '1.5',
+                      color: '#3B3634',
+                    }}
+                  >
                     Your report will reach you by email within one working day. If you asked for a call, our
                     team will ring you.
                   </p>
-                  <p style={{ margin: '18px 0 30px', fontSize: '18px', lineHeight: '1.5', color: '#3B3634' }}>
+                  <p
+                    style={{
+                      margin: '18px 0 30px',
+                      fontSize: 'var(--body)',
+                      lineHeight: '1.5',
+                      color: '#3B3634',
+                    }}
+                  >
                     Is it urgent? Message us on WhatsApp.
                   </p>
                   <a
@@ -500,7 +558,7 @@ export default class FreeAudit extends SitePage {
                       background: '#C9151E',
                       color: '#FFFFFF',
                       border: '1px solid #C9151E',
-                      fontSize: '17px',
+                      fontSize: 'var(--body)',
                       fontWeight: '600',
                       textDecoration: 'none',
                     }}
@@ -547,7 +605,7 @@ export default class FreeAudit extends SitePage {
                     letterSpacing: '-0.02em',
                     margin: '0',
                     maxWidth: '820px',
-                    fontSize: 'clamp(36px, 4.7vw, 64px)',
+                    fontSize: 'var(--heading)',
                     lineHeight: '1.04',
                     color: '#171413',
                     textWrap: 'balance',
@@ -559,7 +617,7 @@ export default class FreeAudit extends SitePage {
                   style={{
                     margin: '18px 0 0',
                     maxWidth: '420px',
-                    fontSize: '20px',
+                    fontSize: 'var(--body)',
                     lineHeight: '1.5',
                     color: '#3B3634',
                   }}
@@ -981,7 +1039,7 @@ export default class FreeAudit extends SitePage {
               letterSpacing: '-0.02em',
               margin: '0',
               maxWidth: '820px',
-              fontSize: 'clamp(36px, 4.7vw, 64px)',
+              fontSize: 'var(--heading)',
               lineHeight: '1.04',
               color: '#171413',
               textWrap: 'balance',
@@ -1008,7 +1066,7 @@ export default class FreeAudit extends SitePage {
                 padding: '18px 20px 0 0',
               }}
             >
-              <p style={{ margin: '0', fontSize: '17px', fontWeight: '700', color: '#171413' }}>Now</p>
+              <p style={{ margin: '0', fontSize: 'var(--body)', fontWeight: '600', color: '#171413' }}>Now</p>
               <h3
                 style={{
                   fontFamily: 'Newsreader, Georgia, serif',
@@ -1016,13 +1074,13 @@ export default class FreeAudit extends SitePage {
                   letterSpacing: '-0.02em',
                   margin: '0',
                   marginTop: '22px',
-                  fontSize: '32px',
+                  fontSize: 'var(--subheading)',
                   lineHeight: '1.1',
                 }}
               >
                 You answer a few questions
               </h3>
-              <p style={{ margin: '12px 0 0', fontSize: '18px', lineHeight: '1.5', color: '#3B3634' }}>
+              <p style={{ margin: '12px 0 0', fontSize: 'var(--body)', lineHeight: '1.5', color: '#3B3634' }}>
                 Your website, your social media and where you want help.
               </p>
             </li>
@@ -1035,7 +1093,7 @@ export default class FreeAudit extends SitePage {
                 padding: '18px 20px 0 0',
               }}
             >
-              <p style={{ margin: '0', fontSize: '17px', fontWeight: '700', color: '#C9151E' }}>
+              <p style={{ margin: '0', fontSize: 'var(--body)', fontWeight: '600', color: '#C9151E' }}>
                 Within one working day
               </p>
               <h3
@@ -1045,13 +1103,13 @@ export default class FreeAudit extends SitePage {
                   letterSpacing: '-0.02em',
                   margin: '0',
                   marginTop: '22px',
-                  fontSize: '32px',
+                  fontSize: 'var(--subheading)',
                   lineHeight: '1.1',
                 }}
               >
                 We send your report
               </h3>
-              <p style={{ margin: '12px 0 0', fontSize: '18px', lineHeight: '1.5', color: '#3B3634' }}>
+              <p style={{ margin: '12px 0 0', fontSize: 'var(--body)', lineHeight: '1.5', color: '#3B3634' }}>
                 It arrives by email, ready to share with your team.
               </p>
             </li>
@@ -1064,7 +1122,7 @@ export default class FreeAudit extends SitePage {
                 padding: '18px 20px 0 0',
               }}
             >
-              <p style={{ margin: '0', fontSize: '17px', fontWeight: '700', color: '#171413' }}>
+              <p style={{ margin: '0', fontSize: 'var(--body)', fontWeight: '600', color: '#171413' }}>
                 When you are ready
               </p>
               <h3
@@ -1074,13 +1132,13 @@ export default class FreeAudit extends SitePage {
                   letterSpacing: '-0.02em',
                   margin: '0',
                   marginTop: '22px',
-                  fontSize: '32px',
+                  fontSize: 'var(--subheading)',
                   lineHeight: '1.1',
                 }}
               >
                 We call you
               </h3>
-              <p style={{ margin: '12px 0 0', fontSize: '18px', lineHeight: '1.5', color: '#3B3634' }}>
+              <p style={{ margin: '12px 0 0', fontSize: 'var(--body)', lineHeight: '1.5', color: '#3B3634' }}>
                 If you asked for a call, our team rings you directly. There is no slot to book.
               </p>
             </li>
@@ -1107,7 +1165,7 @@ export default class FreeAudit extends SitePage {
                 fontFamily: 'Newsreader, Georgia, serif',
                 fontWeight: '400',
                 margin: '0',
-                fontSize: 'clamp(40px, 4.5vw, 66px)',
+                fontSize: 'var(--heading)',
                 lineHeight: '1.02',
                 letterSpacing: '-0.03em',
                 textWrap: 'balance',
@@ -1130,7 +1188,7 @@ export default class FreeAudit extends SitePage {
                   background: '#C9151E',
                   color: '#FFFFFF',
                   border: '1px solid #C9151E',
-                  fontSize: '17px',
+                  fontSize: 'var(--body)',
                   fontWeight: '600',
                   textDecoration: 'none',
                 }}
@@ -1161,7 +1219,7 @@ export default class FreeAudit extends SitePage {
                   background: '#171413',
                   color: '#FFFFFF',
                   border: '1px solid #171413',
-                  fontSize: '17px',
+                  fontSize: 'var(--body)',
                   fontWeight: '600',
                   textDecoration: 'none',
                 }}

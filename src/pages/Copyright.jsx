@@ -38,7 +38,7 @@ export default class Copyright extends SitePage {
                 fontFamily: 'Newsreader, Georgia, serif',
                 fontWeight: '400',
                 margin: '0',
-                fontSize: 'clamp(42px, 5.3vw, 76px)',
+                fontSize: 'var(--heading)',
                 lineHeight: '1.02',
                 letterSpacing: '-0.03em',
                 textWrap: 'balance',
@@ -50,14 +50,14 @@ export default class Copyright extends SitePage {
               style={{
                 margin: '22px 0 0',
                 maxWidth: '700px',
-                fontSize: 'clamp(20px, 1.7vw, 23px)',
+                fontSize: 'var(--body)',
                 lineHeight: '1.45',
                 color: '#3B3634',
               }}
             >
               What belongs to us, what belongs to others, and how you may use it.
             </p>
-            <p style={{ margin: '18px 0 0', fontSize: '17px', lineHeight: '1.5', color: '#5B5552' }}>
+            <p style={{ margin: '18px 0 0', fontSize: 'var(--body)', lineHeight: '1.5', color: '#5B5552' }}>
               © 2026 Keyblocks Strategy Consulting Private Limited. All rights reserved.
             </p>
           </div>
@@ -73,7 +73,7 @@ export default class Copyright extends SitePage {
             }}
           >
             <nav className="toc" aria-label="On this page">
-              <p style={{ margin: '0', fontSize: '17px', fontWeight: '700' }}>On this page</p>
+              <p style={{ margin: '0', fontSize: 'var(--body)', fontWeight: '600' }}>On this page</p>
               <ol>
                 <li>
                   <a href="#ours">What is ours</a>
@@ -103,18 +103,22 @@ export default class Copyright extends SitePage {
                     fontWeight: '400',
                     letterSpacing: '-0.02em',
                     margin: '44px 0 16px',
-                    fontSize: 'clamp(29px, 2.6vw, 36px)',
+                    fontSize: 'var(--subheading)',
                     lineHeight: '1.12',
                     textWrap: 'balance',
                   }}
                 >
                   What is ours
                 </h2>
-                <p style={{ margin: '0 0 20px', fontSize: '19px', lineHeight: '1.6', color: '#2B2725' }}>
+                <p
+                  style={{ margin: '0 0 20px', fontSize: 'var(--body)', lineHeight: '1.6', color: '#2B2725' }}
+                >
                   We own, or have permission to use, the text, design, graphics, photographs, videos, reports
                   and code on this website. Copyright law in India and other countries protects them.
                 </p>
-                <p style={{ margin: '0 0 20px', fontSize: '19px', lineHeight: '1.6', color: '#2B2725' }}>
+                <p
+                  style={{ margin: '0 0 20px', fontSize: 'var(--body)', lineHeight: '1.6', color: '#2B2725' }}
+                >
                   The Keyblocks and Route Push names and logos identify our business and our product. Please
                   do not use them in a way that suggests we endorse or work with you when we do not.
                 </p>
@@ -126,18 +130,22 @@ export default class Copyright extends SitePage {
                     fontWeight: '400',
                     letterSpacing: '-0.02em',
                     margin: '44px 0 16px',
-                    fontSize: 'clamp(29px, 2.6vw, 36px)',
+                    fontSize: 'var(--subheading)',
                     lineHeight: '1.12',
                     textWrap: 'balance',
                   }}
                 >
                   What belongs to others
                 </h2>
-                <p style={{ margin: '0 0 20px', fontSize: '19px', lineHeight: '1.6', color: '#2B2725' }}>
+                <p
+                  style={{ margin: '0 0 20px', fontSize: 'var(--body)', lineHeight: '1.6', color: '#2B2725' }}
+                >
                   Client names, logos and quotes belong to those clients. The names and logos of other
                   companies, such as Google and WhatsApp, belong to those companies.
                 </p>
-                <p style={{ margin: '0 0 20px', fontSize: '19px', lineHeight: '1.6', color: '#2B2725' }}>
+                <p
+                  style={{ margin: '0 0 20px', fontSize: 'var(--body)', lineHeight: '1.6', color: '#2B2725' }}
+                >
                   Some photographs come from other photographers and stock libraries. They stay under their
                   own licences, so please do not copy them from here.
                 </p>
@@ -149,7 +157,7 @@ export default class Copyright extends SitePage {
                     fontWeight: '400',
                     letterSpacing: '-0.02em',
                     margin: '44px 0 16px',
-                    fontSize: 'clamp(29px, 2.6vw, 36px)',
+                    fontSize: 'var(--subheading)',
                     lineHeight: '1.12',
                     textWrap: 'balance',
                   }}
@@ -161,7 +169,7 @@ export default class Copyright extends SitePage {
                     style={{
                       borderTop: '1px solid #C9C6C3',
                       padding: '14px 0 15px',
-                      fontSize: '18px',
+                      fontSize: 'var(--body)',
                       lineHeight: '1.5',
                       color: '#2B2725',
                     }}
@@ -172,7 +180,7 @@ export default class Copyright extends SitePage {
                     style={{
                       borderTop: '1px solid #C9C6C3',
                       padding: '14px 0 15px',
-                      fontSize: '18px',
+                      fontSize: 'var(--body)',
                       lineHeight: '1.5',
                       color: '#2B2725',
                     }}
@@ -183,7 +191,7 @@ export default class Copyright extends SitePage {
                     style={{
                       borderTop: '1px solid #C9C6C3',
                       padding: '14px 0 15px',
-                      fontSize: '18px',
+                      fontSize: 'var(--body)',
                       lineHeight: '1.5',
                       color: '#2B2725',
                     }}
@@ -195,7 +203,7 @@ export default class Copyright extends SitePage {
                     style={{
                       borderTop: '1px solid #C9C6C3',
                       padding: '14px 0 15px',
-                      fontSize: '18px',
+                      fontSize: 'var(--body)',
                       lineHeight: '1.5',
                       color: '#2B2725',
                     }}
@@ -211,7 +219,7 @@ export default class Copyright extends SitePage {
                     fontWeight: '400',
                     letterSpacing: '-0.02em',
                     margin: '44px 0 16px',
-                    fontSize: 'clamp(29px, 2.6vw, 36px)',
+                    fontSize: 'var(--subheading)',
                     lineHeight: '1.12',
                     textWrap: 'balance',
                   }}
@@ -223,7 +231,7 @@ export default class Copyright extends SitePage {
                     style={{
                       borderTop: '1px solid #C9C6C3',
                       padding: '14px 0 15px',
-                      fontSize: '18px',
+                      fontSize: 'var(--body)',
                       lineHeight: '1.5',
                       color: '#2B2725',
                     }}
@@ -234,7 +242,7 @@ export default class Copyright extends SitePage {
                     style={{
                       borderTop: '1px solid #C9C6C3',
                       padding: '14px 0 15px',
-                      fontSize: '18px',
+                      fontSize: 'var(--body)',
                       lineHeight: '1.5',
                       color: '#2B2725',
                     }}
@@ -245,7 +253,7 @@ export default class Copyright extends SitePage {
                     style={{
                       borderTop: '1px solid #C9C6C3',
                       padding: '14px 0 15px',
-                      fontSize: '18px',
+                      fontSize: 'var(--body)',
                       lineHeight: '1.5',
                       color: '#2B2725',
                     }}
@@ -256,7 +264,7 @@ export default class Copyright extends SitePage {
                     style={{
                       borderTop: '1px solid #C9C6C3',
                       padding: '14px 0 15px',
-                      fontSize: '18px',
+                      fontSize: 'var(--body)',
                       lineHeight: '1.5',
                       color: '#2B2725',
                     }}
@@ -264,7 +272,9 @@ export default class Copyright extends SitePage {
                     Using our logos.
                   </li>
                 </ul>
-                <p style={{ margin: '0 0 20px', fontSize: '19px', lineHeight: '1.6', color: '#2B2725' }}>
+                <p
+                  style={{ margin: '0 0 20px', fontSize: 'var(--body)', lineHeight: '1.6', color: '#2B2725' }}
+                >
                   {'To ask, email '}
                   <a
                     href="mailto:info@keyblocksstrategy.com"
@@ -287,14 +297,16 @@ export default class Copyright extends SitePage {
                     fontWeight: '400',
                     letterSpacing: '-0.02em',
                     margin: '44px 0 16px',
-                    fontSize: 'clamp(29px, 2.6vw, 36px)',
+                    fontSize: 'var(--subheading)',
                     lineHeight: '1.12',
                     textWrap: 'balance',
                   }}
                 >
                   If we have used your work
                 </h2>
-                <p style={{ margin: '0 0 20px', fontSize: '19px', lineHeight: '1.6', color: '#2B2725' }}>
+                <p
+                  style={{ margin: '0 0 20px', fontSize: 'var(--body)', lineHeight: '1.6', color: '#2B2725' }}
+                >
                   {'If you think something on this website uses your work without permission, email '}
                   <a
                     href="mailto:info@keyblocksstrategy.com"
@@ -314,7 +326,7 @@ export default class Copyright extends SitePage {
                     style={{
                       borderTop: '1px solid #C9C6C3',
                       padding: '14px 0 15px',
-                      fontSize: '18px',
+                      fontSize: 'var(--body)',
                       lineHeight: '1.5',
                       color: '#2B2725',
                     }}
@@ -325,7 +337,7 @@ export default class Copyright extends SitePage {
                     style={{
                       borderTop: '1px solid #C9C6C3',
                       padding: '14px 0 15px',
-                      fontSize: '18px',
+                      fontSize: 'var(--body)',
                       lineHeight: '1.5',
                       color: '#2B2725',
                     }}
@@ -336,7 +348,7 @@ export default class Copyright extends SitePage {
                     style={{
                       borderTop: '1px solid #C9C6C3',
                       padding: '14px 0 15px',
-                      fontSize: '18px',
+                      fontSize: 'var(--body)',
                       lineHeight: '1.5',
                       color: '#2B2725',
                     }}
@@ -347,7 +359,7 @@ export default class Copyright extends SitePage {
                     style={{
                       borderTop: '1px solid #C9C6C3',
                       padding: '14px 0 15px',
-                      fontSize: '18px',
+                      fontSize: 'var(--body)',
                       lineHeight: '1.5',
                       color: '#2B2725',
                     }}
@@ -355,7 +367,9 @@ export default class Copyright extends SitePage {
                     A short statement that you own the work or act for the owner.
                   </li>
                 </ul>
-                <p style={{ margin: '0 0 20px', fontSize: '19px', lineHeight: '1.6', color: '#2B2725' }}>
+                <p
+                  style={{ margin: '0 0 20px', fontSize: 'var(--body)', lineHeight: '1.6', color: '#2B2725' }}
+                >
                   We will look into it, and we will remove or credit the material if you are right.
                 </p>
               </section>
@@ -366,14 +380,16 @@ export default class Copyright extends SitePage {
                     fontWeight: '400',
                     letterSpacing: '-0.02em',
                     margin: '44px 0 16px',
-                    fontSize: 'clamp(29px, 2.6vw, 36px)',
+                    fontSize: 'var(--subheading)',
                     lineHeight: '1.12',
                     textWrap: 'balance',
                   }}
                 >
                   Related pages
                 </h2>
-                <p style={{ margin: '0 0 20px', fontSize: '19px', lineHeight: '1.6', color: '#2B2725' }}>
+                <p
+                  style={{ margin: '0 0 20px', fontSize: 'var(--body)', lineHeight: '1.6', color: '#2B2725' }}
+                >
                   {'See also our '}
                   <Link
                     to={PATHS.terms}

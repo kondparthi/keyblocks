@@ -57,7 +57,7 @@ body {
 .lb {
   display: block;
   margin: 0 0 8px;
-  font-size: 16px;
+  font-size: var(--body);
   font-weight: 600;
 }
 .fld {
@@ -69,7 +69,7 @@ body {
   background: #fff;
   padding: 0 16px;
   font:
-    500 17px 'Hanken Grotesk',
+    400 var(--body) 'Hanken Grotesk',
     Arial,
     sans-serif;
   color: #171413;
@@ -99,7 +99,7 @@ body {
   background: #c9151e;
   color: #fff;
   font:
-    600 18px 'Hanken Grotesk',
+    600 var(--body) 'Hanken Grotesk',
     Arial,
     sans-serif;
   cursor: pointer;

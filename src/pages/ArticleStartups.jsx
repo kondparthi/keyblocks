@@ -42,7 +42,7 @@ export default class ArticleStartups extends SitePage {
                 alignItems: 'center',
                 minHeight: '44px',
                 color: '#171413',
-                fontSize: '17px',
+                fontSize: 'var(--body)',
                 fontWeight: '600',
                 textUnderlineOffset: '5px',
                 textDecorationColor: '#C9151E',
@@ -50,7 +50,7 @@ export default class ArticleStartups extends SitePage {
             >
               All ideas
             </Link>
-            <p style={{ margin: '22px 0 0', fontSize: '18px', fontWeight: '600', color: '#C9151E' }}>
+            <p style={{ margin: '22px 0 0', fontSize: 'var(--body)', fontWeight: '600', color: '#C9151E' }}>
               Strategy
             </p>
             <h1
@@ -60,7 +60,7 @@ export default class ArticleStartups extends SitePage {
                 margin: '0',
                 marginTop: '18px',
                 maxWidth: '1040px',
-                fontSize: 'clamp(42px, 5.3vw, 76px)',
+                fontSize: 'var(--heading)',
                 lineHeight: '1.02',
                 letterSpacing: '-0.03em',
                 textWrap: 'balance',
@@ -72,7 +72,7 @@ export default class ArticleStartups extends SitePage {
               style={{
                 margin: '24px 0 0',
                 maxWidth: '700px',
-                fontSize: 'clamp(20px, 1.7vw, 23px)',
+                fontSize: 'var(--body)',
                 lineHeight: '1.45',
                 color: '#3B3634',
               }}
@@ -100,19 +100,33 @@ export default class ArticleStartups extends SitePage {
           >
             <aside className="meta" aria-label="About this article">
               <div style={{ borderTop: '1px solid #171413', padding: '12px 0 18px' }}>
-                <p style={{ margin: '0', fontSize: '16px', color: '#5B5552' }}>Written by</p>
-                <p style={{ margin: '3px 0 0', fontSize: '17px', fontWeight: '600', lineHeight: '1.35' }}>
+                <p style={{ margin: '0', fontSize: 'var(--body)', color: '#5B5552' }}>Written by</p>
+                <p
+                  style={{
+                    margin: '3px 0 0',
+                    fontSize: 'var(--body)',
+                    fontWeight: '600',
+                    lineHeight: '1.35',
+                  }}
+                >
                   Keyblocks
                 </p>
               </div>
               <div style={{ borderTop: '1px solid #171413', padding: '12px 0 18px' }}>
-                <p style={{ margin: '0', fontSize: '16px', color: '#5B5552' }}>Reading time</p>
-                <p style={{ margin: '3px 0 0', fontSize: '17px', fontWeight: '600', lineHeight: '1.35' }}>
+                <p style={{ margin: '0', fontSize: 'var(--body)', color: '#5B5552' }}>Reading time</p>
+                <p
+                  style={{
+                    margin: '3px 0 0',
+                    fontSize: 'var(--body)',
+                    fontWeight: '600',
+                    lineHeight: '1.35',
+                  }}
+                >
                   2 minutes
                 </p>
               </div>
               <div style={{ borderTop: '1px solid #171413', paddingTop: '12px' }}>
-                <p style={{ margin: '0', fontSize: '16px', color: '#5B5552' }}>Share</p>
+                <p style={{ margin: '0', fontSize: 'var(--body)', color: '#5B5552' }}>Share</p>
                 <a
                   href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fkeyblocksstrategy.com%2Fblog%2Fwhy-fast-growing-startups-fail%2F"
                   style={{
@@ -121,7 +135,7 @@ export default class ArticleStartups extends SitePage {
                     minHeight: '44px',
                     marginRight: '22px',
                     color: '#171413',
-                    fontSize: '17px',
+                    fontSize: 'var(--body)',
                     fontWeight: '600',
                     textUnderlineOffset: '5px',
                     textDecorationColor: '#C9151E',
@@ -137,7 +151,7 @@ export default class ArticleStartups extends SitePage {
                     minHeight: '44px',
                     marginRight: '22px',
                     color: '#171413',
-                    fontSize: '17px',
+                    fontSize: 'var(--body)',
                     fontWeight: '600',
                     textUnderlineOffset: '5px',
                     textDecorationColor: '#C9151E',
@@ -148,11 +162,15 @@ export default class ArticleStartups extends SitePage {
               </div>
             </aside>
             <div>
-              <p style={{ margin: '0 0 22px', fontSize: '19px', lineHeight: '1.62', color: '#2B2725' }}>
+              <p
+                style={{ margin: '0 0 22px', fontSize: 'var(--body)', lineHeight: '1.62', color: '#2B2725' }}
+              >
                 In the Greek story, Icarus had wings that worked. He fell because he ignored the warning about
                 how high they could take him.
               </p>
-              <p style={{ margin: '0 0 22px', fontSize: '19px', lineHeight: '1.62', color: '#2B2725' }}>
+              <p
+                style={{ margin: '0 0 22px', fontSize: 'var(--body)', lineHeight: '1.62', color: '#2B2725' }}
+              >
                 Many startups fall the same way. The idea is good and the money arrives. Then speed becomes
                 the only measure, and nobody checks what is holding everything up.
               </p>
@@ -162,7 +180,7 @@ export default class ArticleStartups extends SitePage {
                   fontWeight: '400',
                   letterSpacing: '-0.02em',
                   margin: '46px 0 16px',
-                  fontSize: 'clamp(29px, 2.6vw, 36px)',
+                  fontSize: 'var(--subheading)',
                   lineHeight: '1.12',
                   textWrap: 'balance',
                 }}
@@ -174,12 +192,12 @@ export default class ArticleStartups extends SitePage {
                   style={{
                     borderTop: '1px solid #171413',
                     padding: '16px 0 18px',
-                    fontSize: '19px',
+                    fontSize: 'var(--body)',
                     lineHeight: '1.5',
                     color: '#2B2725',
                   }}
                 >
-                  <strong style={{ display: 'block', color: '#171413', fontWeight: '700' }}>
+                  <strong style={{ display: 'block', color: '#171413', fontWeight: '600' }}>
                     Promises run ahead of the product
                   </strong>
                   Marketing sells what the team hopes to build. Customers pay for it today and lose trust
@@ -189,12 +207,12 @@ export default class ArticleStartups extends SitePage {
                   style={{
                     borderTop: '1px solid #171413',
                     padding: '16px 0 18px',
-                    fontSize: '19px',
+                    fontSize: 'var(--body)',
                     lineHeight: '1.5',
                     color: '#2B2725',
                   }}
                 >
-                  <strong style={{ display: 'block', color: '#171413', fontWeight: '700' }}>
+                  <strong style={{ display: 'block', color: '#171413', fontWeight: '600' }}>
                     Rules are treated as paperwork
                   </strong>
                   In finance, health and education especially, a missed rule can stop the business, however
@@ -204,12 +222,12 @@ export default class ArticleStartups extends SitePage {
                   style={{
                     borderTop: '1px solid #171413',
                     padding: '16px 0 18px',
-                    fontSize: '19px',
+                    fontSize: 'var(--body)',
                     lineHeight: '1.5',
                     color: '#2B2725',
                   }}
                 >
-                  <strong style={{ display: 'block', color: '#171413', fontWeight: '700' }}>
+                  <strong style={{ display: 'block', color: '#171413', fontWeight: '600' }}>
                     Nobody can say no
                   </strong>
                   The board is friendly, the founders are busy, and hard questions wait until an investor asks
@@ -224,7 +242,7 @@ export default class ArticleStartups extends SitePage {
                   margin: '44px 0',
                   padding: '26px 0 28px',
                   borderTop: '4px solid #C9151E',
-                  fontSize: 'clamp(28px, 2.7vw, 38px)',
+                  fontSize: 'var(--subheading)',
                   lineHeight: '1.16',
                   textWrap: 'balance',
                 }}
@@ -237,7 +255,7 @@ export default class ArticleStartups extends SitePage {
                   fontWeight: '400',
                   letterSpacing: '-0.02em',
                   margin: '46px 0 16px',
-                  fontSize: 'clamp(29px, 2.6vw, 36px)',
+                  fontSize: 'var(--subheading)',
                   lineHeight: '1.12',
                   textWrap: 'balance',
                 }}
@@ -249,12 +267,12 @@ export default class ArticleStartups extends SitePage {
                   style={{
                     borderTop: '1px solid #171413',
                     padding: '16px 0 18px',
-                    fontSize: '19px',
+                    fontSize: 'var(--body)',
                     lineHeight: '1.5',
                     color: '#2B2725',
                   }}
                 >
-                  <strong style={{ display: 'block', color: '#171413', fontWeight: '700' }}>
+                  <strong style={{ display: 'block', color: '#171413', fontWeight: '600' }}>
                     Invite one independent voice
                   </strong>
                   Choose someone with experience who has no reason to agree with you.
@@ -263,12 +281,12 @@ export default class ArticleStartups extends SitePage {
                   style={{
                     borderTop: '1px solid #171413',
                     padding: '16px 0 18px',
-                    fontSize: '19px',
+                    fontSize: 'var(--body)',
                     lineHeight: '1.5',
                     color: '#2B2725',
                   }}
                 >
-                  <strong style={{ display: 'block', color: '#171413', fontWeight: '700' }}>
+                  <strong style={{ display: 'block', color: '#171413', fontWeight: '600' }}>
                     Read your numbers every month
                   </strong>
                   Look at cash, commitments and complaints together. Do not wait for the annual audit.
@@ -277,12 +295,12 @@ export default class ArticleStartups extends SitePage {
                   style={{
                     borderTop: '1px solid #171413',
                     padding: '16px 0 18px',
-                    fontSize: '19px',
+                    fontSize: 'var(--body)',
                     lineHeight: '1.5',
                     color: '#2B2725',
                   }}
                 >
-                  <strong style={{ display: 'block', color: '#171413', fontWeight: '700' }}>
+                  <strong style={{ display: 'block', color: '#171413', fontWeight: '600' }}>
                     Check every claim before it goes out
                   </strong>
                   If you cannot show the evidence, change the sentence.
@@ -291,12 +309,12 @@ export default class ArticleStartups extends SitePage {
                   style={{
                     borderTop: '1px solid #171413',
                     padding: '16px 0 18px',
-                    fontSize: '19px',
+                    fontSize: 'var(--body)',
                     lineHeight: '1.5',
                     color: '#2B2725',
                   }}
                 >
-                  <strong style={{ display: 'block', color: '#171413', fontWeight: '700' }}>
+                  <strong style={{ display: 'block', color: '#171413', fontWeight: '600' }}>
                     Give each rule an owner
                   </strong>
                   Tax, data, labour and licences each need one named person.
@@ -308,14 +326,16 @@ export default class ArticleStartups extends SitePage {
                   fontWeight: '400',
                   letterSpacing: '-0.02em',
                   margin: '46px 0 16px',
-                  fontSize: 'clamp(29px, 2.6vw, 36px)',
+                  fontSize: 'var(--subheading)',
                   lineHeight: '1.12',
                   textWrap: 'balance',
                 }}
               >
                 Growth you can keep
               </h2>
-              <p style={{ margin: '0 0 22px', fontSize: '19px', lineHeight: '1.62', color: '#2B2725' }}>
+              <p
+                style={{ margin: '0 0 22px', fontSize: 'var(--body)', lineHeight: '1.62', color: '#2B2725' }}
+              >
                 None of this means growing slowly. Older companies carry checks and balances because they
                 learned what happens without them. A young company can borrow the useful ones and stay quick.
               </p>
@@ -326,7 +346,7 @@ export default class ArticleStartups extends SitePage {
                     fontWeight: '400',
                     letterSpacing: '-0.02em',
                     margin: '0',
-                    fontSize: 'clamp(28px, 2.4vw, 34px)',
+                    fontSize: 'var(--subheading)',
                     lineHeight: '1.12',
                   }}
                 >
@@ -336,7 +356,7 @@ export default class ArticleStartups extends SitePage {
                   style={{
                     margin: '20px 0 0',
                     paddingLeft: '24px',
-                    fontSize: '18px',
+                    fontSize: 'var(--body)',
                     lineHeight: '1.5',
                     color: '#2B2725',
                   }}
@@ -372,7 +392,7 @@ export default class ArticleStartups extends SitePage {
                 letterSpacing: '-0.02em',
                 margin: '0',
                 marginBottom: '34px',
-                fontSize: 'clamp(34px, 3.7vw, 52px)',
+                fontSize: 'var(--heading)',
                 lineHeight: '1.05',
               }}
             >
@@ -392,7 +412,9 @@ export default class ArticleStartups extends SitePage {
                   }}
                 />
                 <div style={{ marginTop: '22px' }}>
-                  <span style={{ display: 'block', fontSize: '17px', fontWeight: '600', color: '#C9151E' }}>
+                  <span
+                    style={{ display: 'block', fontSize: 'var(--body)', fontWeight: '600', color: '#C9151E' }}
+                  >
                     Strategy
                   </span>
                   <h2
@@ -404,7 +426,7 @@ export default class ArticleStartups extends SitePage {
                       margin: '0',
                       marginTop: '8px',
                       maxWidth: '560px',
-                      fontSize: 'clamp(29px, 2.6vw, 36px)',
+                      fontSize: 'var(--subheading)',
                       lineHeight: '1.1',
                       textWrap: 'balance',
                     }}
@@ -415,7 +437,7 @@ export default class ArticleStartups extends SitePage {
                     style={{
                       margin: '14px 0 0',
                       maxWidth: '540px',
-                      fontSize: '18px',
+                      fontSize: 'var(--body)',
                       lineHeight: '1.5',
                       color: '#3B3634',
                     }}
@@ -423,7 +445,7 @@ export default class ArticleStartups extends SitePage {
                     Campaigns can bring people to your door. What happens next depends on the rest of the
                     business.
                   </p>
-                  <p style={{ margin: '14px 0 0', fontSize: '16px', color: '#5B5552' }}>2 min read</p>
+                  <p style={{ margin: '14px 0 0', fontSize: 'var(--body)', color: '#5B5552' }}>2 min read</p>
                 </div>
               </Link>
               <Link className="card" to={PATHS.articleTata} style={{ display: 'block' }}>
@@ -439,7 +461,9 @@ export default class ArticleStartups extends SitePage {
                   }}
                 />
                 <div style={{ marginTop: '22px' }}>
-                  <span style={{ display: 'block', fontSize: '17px', fontWeight: '600', color: '#C9151E' }}>
+                  <span
+                    style={{ display: 'block', fontSize: 'var(--body)', fontWeight: '600', color: '#C9151E' }}
+                  >
                     Leadership
                   </span>
                   <h2
@@ -451,7 +475,7 @@ export default class ArticleStartups extends SitePage {
                       margin: '0',
                       marginTop: '8px',
                       maxWidth: '560px',
-                      fontSize: 'clamp(29px, 2.6vw, 36px)',
+                      fontSize: 'var(--subheading)',
                       lineHeight: '1.1',
                       textWrap: 'balance',
                     }}
@@ -462,7 +486,7 @@ export default class ArticleStartups extends SitePage {
                     style={{
                       margin: '14px 0 0',
                       maxWidth: '540px',
-                      fontSize: '18px',
+                      fontSize: 'var(--body)',
                       lineHeight: '1.5',
                       color: '#3B3634',
                     }}
@@ -470,7 +494,7 @@ export default class ArticleStartups extends SitePage {
                     Three decisions, not all of them successful, and what a growing business can take from
                     each.
                   </p>
-                  <p style={{ margin: '14px 0 0', fontSize: '16px', color: '#5B5552' }}>2 min read</p>
+                  <p style={{ margin: '14px 0 0', fontSize: 'var(--body)', color: '#5B5552' }}>2 min read</p>
                 </div>
               </Link>
             </div>

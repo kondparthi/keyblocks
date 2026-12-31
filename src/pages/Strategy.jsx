@@ -370,7 +370,7 @@ export default class Strategy extends SitePage {
             }}
           >
             <div>
-              <p style={{ margin: '0 0 18px', fontSize: '18px', fontWeight: '700', color: '#171413' }}>
+              <p style={{ margin: '0 0 18px', fontSize: 'var(--body)', fontWeight: '600', color: '#171413' }}>
                 <Link to={PATHS.services} style={{ color: 'inherit', textUnderlineOffset: '4px' }}>
                   Services
                 </Link>
@@ -416,7 +416,7 @@ export default class Strategy extends SitePage {
                   fontFamily: 'Newsreader, Georgia, serif',
                   fontWeight: '400',
                   margin: '0',
-                  fontSize: 'clamp(42px, 5.9vw, 86px)',
+                  fontSize: 'var(--heading)',
                   lineHeight: '1',
                   letterSpacing: '-0.03em',
                   textWrap: 'balance',
@@ -433,7 +433,7 @@ export default class Strategy extends SitePage {
                   maxWidth: '420px',
                   margin: '0 0 8px',
                   textWrap: 'pretty',
-                  fontSize: '20px',
+                  fontSize: 'var(--body)',
                   lineHeight: '1.5',
                   color: '#3B3634',
                 }}
@@ -543,7 +543,7 @@ export default class Strategy extends SitePage {
                 fontFamily: 'Newsreader, Georgia, serif',
                 fontWeight: '400',
                 margin: '0',
-                fontSize: 'clamp(42px, 5.9vw, 86px)',
+                fontSize: 'var(--heading)',
                 lineHeight: '1',
                 letterSpacing: '-0.03em',
                 textWrap: 'balance',
@@ -560,7 +560,7 @@ export default class Strategy extends SitePage {
                 maxWidth: '420px',
                 margin: '0 0 8px',
                 textWrap: 'pretty',
-                fontSize: '20px',
+                fontSize: 'var(--body)',
                 lineHeight: '1.5',
                 color: '#3B3634',
               }}
@@ -775,7 +775,7 @@ export default class Strategy extends SitePage {
                   fontFamily: 'Newsreader, Georgia, serif',
                   fontWeight: '400',
                   margin: '0',
-                  fontSize: 'clamp(42px, 5.9vw, 86px)',
+                  fontSize: 'var(--heading)',
                   lineHeight: '1',
                   letterSpacing: '-0.03em',
                   textWrap: 'balance',
@@ -792,7 +792,7 @@ export default class Strategy extends SitePage {
                   maxWidth: '420px',
                   margin: '0 0 8px',
                   textWrap: 'pretty',
-                  fontSize: '20px',
+                  fontSize: 'var(--body)',
                   lineHeight: '1.5',
                   color: '#EDE9E6',
                 }}
@@ -831,7 +831,7 @@ export default class Strategy extends SitePage {
                   fontWeight: '400',
                   letterSpacing: '-0.02em',
                   margin: '0',
-                  fontSize: 'clamp(36px, 4.7vw, 64px)',
+                  fontSize: 'var(--heading)',
                   lineHeight: '1.04',
                   textWrap: 'balance',
                 }}
@@ -865,7 +865,7 @@ export default class Strategy extends SitePage {
               fontFamily: 'Newsreader, Georgia, serif',
               fontWeight: '400',
               margin: '0',
-              fontSize: 'clamp(42px, 5.9vw, 86px)',
+              fontSize: 'var(--heading)',
               lineHeight: '1',
               letterSpacing: '-0.03em',
               textWrap: 'balance',
@@ -921,7 +921,7 @@ export default class Strategy extends SitePage {
             paddingBottom: 'clamp(52px, 4.6vw, 66px)',
           }}
         >
-          <h2 style={{ margin: '0 0 24px', fontSize: '20px', fontWeight: '650' }}>
+          <h2 style={{ margin: '0 0 24px', fontSize: 'var(--body)', fontWeight: '600' }}>
             Some of the 500+ clients we have worked with since 2016
           </h2>
           <ul className="lgs">
@@ -965,13 +965,15 @@ export default class Strategy extends SitePage {
                   letterSpacing: '-0.02em',
                   margin: '0',
                   display: 'block',
-                  fontSize: 'clamp(30px, 3vw, 42px)',
+                  fontSize: 'var(--subheading)',
                   lineHeight: '1.08',
                 }}
               >
                 Marketing and branding
               </span>
-              <span style={{ display: 'block', marginTop: '10px', fontSize: '18px', lineHeight: '1.5' }}>
+              <span
+                style={{ display: 'block', marginTop: '10px', fontSize: 'var(--body)', lineHeight: '1.5' }}
+              >
                 When people need to find you and remember you.
               </span>
             </Link>
@@ -983,13 +985,15 @@ export default class Strategy extends SitePage {
                   letterSpacing: '-0.02em',
                   margin: '0',
                   display: 'block',
-                  fontSize: 'clamp(30px, 3vw, 42px)',
+                  fontSize: 'var(--subheading)',
                   lineHeight: '1.08',
                 }}
               >
                 Technology
               </span>
-              <span style={{ display: 'block', marginTop: '10px', fontSize: '18px', lineHeight: '1.5' }}>
+              <span
+                style={{ display: 'block', marginTop: '10px', fontSize: 'var(--body)', lineHeight: '1.5' }}
+              >
                 When the work needs better software behind it.
               </span>
             </Link>
@@ -1021,7 +1025,7 @@ export default class Strategy extends SitePage {
                 fontFamily: 'Newsreader, Georgia, serif',
                 fontWeight: '400',
                 margin: '0',
-                fontSize: 'clamp(40px, 4.5vw, 66px)',
+                fontSize: 'var(--heading)',
                 lineHeight: '1.02',
                 letterSpacing: '-0.03em',
                 textWrap: 'balance',
@@ -1042,7 +1046,7 @@ export default class Strategy extends SitePage {
                   background: '#962D28',
                   color: '#FFFFFF',
                   border: '1px solid #962D28',
-                  fontSize: '17px',
+                  fontSize: 'var(--body)',
                   fontWeight: '600',
                   textDecoration: 'none',
                 }}

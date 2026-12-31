@@ -20,6 +20,7 @@ Needs Node 20.19 or newer.
 - `src/routes.js`: every URL, page title and Google description
 - `src/pages/`: one file per page
 - `src/components/`: header, footer, free-audit banner, WhatsApp and call-back buttons
+- `src/styles/type.css`: the 2 fonts and 3 text styles used by the whole site
 - `src/styles/`: one CSS file per page, plus `shared.css`
 - `public/images/`: images, renamed from their descriptions
 - `scripts/htaccess.mjs`: redirects from the old addresses (`vercel.json` holds the same list for Vercel)

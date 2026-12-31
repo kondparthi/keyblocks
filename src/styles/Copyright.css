@@ -121,7 +121,7 @@ a:focus-visible {
   padding: 0 4px;
   cursor: pointer;
   list-style: none;
-  font-size: 17px;
+  font-size: var(--body);
   font-weight: 600;
 }
 .sh .mn summary::-webkit-details-marker {
@@ -159,7 +159,7 @@ a:focus-visible {
   color: #171413;
   text-decoration: none;
   font-family: Newsreader, Georgia, serif;
-  font-size: 28px;
+  font-size: var(--subheading);
   line-height: 1.15;
   letter-spacing: -0.02em;
 }
@@ -174,7 +174,7 @@ a:focus-visible {
   text-align: center;
   padding: 15px 0;
   font-family: 'Hanken Grotesk', Arial, sans-serif;
-  font-size: 18px;
+  font-size: var(--body);
   font-weight: 600;
   letter-spacing: 0;
 }
@@ -192,12 +192,12 @@ a:focus-visible {
 }
 .ft h3 {
   margin: 0;
-  font-size: 17px;
-  font-weight: 700;
+  font-size: var(--body);
+  font-weight: 600;
 }
 .ft p {
   margin: 6px 0 0;
-  font-size: 17px;
+  font-size: var(--body);
   line-height: 1.5;
   color: #d6d0cd;
 }
@@ -228,7 +228,7 @@ a:focus-visible {
   display: inline-flex;
   align-items: center;
   min-height: 44px;
-  font-size: 16px;
+  font-size: var(--body);
 }
 .ft .pg {
   display: flex;
@@ -239,7 +239,7 @@ a:focus-visible {
   display: inline-flex;
   align-items: center;
   min-height: 44px;
-  font-size: 16px;
+  font-size: var(--body);
   text-decoration: none;
 }
 .ft .pg a:hover {
@@ -364,8 +364,8 @@ a:focus-visible {
     align-items: center;
     min-height: 44px;
     color: #171413;
-    font-size: 17px;
-    font-weight: 500;
+    font-size: var(--body);
+    font-weight: 400;
     text-decoration: none;
     white-space: nowrap;
   }
@@ -377,7 +377,7 @@ a:focus-visible {
     text-underline-offset: 9px;
   }
   .sh .nv a.cu {
-    font-weight: 700;
+    font-weight: 600;
   }
   .sh .nv a.ct {
     padding: 0 20px;
@@ -417,7 +417,7 @@ a:focus-visible {
   display: flex;
   align-items: center;
   min-height: 44px;
-  font-size: 17px;
+  font-size: var(--body);
   line-height: 1.3;
   color: #171413;
   text-decoration: none;
@@ -450,6 +450,6 @@ a:focus-visible {
   }
   .toc a {
     min-height: 36px;
-    font-size: 16px;
+    font-size: var(--body);
   }
 }

@@ -111,7 +111,7 @@ body {
   border: 0;
   background: none;
   color: #171413;
-  font-size: 17px;
+  font-size: var(--body);
   font-weight: 600;
   line-height: 1.2;
 }
@@ -162,7 +162,7 @@ body {
   padding: 0 60px;
   margin: 20px 0;
   border-left: 1px solid rgba(255, 255, 255, 0.38);
-  font-size: 17px;
+  font-size: var(--body);
   line-height: 1.4;
 }
 .tk img {
@@ -170,9 +170,10 @@ body {
   flex: none;
 }
 .tk strong {
-  font-size: 29px;
+  font-size: var(--subheading);
   line-height: 56px;
-  font-weight: 700;
+  font-family: Newsreader, Georgia, serif;
+  font-weight: 400;
   letter-spacing: -0.02em;
 }
 .tk span {
@@ -185,14 +186,14 @@ body {
     gap: 20px;
     padding: 0 32px;
     margin: 17px 0;
-    font-size: 16px;
+    font-size: var(--body);
   }
   .tk img {
     height: 50px;
     width: auto;
   }
   .tk strong {
-    font-size: 26px;
+    font-size: var(--subheading);
     line-height: 50px;
   }
   .tk span {
@@ -214,19 +215,19 @@ body {
 }
 .res .rn {
   font-family: Newsreader, Georgia, serif;
-  font-size: clamp(68px, 6.4vw, 96px);
+  font-size: var(--heading);
   line-height: 0.95;
   letter-spacing: -0.04em;
 }
 .res .rw {
   margin-top: 14px;
-  font-size: 19px;
+  font-size: var(--body);
   line-height: 1.4;
   color: #3b3634;
 }
 .res .rl {
   margin-top: 4px;
-  font-size: 17px;
+  font-size: var(--body);
   line-height: 1.4;
   color: #6f6763;
 }
@@ -264,7 +265,7 @@ body {
   border: 0;
   background: none;
   color: #fff;
-  font-size: 20px;
+  font-size: var(--body);
   font-weight: 600;
   text-align: left;
 }
@@ -300,7 +301,7 @@ body {
   margin: 0;
 }
 .cue b {
-  font-size: 17px;
+  font-size: var(--body);
   color: #ff9a96;
 }
 .w {
@@ -344,20 +345,20 @@ body {
   display: block;
   margin-top: 24px;
   font-family: Newsreader, Georgia, serif;
-  font-size: clamp(30px, 2.45vw, 36px);
+  font-size: var(--subheading);
   line-height: 1.1;
   letter-spacing: -0.02em;
 }
 .dl {
   display: block;
   margin-top: 8px;
-  font-size: 19px;
+  font-size: var(--body);
   color: #3b3634;
 }
 .dc {
   display: inline-block;
   margin-top: 14px;
-  font-size: 17px;
+  font-size: var(--body);
   font-weight: 600;
   text-decoration: underline;
   text-underline-offset: 6px;
@@ -377,7 +378,7 @@ body {
   }
   @media (max-width: 1200px) {
     .pbtn {
-      font-size: 15px;
+      font-size: var(--body);
       gap: 4px;
     }
     .pbtn svg {

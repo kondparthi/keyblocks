@@ -40,7 +40,7 @@ body {
 .str .cd b {
   display: block;
   font:
-    400 25px/1.12 Newsreader,
+    400 var(--subheading)/1.12 Newsreader,
     Georgia,
     serif;
   letter-spacing: -0.02em;
@@ -49,7 +49,7 @@ body {
   display: block;
   margin-top: 7px;
   font-style: normal;
-  font-size: 16px;
+  font-size: var(--body);
   line-height: 1.4;
   color: var(--cs, #3b3634);
 }
@@ -93,8 +93,8 @@ body {
 }
 .str .cdp h4 {
   margin: 0;
-  font-size: 17px;
-  font-weight: 700;
+  font-size: var(--body);
+  font-weight: 600;
   color: #d9a7a1;
 }
 .str .cdp p,
@@ -102,7 +102,7 @@ body {
   margin: 8px 0 0;
   padding: 0;
   list-style: none;
-  font-size: 18px;
+  font-size: var(--body);
   line-height: 1.5;
 }
 .str .cdp li {
@@ -153,7 +153,7 @@ body {
   grid-column: 1/-1;
   margin: 0;
   font:
-    400 26px/1.1 Newsreader,
+    400 var(--subheading)/1.1 Newsreader,
     Georgia,
     serif;
 }
@@ -198,10 +198,10 @@ body {
     padding: 20px 22px 58px;
   }
   .str .cd b {
-    font-size: 28px;
+    font-size: var(--subheading);
   }
   .str .cd i {
-    font-size: 17px;
+    font-size: var(--body);
   }
   .str .cd .pl {
     top: auto;
@@ -248,7 +248,7 @@ body {
 }
 .str .hr .h1x {
   font:
-    400 clamp(50px, 5.5vw, 84px)/0.98 Newsreader,
+    400 var(--heading)/0.98 Newsreader,
     Georgia,
     serif;
   letter-spacing: -0.035em;
@@ -262,7 +262,7 @@ body {
 .str .hr .ld {
   margin: 24px 0 0;
   max-width: 410px;
-  font-size: 20px;
+  font-size: var(--body);
   line-height: 1.5;
   color: #171413;
 }
@@ -286,7 +286,7 @@ body {
   background: none;
   color: #5b5552;
   font:
-    400 24px/1.1 Newsreader,
+    400 var(--subheading)/1.1 Newsreader,
     Georgia,
     serif;
   letter-spacing: -0.01em;
@@ -307,7 +307,7 @@ body {
 .str .say {
   margin: 0;
   font:
-    400 clamp(31px, 3.3vw, 48px)/1.08 Newsreader,
+    400 var(--heading)/1.08 Newsreader,
     Georgia,
     serif;
   letter-spacing: -0.025em;
@@ -324,7 +324,7 @@ body {
 .str .nums b {
   display: block;
   font:
-    400 clamp(34px, 4.7vw, 68px)/1 Newsreader,
+    400 var(--heading)/1 Newsreader,
     Georgia,
     serif;
   letter-spacing: -0.035em;
@@ -333,7 +333,7 @@ body {
 .str .nums div > span {
   display: block;
   margin-top: 6px;
-  font-size: clamp(16px, 1.3vw, 18px);
+  font-size: var(--body);
   line-height: 1.2;
   min-height: 2.4em;
   color: #3b3634;
@@ -343,7 +343,7 @@ body {
 }
 .str .lg {
   margin: 12px 0 0;
-  font-size: 16px;
+  font-size: var(--body);
   line-height: 1.4;
   color: #5b5552;
 }
@@ -369,7 +369,7 @@ body {
   background: transparent;
   color: #171413;
   font:
-    400 23px/1.12 Newsreader,
+    400 var(--subheading)/1.12 Newsreader,
     Georgia,
     serif;
   letter-spacing: -0.01em;
@@ -404,7 +404,7 @@ body {
 .str .vd h3 {
   margin: 0;
   font:
-    400 clamp(30px, 2.9vw, 42px)/1.08 Newsreader,
+    400 var(--subheading)/1.08 Newsreader,
     Georgia,
     serif;
   letter-spacing: -0.025em;
@@ -412,7 +412,7 @@ body {
 }
 .str .vd p {
   margin: 0;
-  font-size: 19px;
+  font-size: var(--body);
   line-height: 1.5;
   color: #3b3634;
   max-width: 560px;
@@ -426,7 +426,7 @@ body {
   background: none;
   color: #171413;
   font:
-    600 18px 'Hanken Grotesk',
+    600 var(--body) 'Hanken Grotesk',
     sans-serif;
   text-decoration: underline;
   text-underline-offset: 5px;
@@ -481,7 +481,7 @@ body {
 }
 .str .pn2 b {
   font:
-    400 clamp(32px, 2.7vw, 39px)/1.06 Newsreader,
+    400 var(--subheading)/1.06 Newsreader,
     Georgia,
     serif;
   letter-spacing: -0.025em;
@@ -502,7 +502,7 @@ body {
   text-wrap: balance;
   margin-top: 8px;
   max-width: 470px;
-  font-size: 20px;
+  font-size: var(--body);
   line-height: 1.4;
   color: #3b3634;
 }
@@ -519,15 +519,15 @@ body {
 .str .pzd .big {
   margin: 0 0 28px;
   font:
-    400 27px/1.25 Newsreader,
+    400 var(--subheading)/1.25 Newsreader,
     Georgia,
     serif;
   letter-spacing: -0.01em;
 }
 .str .pzd h4 {
   margin: 0 0 10px;
-  font-size: 18px;
-  font-weight: 650;
+  font-size: var(--body);
+  font-weight: 600;
 }
 .str .pzd ul {
   list-style: none;
@@ -537,12 +537,12 @@ body {
 .str .pzd li {
   padding: 10px 0;
   border-top: 1px solid #cfcbc7;
-  font-size: 18px;
+  font-size: var(--body);
   line-height: 1.4;
 }
 .str .pzd p {
   margin: 0;
-  font-size: 18px;
+  font-size: var(--body);
   line-height: 1.5;
 }
 .str .f3 {
@@ -556,7 +556,7 @@ body {
 .str .f3 h3 {
   margin: 0;
   font:
-    400 clamp(32px, 2.8vw, 40px)/1.06 Newsreader,
+    400 var(--subheading)/1.06 Newsreader,
     Georgia,
     serif;
   letter-spacing: -0.025em;
@@ -565,13 +565,13 @@ body {
   display: block;
   text-wrap: balance;
   margin-top: 12px;
-  font-size: 18px;
+  font-size: var(--body);
   font-weight: 600;
   line-height: 1.4;
 }
 .str .f3 p {
   margin: 8px 0 0;
-  font-size: 18px;
+  font-size: var(--body);
   line-height: 1.5;
   color: #d6d0cd;
   max-width: 390px;
@@ -590,7 +590,7 @@ body {
   padding: 17px 0 19px;
   border-top: 1px solid #4a4340;
   font:
-    400 clamp(24px, 2vw, 29px)/1.25 Newsreader,
+    400 var(--subheading)/1.25 Newsreader,
     Georgia,
     serif;
   letter-spacing: -0.01em;
@@ -611,7 +611,7 @@ body {
   text-wrap: balance;
   margin: 0;
   font:
-    400 clamp(27px, 2.3vw, 33px)/1.12 Newsreader,
+    400 var(--subheading)/1.12 Newsreader,
     Georgia,
     serif;
   letter-spacing: -0.02em;
@@ -619,7 +619,7 @@ body {
 .str .ft2 p {
   text-wrap: pretty;
   margin: 10px 0 0;
-  font-size: 18px;
+  font-size: var(--body);
   line-height: 1.55;
   color: #3b3634;
   max-width: 540px;
@@ -635,7 +635,7 @@ body {
     gap: 0 48px;
   }
   .str .tab {
-    font-size: 28px;
+    font-size: var(--subheading);
   }
   .str .mv {
     grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -644,7 +644,7 @@ body {
   }
   .str .mvb {
     min-height: 76px;
-    font-size: 25px;
+    font-size: var(--subheading);
     padding: 14px 22px;
   }
   .str .vd {
@@ -673,7 +673,7 @@ body {
   }
   .str .pzd .big {
     margin: 0;
-    font-size: 30px;
+    font-size: var(--subheading);
   }
   .str .pzd ul {
     margin: 0;
@@ -706,7 +706,7 @@ body {
 }
 @media (min-width: 1080px) and (max-width: 1299px) {
   .str .hr .h1x {
-    font-size: clamp(46px, 4.55vw, 58px) !important;
+    font-size: var(--heading) !important;
   }
   .str .hr .bt {
     flex-direction: column;
@@ -715,7 +715,7 @@ body {
     gap: 10px !important;
   }
   .str .hr .ld {
-    font-size: 16px !important;
+    font-size: var(--body) !important;
     margin-top: 16px !important;
   }
 }
@@ -786,7 +786,7 @@ body {
 .tek .cd b {
   display: block;
   font:
-    400 25px/1.12 Newsreader,
+    400 var(--subheading)/1.12 Newsreader,
     Georgia,
     serif;
   letter-spacing: -0.02em;
@@ -795,7 +795,7 @@ body {
   display: block;
   margin-top: 7px;
   font-style: normal;
-  font-size: 16px;
+  font-size: var(--body);
   line-height: 1.4;
   color: var(--cs, #3b3634);
 }
@@ -839,8 +839,8 @@ body {
 }
 .tek .cdp h4 {
   margin: 0;
-  font-size: 17px;
-  font-weight: 700;
+  font-size: var(--body);
+  font-weight: 600;
   color: #ff8a85;
 }
 .tek .cdp p,
@@ -848,7 +848,7 @@ body {
   margin: 8px 0 0;
   padding: 0;
   list-style: none;
-  font-size: 18px;
+  font-size: var(--body);
   line-height: 1.5;
 }
 .tek .cdp li {
@@ -899,7 +899,7 @@ body {
   grid-column: 1/-1;
   margin: 0;
   font:
-    400 26px/1.1 Newsreader,
+    400 var(--subheading)/1.1 Newsreader,
     Georgia,
     serif;
 }
@@ -944,10 +944,10 @@ body {
     padding: 20px 22px 58px;
   }
   .tek .cd b {
-    font-size: 28px;
+    font-size: var(--subheading);
   }
   .tek .cd i {
-    font-size: 17px;
+    font-size: var(--body);
   }
   .tek .cd .pl {
     top: auto;
@@ -1005,7 +1005,7 @@ body {
   list-style: none;
 }
 .tek .tst b {
-  font-weight: 650;
+  font-weight: 600;
 }
 .tek .tst em {
   font-style: normal;
@@ -1017,7 +1017,7 @@ body {
 }
 .tek .th {
   color: #e9e4e1;
-  font-size: 16px;
+  font-size: var(--body);
   margin-bottom: 12px !important;
 }
 .tek .tl {
@@ -1060,12 +1060,12 @@ body {
 .tek .ts b,
 .tek .ts em {
   display: block;
-  font-size: 15.5px;
+  font-size: var(--body);
   line-height: 1.25;
 }
 .tek .ts em {
   margin-top: 3px;
-  font-size: 14.5px;
+  font-size: var(--body);
   color: #5b5552;
 }
 .tek .ts:hover,
@@ -1141,14 +1141,14 @@ body {
   padding: 12px 18px;
   background: #2b2422;
   color: #fff;
-  font-size: 16px;
+  font-size: var(--body);
 }
 .tek .tbar span {
   margin-left: auto;
   padding: 3px 10px;
   border-radius: 99px;
   background: rgba(255, 255, 255, 0.14);
-  font-size: 14px;
+  font-size: var(--body);
 }
 .tek .tbody {
   padding: 16px 16px 16px;
@@ -1168,8 +1168,8 @@ body {
   background: #e6e4e1;
   color: #3b3634;
   font-style: normal;
-  font-weight: 700;
-  font-size: 17px;
+  font-weight: 600;
+  font-size: var(--body);
 }
 .tek .thd p {
   min-width: 0;
@@ -1177,14 +1177,14 @@ body {
 .tek .thd b {
   display: block;
   font-family: Newsreader, Georgia, serif;
-  font-weight: 500;
-  font-size: 25px;
+  font-weight: 400;
+  font-size: var(--subheading);
   line-height: 1.1;
 }
 .tek .thd span {
   display: block;
   margin-top: 2px;
-  font-size: 15.5px;
+  font-size: var(--body);
   color: #5b5552;
 }
 .tek .tst .tseg {
@@ -1196,7 +1196,7 @@ body {
 .tek .tseg li {
   padding-top: 7px;
   border-top: 5px solid #e1ddda;
-  font-size: 14px;
+  font-size: var(--body);
   line-height: 1.2;
   color: #6a6360;
   transition:
@@ -1238,12 +1238,12 @@ body {
 }
 .tek .tr b {
   display: block;
-  font-size: 16px;
+  font-size: var(--body);
   line-height: 1.25;
 }
 .tek .tr em {
   display: block;
-  font-size: 14px;
+  font-size: var(--body);
   color: #5b5552;
 }
 .tek .tr u {
@@ -1262,7 +1262,7 @@ body {
   border-radius: 10px;
   background: #1c7a4a;
   color: #fff;
-  font-size: 16px;
+  font-size: var(--body);
   opacity: 0;
   transform: translateY(14px) scale(0.97);
   transition:
@@ -1294,7 +1294,7 @@ body {
 }
 .tek .to b {
   display: block;
-  font-size: 15.5px;
+  font-size: var(--body);
   line-height: 1.25;
 }
 .tek .to p {
@@ -1303,7 +1303,7 @@ body {
   gap: 9px;
   min-height: 32px;
   margin-top: 8px !important;
-  font-size: 14.5px;
+  font-size: var(--body);
   line-height: 1.25;
   opacity: 0.25;
   transition: opacity 0.5s;
@@ -1321,8 +1321,8 @@ body {
   background: #c9151e;
   color: #fff;
   font-style: normal;
-  font-weight: 700;
-  font-size: 14px;
+  font-weight: 600;
+  font-size: var(--body);
 }
 .tek .sw {
   flex: none;
@@ -1488,7 +1488,7 @@ body {
   padding-bottom: 6px;
 }
 .tek .hh .h1x {
-  font-size: clamp(35px, 9.6vw, 64px);
+  font-size: var(--heading);
   line-height: 1;
   letter-spacing: -0.035em;
 }
@@ -1500,7 +1500,7 @@ body {
 }
 .tek .hr p.sp {
   margin: 0 0 6px;
-  font-size: 19px;
+  font-size: var(--body);
   line-height: 1.5;
   color: #ede9e6;
 }
@@ -1557,7 +1557,7 @@ body {
   background: none;
   color: #fff;
   font:
-    400 19px/1.1 Newsreader,
+    400 var(--subheading)/1.1 Newsreader,
     Georgia,
     serif;
   letter-spacing: -0.01em;
@@ -1596,7 +1596,7 @@ body {
 .tek .ol {
   grid-area: 1/1;
   font:
-    400 clamp(29px, 3.1vw, 45px)/1.1 Newsreader,
+    400 var(--heading)/1.1 Newsreader,
     Georgia,
     serif;
   letter-spacing: -0.02em;
@@ -1655,7 +1655,7 @@ body {
 }
 .tek .pn2 b {
   font:
-    400 32px/1.08 Newsreader,
+    400 var(--subheading)/1.08 Newsreader,
     Georgia,
     serif;
   letter-spacing: -0.02em;
@@ -1676,7 +1676,7 @@ body {
   display: block;
   margin-top: 8px;
   max-width: 340px;
-  font-size: 19px;
+  font-size: var(--body);
   line-height: 1.4;
   color: #3b3634;
 }
@@ -1693,15 +1693,15 @@ body {
 .tek .pzd .big {
   margin: 0 0 28px;
   font:
-    400 27px/1.25 Newsreader,
+    400 var(--subheading)/1.25 Newsreader,
     Georgia,
     serif;
   letter-spacing: -0.01em;
 }
 .tek .pzd h4 {
   margin: 0 0 10px;
-  font-size: 17px;
-  font-weight: 650;
+  font-size: var(--body);
+  font-weight: 600;
 }
 .tek .pzd ul {
   list-style: none;
@@ -1711,12 +1711,12 @@ body {
 .tek .pzd li {
   padding: 10px 0;
   border-top: 1px solid #cfcbc7;
-  font-size: 18px;
+  font-size: var(--body);
   line-height: 1.4;
 }
 .tek .pzd p {
   margin: 0;
-  font-size: 18px;
+  font-size: var(--body);
   line-height: 1.5;
 }
 .tek .oln {
@@ -1728,7 +1728,7 @@ body {
   background: none;
   color: #fff;
   font:
-    600 18px 'Hanken Grotesk',
+    600 var(--body) 'Hanken Grotesk',
     sans-serif;
   cursor: pointer;
 }
@@ -1752,7 +1752,7 @@ body {
   grid-template-columns: 88px minmax(0, 1fr);
   gap: 16px;
   font:
-    400 clamp(22px, 1.95vw, 28px)/1.3 Newsreader,
+    400 var(--subheading)/1.3 Newsreader,
     Georgia,
     serif;
   letter-spacing: -0.01em;
@@ -1760,7 +1760,7 @@ body {
 }
 .tek .cl p span {
   font:
-    500 16px/1.5 'Hanken Grotesk',
+    400 var(--body)/1.5 'Hanken Grotesk',
     sans-serif;
   letter-spacing: 0;
   color: #b9b2ae;
@@ -1770,7 +1770,7 @@ body {
   color: #d6d0cc;
 }
 .tek .cl figcaption {
-  font-size: 17px;
+  font-size: var(--body);
   color: #b9b2ae;
   margin-bottom: 16px;
 }
@@ -1782,7 +1782,7 @@ body {
   color: #171413;
   display: grid;
   gap: 8px;
-  font-size: 18px;
+  font-size: var(--body);
   line-height: 1.4;
 }
 .tek .cl li {
@@ -1814,14 +1814,14 @@ body {
 .tek .ft2 h3 {
   margin: 0;
   font:
-    400 clamp(27px, 2.3vw, 33px)/1.12 Newsreader,
+    400 var(--subheading)/1.12 Newsreader,
     Georgia,
     serif;
   letter-spacing: -0.02em;
 }
 .tek .ft2 p {
   margin: 10px 0 0;
-  font-size: 18px;
+  font-size: var(--body);
   line-height: 1.55;
   color: #3b3634;
   max-width: 520px;
@@ -1843,7 +1843,7 @@ body {
     gap: 8px;
   }
   .tek .pn2 b {
-    font-size: 24px;
+    font-size: var(--subheading);
   }
   .tek .pn2 svg {
     width: 17px;
@@ -1851,7 +1851,7 @@ body {
     margin-top: 5px;
   }
   .tek .pl2 {
-    font-size: 17px;
+    font-size: var(--body);
     margin-top: 6px;
   }
   .tek .ph {
@@ -1888,7 +1888,7 @@ body {
   .tek .hh .h1x {
     grid-row: 1/3;
     grid-column: 1;
-    font-size: clamp(44px, min(4.7vw, 8.2svh), 76px);
+    font-size: var(--heading);
   }
   .tek .hh .hc {
     grid-column: 2;
@@ -1903,7 +1903,7 @@ body {
   }
   .tek .hh .lp {
     display: block;
-    font-size: 20px;
+    font-size: var(--body);
     line-height: 1.5;
     color: #ede9e6;
     padding-bottom: 8px;
@@ -1920,7 +1920,7 @@ body {
   .tek .tb {
     left: var(--dx);
     top: var(--dy);
-    font-size: clamp(20px, 1.75vw, 28px);
+    font-size: var(--subheading);
   }
   .tek .olr {
     gap: 12px;
@@ -1946,7 +1946,7 @@ body {
   .tek .pzd .big {
     margin: 0;
     padding-right: 20px;
-    font-size: 29px;
+    font-size: var(--subheading);
   }
   .tek .pzd ul {
     margin: 0;
@@ -2029,7 +2029,7 @@ body {
 .brn .cd b {
   display: block;
   font:
-    400 25px/1.12 Newsreader,
+    400 var(--subheading)/1.12 Newsreader,
     Georgia,
     serif;
   letter-spacing: -0.02em;
@@ -2038,7 +2038,7 @@ body {
   display: block;
   margin-top: 7px;
   font-style: normal;
-  font-size: 16px;
+  font-size: var(--body);
   line-height: 1.4;
   color: var(--cs, #3b3634);
 }
@@ -2082,8 +2082,8 @@ body {
 }
 .brn .cdp h4 {
   margin: 0;
-  font-size: 17px;
-  font-weight: 700;
+  font-size: var(--body);
+  font-weight: 600;
   color: #ff8a85;
 }
 .brn .cdp p,
@@ -2091,7 +2091,7 @@ body {
   margin: 8px 0 0;
   padding: 0;
   list-style: none;
-  font-size: 18px;
+  font-size: var(--body);
   line-height: 1.5;
 }
 .brn .cdp li {
@@ -2142,7 +2142,7 @@ body {
   grid-column: 1/-1;
   margin: 0;
   font:
-    400 26px/1.1 Newsreader,
+    400 var(--subheading)/1.1 Newsreader,
     Georgia,
     serif;
 }
@@ -2187,10 +2187,10 @@ body {
     padding: 20px 22px 58px;
   }
   .brn .cd b {
-    font-size: 28px;
+    font-size: var(--subheading);
   }
   .brn .cd i {
-    font-size: 17px;
+    font-size: var(--body);
   }
   .brn .cd .pl {
     top: auto;
@@ -2231,7 +2231,7 @@ body {
 .brn .hro .h1x {
   margin: 0;
   font:
-    400 clamp(35px, 9.35vw, 44px)/1 Newsreader,
+    400 var(--heading)/1 Newsreader,
     Georgia,
     serif;
   letter-spacing: -0.035em;
@@ -2240,7 +2240,7 @@ body {
   text-wrap: balance;
   margin: 18px 0 0;
   max-width: 470px;
-  font-size: 20px;
+  font-size: var(--body);
   line-height: 1.45;
   color: #2b2625;
 }
@@ -2295,7 +2295,7 @@ body {
   background: #171413;
   color: #fff;
   font:
-    600 16px 'Hanken Grotesk',
+    600 var(--body) 'Hanken Grotesk',
     Arial,
     sans-serif;
   cursor: pointer;
@@ -2305,7 +2305,7 @@ body {
 }
 .brn .note {
   margin: 0;
-  font-size: 16px;
+  font-size: var(--body);
   line-height: 1.5;
   color: #5b5552;
 }
@@ -2325,7 +2325,7 @@ body {
 .brn .nd .qt {
   margin: 0;
   font:
-    400 clamp(29px, 2.6vw, 37px)/1.14 Newsreader,
+    400 var(--subheading)/1.14 Newsreader,
     Georgia,
     serif;
   letter-spacing: -0.02em;
@@ -2333,12 +2333,12 @@ body {
 }
 .brn .nd h3 {
   margin: 26px 0 8px;
-  font-size: 20px;
-  font-weight: 650;
+  font-size: var(--body);
+  font-weight: 600;
 }
 .brn .nd li > p:not(.qt) {
   margin: 0 0 22px;
-  font-size: 18px;
+  font-size: var(--body);
   line-height: 1.55;
   color: #3b3634;
 }
@@ -2354,7 +2354,7 @@ body {
   background: none;
   color: #171413;
   font:
-    600 17px 'Hanken Grotesk',
+    600 var(--body) 'Hanken Grotesk',
     Arial,
     sans-serif;
   cursor: pointer;
@@ -2375,8 +2375,8 @@ body {
 .brn .gr h3 {
   margin: 0;
   padding: 34px 0 12px;
-  font-size: 18px;
-  font-weight: 650;
+  font-size: var(--body);
+  font-weight: 600;
   color: #5b5552;
 }
 .brn .gr:first-child h3 {
@@ -2405,7 +2405,7 @@ body {
 }
 .brn .st {
   font:
-    400 clamp(31px, 3.5vw, 52px)/1.05 Newsreader,
+    400 var(--heading)/1.05 Newsreader,
     Georgia,
     serif;
   letter-spacing: -0.025em;
@@ -2440,14 +2440,14 @@ body {
 .brn .ptx > p {
   margin: 0;
   max-width: 560px;
-  font-size: 18px;
+  font-size: var(--body);
   line-height: 1.55;
   color: #3b3634;
 }
 .brn .ptx .big {
   margin-bottom: 12px;
   font:
-    400 28px/1.2 Newsreader,
+    400 var(--subheading)/1.2 Newsreader,
     Georgia,
     serif;
   letter-spacing: -0.015em;
@@ -2455,8 +2455,8 @@ body {
 }
 .brn .ptx h4 {
   margin: 24px 0 6px;
-  font-size: 18px;
-  font-weight: 650;
+  font-size: var(--body);
+  font-weight: 600;
 }
 .brn .ptx ul {
   list-style: none;
@@ -2467,7 +2467,7 @@ body {
 .brn .ptx li {
   padding: 10px 0;
   border-bottom: 1px solid #d6d2ce;
-  font-size: 18px;
+  font-size: var(--body);
   line-height: 1.4;
 }
 .brn .lk {
@@ -2476,7 +2476,7 @@ body {
   min-height: 44px;
   margin-top: 10px;
   color: #171413;
-  font-size: 17px;
+  font-size: var(--body);
   font-weight: 600;
   text-decoration-color: #c9151e;
   text-decoration-thickness: 2px;
@@ -2500,7 +2500,7 @@ body {
     gap: 14px !important;
   }
   .brn .st {
-    font-size: clamp(23px, 6.6vw, 31px) !important;
+    font-size: var(--subheading) !important;
   }
 }
 .brn .ob {
@@ -2516,7 +2516,7 @@ body {
   background: none;
   color: #b9b2ae;
   font:
-    400 clamp(24px, 2.3vw, 33px)/1.1 Newsreader,
+    400 var(--subheading)/1.1 Newsreader,
     Georgia,
     serif;
   letter-spacing: -0.02em;
@@ -2557,13 +2557,13 @@ body {
   display: grid;
   gap: 8px 60px;
   padding-top: 22px;
-  font-size: 18px;
+  font-size: var(--body);
   line-height: 1.5;
   color: #d6d0cd;
 }
 .brn .og b {
   font:
-    400 clamp(27px, 2.7vw, 39px)/1.12 Newsreader,
+    400 var(--subheading)/1.12 Newsreader,
     Georgia,
     serif;
   letter-spacing: -0.02em;
@@ -2591,7 +2591,7 @@ body {
 .brn .sp4 li {
   border-top: 1px solid #4a4340;
   padding-top: 16px;
-  font-size: 18px;
+  font-size: var(--body);
   line-height: 1.5;
   color: #d6d0cd;
 }
@@ -2599,7 +2599,7 @@ body {
   display: block;
   margin-bottom: 4px;
   font:
-    400 26px/1.15 Newsreader,
+    400 var(--subheading)/1.15 Newsreader,
     Georgia,
     serif;
   letter-spacing: -0.015em;
@@ -2620,7 +2620,7 @@ body {
 .brn .tm p {
   margin: 20px 0 0;
   max-width: 480px;
-  font-size: 19px;
+  font-size: var(--body);
   line-height: 1.55;
   color: #3b3634;
 }
@@ -2654,7 +2654,7 @@ body {
   background: none;
   color: #171413;
   font:
-    400 clamp(26px, 2.2vw, 32px)/1.12 Newsreader,
+    400 var(--subheading)/1.12 Newsreader,
     Georgia,
     serif;
   letter-spacing: -0.02em;
@@ -2675,7 +2675,7 @@ body {
   display: none;
   margin: 0;
   padding: 0 44px 28px 0;
-  font-size: 18px;
+  font-size: var(--body);
   line-height: 1.55;
   color: #3b3634;
 }
@@ -2705,7 +2705,7 @@ body {
     gap: 40px;
   }
   .brn .hro .h1x {
-    font-size: clamp(44px, 5.35vw, 84px);
+    font-size: var(--heading);
     line-height: 0.98;
     flex: none;
     white-space: nowrap;
@@ -2713,7 +2713,7 @@ body {
   .brn .hro .hp {
     margin: 0 0 0.5vw;
     max-width: min(360px, 28vw);
-    font-size: clamp(17px, 1.4vw, 24px);
+    font-size: var(--body);
   }
   .brn .tg2 {
     bottom: 24px;
@@ -2761,7 +2761,7 @@ body {
   .brn .sl {
     display: block;
     text-wrap: balance;
-    font-size: 20px;
+    font-size: var(--body);
     line-height: 1.4;
     color: #3b3634;
   }
@@ -2787,7 +2787,7 @@ body {
     margin: 0;
   }
   .brn .ptx .big {
-    font-size: 33px;
+    font-size: var(--subheading);
   }
   .brn .tm {
     grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr);
@@ -2841,7 +2841,7 @@ body {
   margin: 0;
   font-family: Newsreader, Georgia, serif;
   font-weight: 400;
-  font-size: clamp(30px, 3vw, 42px);
+  font-size: var(--subheading);
   line-height: 1.08;
   letter-spacing: -0.02em;
   text-wrap: balance;
@@ -2867,14 +2867,14 @@ body {
   display: block;
   font-family: Newsreader, Georgia, serif;
   font-weight: 400;
-  font-size: clamp(23px, 1.8vw, 26px);
+  font-size: var(--subheading);
   line-height: 1.15;
   letter-spacing: -0.015em;
 }
 .svl li span {
   display: block;
   margin-top: 5px;
-  font-size: 16px;
+  font-size: var(--body);
   line-height: 1.4;
   color: #5b5552;
 }
@@ -2889,7 +2889,7 @@ body {
   padding: 0 26px;
   border: 1px solid #171413;
   color: #171413;
-  font-size: 17px;
+  font-size: var(--body);
   font-weight: 600;
   text-decoration: none;
 }
@@ -2929,4 +2929,18 @@ a:focus-visible,
 button:focus-visible {
   outline: 3px solid #c9151e;
   outline-offset: 3px;
+}
+
+/* Phones: diagram labels use the body style so they fit beside the pictures */
+@media (max-width: 899px) {
+  #top .tek .tb {
+    font:
+      400 var(--body)/1.2 'Hanken Grotesk',
+      Arial,
+      sans-serif;
+    letter-spacing: 0;
+  }
+  .tst .tseg .on {
+    font-weight: 400;
+  }
 }
