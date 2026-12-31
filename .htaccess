@@ -1,0 +1,56 @@
+DirectoryIndex index.html
+Options -Indexes
+ErrorDocument 404 /404.html
+
+<IfModule mod_rewrite.c>
+RewriteEngine On
+RewriteRule (^|/)\.git - [F,L]
+RewriteRule ^(?:newweb/)?Keystone(?:Phone[23]?)?\.dc\.html$ / [R=301,L]
+RewriteRule ^(?:newweb/)?Main(?:Phone[23]?)?\.dc\.html$ / [R=301,L]
+RewriteRule ^(?:newweb/)?About(?:Phone[23]?)?\.dc\.html$ /about-keyblocks/ [R=301,L]
+RewriteRule ^(?:newweb/)?Services(?:Phone[23]?)?\.dc\.html$ /business-consulting-digital-marketing-services/ [R=301,L]
+RewriteRule ^(?:newweb/)?Strategy(?:Phone[23]?)?\.dc\.html$ /business-strategy-consulting-hyderabad/ [R=301,L]
+RewriteRule ^(?:newweb/)?Branding(?:Phone[23]?)?\.dc\.html$ /branding-digital-marketing-agency-hyderabad/ [R=301,L]
+RewriteRule ^(?:newweb/)?Technology(?:Phone[23]?)?\.dc\.html$ /website-app-crm-development-hyderabad/ [R=301,L]
+RewriteRule ^(?:newweb/)?RoutePush(?:Phone[23]?)?\.dc\.html$ /ai-calling-agent-route-push/ [R=301,L]
+RewriteRule ^(?:newweb/)?Work(?:Phone[23]?)?\.dc\.html$ /digital-marketing-case-studies/ [R=301,L]
+RewriteRule ^(?:newweb/)?Careers(?:Phone[23]?)?\.dc\.html$ /careers-hyderabad/ [R=301,L]
+RewriteRule ^(?:newweb/)?Audit(?:Phone[23]?)?\.dc\.html$ /free-website-social-media-audit/ [R=301,L]
+RewriteRule ^(?:newweb/)?Ideas(?:Phone[23]?)?\.dc\.html$ /blog/ [R=301,L]
+RewriteRule ^(?:newweb/)?ArticleMarketing(?:Phone[23]?)?\.dc\.html$ /blog/business-strategy-vs-marketing-hyderabad/ [R=301,L]
+RewriteRule ^(?:newweb/)?ArticleStartups(?:Phone[23]?)?\.dc\.html$ /blog/why-fast-growing-startups-fail/ [R=301,L]
+RewriteRule ^(?:newweb/)?ArticleTata(?:Phone[23]?)?\.dc\.html$ /blog/ratan-tata-leadership-lessons/ [R=301,L]
+RewriteRule ^(?:newweb/)?Privacy(?:Phone[23]?)?\.dc\.html$ /privacy-policy/ [R=301,L]
+RewriteRule ^(?:newweb/)?Terms(?:Phone[23]?)?\.dc\.html$ /terms-and-conditions/ [R=301,L]
+RewriteRule ^(?:newweb/)?Copyright(?:Phone[23]?)?\.dc\.html$ /copyright-notice/ [R=301,L]
+
+RewriteRule ^index\.php$ / [R=301,L]
+RewriteRule ^about-keyblocks\.php$ /about-keyblocks/ [R=301,L]
+RewriteRule ^services\.php$ /business-consulting-digital-marketing-services/ [R=301,L]
+RewriteRule ^strategy-consulting\.php$ /business-strategy-consulting-hyderabad/ [R=301,L]
+RewriteRule ^success\.php$ /digital-marketing-case-studies/ [R=301,L]
+RewriteRule ^casestudies\.php$ /digital-marketing-case-studies/ [R=301,L]
+RewriteRule ^portfolio\.php$ /digital-marketing-case-studies/ [R=301,L]
+RewriteRule ^careers\.php$ /careers-hyderabad/ [R=301,L]
+RewriteRule ^blog\.php$ /blog/ [R=301,L]
+RewriteRule ^contact\.php$ /free-website-social-media-audit/ [R=301,L]
+RewriteRule ^free-assesment\.php$ /free-website-social-media-audit/ [R=301,L]
+RewriteRule ^privacy-policy\.php$ /privacy-policy/ [R=301,L]
+RewriteRule ^terms-conditions\.php$ /terms-and-conditions/ [R=301,L]
+RewriteRule ^business-strategy-consulting-hyderabad\.php$ /blog/business-strategy-vs-marketing-hyderabad/ [R=301,L]
+RewriteRule ^icarusmyth\.php$ /blog/why-fast-growing-startups-fail/ [R=301,L]
+RewriteRule ^anhonourtoratantatasleadership\.php$ /blog/ratan-tata-leadership-lessons/ [R=301,L]
+</IfModule>
+
+<IfModule mod_headers.c>
+<FilesMatch "\.(js|css|jpg|png|webp|mp4)$">
+Header set Cache-Control "public, max-age=2592000"
+</FilesMatch>
+<FilesMatch "\.html$">
+Header set Cache-Control "no-cache"
+</FilesMatch>
+</IfModule>
+
+<IfModule mod_deflate.c>
+AddOutputFilterByType DEFLATE text/html text/css application/javascript text/javascript application/xml
+</IfModule>

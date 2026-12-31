@@ -1,0 +1,6 @@
+import{j as e,L as o,P as n}from"./index-ppCE6art.js";import{S as a,P as i,H as t,F as s,a as r}from"./FloatingActions-B94cfnA9.js";const p=`body{margin:0}
+.fo{background:#171413;color:#fff}.fo .in{padding-top:56px;padding-bottom:100px}.fo a{color:#fff;text-decoration:none}
+.nf{max-width:1320px;margin:0 auto;box-sizing:border-box;padding:clamp(80px,10vw,150px) clamp(20px,4.6vw,64px)}
+.nf h1{font-family:Newsreader,Georgia,serif;font-weight:400;font-size:clamp(44px,5.5vw,78px);line-height:1;letter-spacing:-.03em;margin:0}
+.nf p{margin:24px 0 32px;font-size:20px;line-height:1.5}
+.nf a{display:inline-flex;align-items:center;min-height:54px;padding:0 28px;background:#C9151E;color:#fff;font-size:17px;font-weight:600;text-decoration:none}`;class l extends a{render(){return e.jsxs("div",{id:"top",style:{fontFamily:"'Hanken Grotesk', Arial, sans-serif",background:"#FFFFFF",color:"#171413",overflowX:"clip"},children:[e.jsx(i,{css:p}),e.jsx(t,{}),e.jsxs("main",{className:"nf",children:[e.jsx("h1",{children:"This page is not here."}),e.jsx("p",{children:"The address may have changed. Start again from the homepage."}),e.jsx(o,{to:n.home,children:"Go to the homepage"})]}),e.jsx(s,{}),e.jsx(r,{})]})}}export{l as default};
