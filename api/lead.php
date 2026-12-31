@@ -3,7 +3,7 @@
 // Leads are saved OUTSIDE public_html, so nobody can open them in a browser and Git deploys never touch them:
 //   domains/keyblocksstrategy.com/keyblocks-leads/leads.csv   (resumes go in keyblocks-leads/resumes/)
 
-const MAIL_TO   = 'info@keyblocksstrategy.com';
+const MAIL_TO   = 'info@keyblocksstrategy.com, marketing@keyblocksstrategy.com';
 const MAIL_FROM = 'info@keyblocksstrategy.com'; // must be a mailbox on this domain
 const MAX_RESUME = 5 * 1024 * 1024;
 const MAX_PER_HOUR = 10; // per visitor
