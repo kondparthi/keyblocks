@@ -1,6 +1,7 @@
 import { Link } from 'react-router';
 import { PATHS } from '../routes.js';
 import { img, imgs } from '../lib/images.js';
+import { sendForm } from '../lib/sendForm.js';
 import SitePage from '../components/SitePage.jsx';
 import PageStyles from '../components/PageStyles.jsx';
 import Header from '../components/Header.jsx';
@@ -26,8 +27,9 @@ export default class FreeAudit extends SitePage {
     return {
       open: !this.state.sent,
       sent: this.state.sent,
-      submit: (e) => {
+      submit: async (e) => {
         e.preventDefault();
+        if (!(await sendForm(e.currentTarget, 'audit'))) return;
         this.setState({ sent: true });
         setTimeout(() => {
           const t = document.getElementById('audit-thanks');
@@ -429,6 +431,14 @@ export default class FreeAudit extends SitePage {
                       </label>
                     </div>
                   </fieldset>
+                  <input
+                    type="text"
+                    name="kb_check"
+                    tabIndex={-1}
+                    autoComplete="off"
+                    aria-hidden="true"
+                    style={{ display: 'none' }}
+                  />
                   <button className="sub" type="submit" style={{ marginTop: '32px' }}>
                     Get my free audit
                   </button>

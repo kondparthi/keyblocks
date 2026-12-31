@@ -1,4 +1,5 @@
 import { Component } from 'react';
+import { sendForm } from '../lib/sendForm.js';
 
 // Base class for every page: desktop/mobile menu (mnu), call-back popup (flo) and the falling-block footer banner (stg).
 export default class SitePage extends Component {
@@ -178,9 +179,10 @@ export default class SitePage extends Component {
     on(bd, 'click', (e) => {
       if (e.target === bd) bd.close();
     });
-    on(f, 'submit', (e) => {
+    on(f, 'submit', async (e) => {
       e.preventDefault();
       e.stopPropagation();
+      if (!(await sendForm(f, 'call'))) return;
       bd.classList.add('sent');
       f.reset();
       x.focus();

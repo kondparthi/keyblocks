@@ -69,6 +69,14 @@ export default function FloatingActions() {
             Email
             <input name="email" type="email" autoComplete="email" required />
           </label>
+          <input
+            type="text"
+            name="kb_check"
+            tabIndex={-1}
+            autoComplete="off"
+            aria-hidden="true"
+            style={{ display: 'none' }}
+          />
           <button type="submit" className="go">
             Request my call
           </button>

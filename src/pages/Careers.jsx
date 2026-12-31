@@ -1,6 +1,7 @@
 import { Link } from 'react-router';
 import { PATHS } from '../routes.js';
 import { img } from '../lib/images.js';
+import { sendForm } from '../lib/sendForm.js';
 import SitePage from '../components/SitePage.jsx';
 import PageStyles from '../components/PageStyles.jsx';
 import Header from '../components/Header.jsx';
@@ -65,8 +66,9 @@ export default class Careers extends SitePage {
       role: this.state.role,
       setRole: (e) => this.setState({ role: e.target.value }),
       pick: (e) => this.setState({ role: e.currentTarget.dataset.role, sent: false }),
-      submit: (e) => {
+      submit: async (e) => {
         e.preventDefault();
+        if (!(await sendForm(e.currentTarget, 'careers'))) return;
         this.setState({ sent: true });
         setTimeout(() => {
           const t = document.getElementById('apply');
@@ -1673,6 +1675,14 @@ export default class Careers extends SitePage {
                         />
                       </div>
                     </div>
+                    <input
+                      type="text"
+                      name="kb_check"
+                      tabIndex={-1}
+                      autoComplete="off"
+                      aria-hidden="true"
+                      style={{ display: 'none' }}
+                    />
                     <button className="sub" type="submit" style={{ marginTop: '28px' }}>
                       Send my application
                     </button>
