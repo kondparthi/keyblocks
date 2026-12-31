@@ -1,0 +1,172 @@
+{
+  "buildCommand": "npm run build",
+  "outputDirectory": "dist",
+  "trailingSlash": true,
+  "redirects": [
+    {
+      "source": "/Keystone.dc.html",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/Main.dc.html",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/About.dc.html",
+      "destination": "/about-keyblocks/",
+      "permanent": true
+    },
+    {
+      "source": "/Services.dc.html",
+      "destination": "/business-consulting-digital-marketing-services/",
+      "permanent": true
+    },
+    {
+      "source": "/Strategy.dc.html",
+      "destination": "/business-strategy-consulting-hyderabad/",
+      "permanent": true
+    },
+    {
+      "source": "/Branding.dc.html",
+      "destination": "/branding-digital-marketing-agency-hyderabad/",
+      "permanent": true
+    },
+    {
+      "source": "/Technology.dc.html",
+      "destination": "/website-app-crm-development-hyderabad/",
+      "permanent": true
+    },
+    {
+      "source": "/RoutePush.dc.html",
+      "destination": "/ai-calling-agent-route-push/",
+      "permanent": true
+    },
+    {
+      "source": "/Work.dc.html",
+      "destination": "/digital-marketing-case-studies/",
+      "permanent": true
+    },
+    {
+      "source": "/Careers.dc.html",
+      "destination": "/careers-hyderabad/",
+      "permanent": true
+    },
+    {
+      "source": "/Audit.dc.html",
+      "destination": "/free-website-social-media-audit/",
+      "permanent": true
+    },
+    {
+      "source": "/Ideas.dc.html",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/ArticleMarketing.dc.html",
+      "destination": "/blog/business-strategy-vs-marketing-hyderabad/",
+      "permanent": true
+    },
+    {
+      "source": "/ArticleStartups.dc.html",
+      "destination": "/blog/why-fast-growing-startups-fail/",
+      "permanent": true
+    },
+    {
+      "source": "/ArticleTata.dc.html",
+      "destination": "/blog/ratan-tata-leadership-lessons/",
+      "permanent": true
+    },
+    {
+      "source": "/Privacy.dc.html",
+      "destination": "/privacy-policy/",
+      "permanent": true
+    },
+    {
+      "source": "/Terms.dc.html",
+      "destination": "/terms-and-conditions/",
+      "permanent": true
+    },
+    {
+      "source": "/Copyright.dc.html",
+      "destination": "/copyright-notice/",
+      "permanent": true
+    },
+    {
+      "source": "/about-keyblocks.php",
+      "destination": "/about-keyblocks/",
+      "permanent": true
+    },
+    {
+      "source": "/services.php",
+      "destination": "/business-consulting-digital-marketing-services/",
+      "permanent": true
+    },
+    {
+      "source": "/strategy-consulting.php",
+      "destination": "/business-strategy-consulting-hyderabad/",
+      "permanent": true
+    },
+    {
+      "source": "/success.php",
+      "destination": "/digital-marketing-case-studies/",
+      "permanent": true
+    },
+    {
+      "source": "/casestudies.php",
+      "destination": "/digital-marketing-case-studies/",
+      "permanent": true
+    },
+    {
+      "source": "/portfolio.php",
+      "destination": "/digital-marketing-case-studies/",
+      "permanent": true
+    },
+    {
+      "source": "/careers.php",
+      "destination": "/careers-hyderabad/",
+      "permanent": true
+    },
+    {
+      "source": "/blog.php",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/contact.php",
+      "destination": "/free-website-social-media-audit/",
+      "permanent": true
+    },
+    {
+      "source": "/free-assesment.php",
+      "destination": "/free-website-social-media-audit/",
+      "permanent": true
+    },
+    {
+      "source": "/privacy-policy.php",
+      "destination": "/privacy-policy/",
+      "permanent": true
+    },
+    {
+      "source": "/terms-conditions.php",
+      "destination": "/terms-and-conditions/",
+      "permanent": true
+    },
+    {
+      "source": "/business-strategy-consulting-hyderabad.php",
+      "destination": "/blog/business-strategy-vs-marketing-hyderabad/",
+      "permanent": true
+    },
+    {
+      "source": "/icarusmyth.php",
+      "destination": "/blog/why-fast-growing-startups-fail/",
+      "permanent": true
+    },
+    {
+      "source": "/anhonourtoratantatasleadership.php",
+      "destination": "/blog/ratan-tata-leadership-lessons/",
+      "permanent": true
+    }
+  ]
+}

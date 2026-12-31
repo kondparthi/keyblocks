@@ -1,0 +1,238 @@
+body {
+  margin: 0;
+}
+.sn {
+  min-width: 112px;
+}
+@media (min-width: 900px) {
+  .sn {
+    min-width: 0;
+  }
+}
+.hero {
+  position: relative;
+}
+.hero-img {
+  height: auto;
+  aspect-ratio: 1/1;
+  object-position: 82% 50%;
+}
+@media (min-width: 900px) {
+  .hero-img {
+    position: absolute;
+    inset: 0;
+    height: 100%;
+    aspect-ratio: auto;
+    object-position: 100% 40%;
+  }
+  .hero-tx {
+    min-height: min(56vw, 780px);
+  }
+  .q {
+    min-height: 3.36em;
+  }
+  .hero-in {
+    max-width: min(37vw, 500px);
+  }
+}
+.vm {
+  position: relative;
+  background: #cfcbc4;
+}
+.vmi {
+  position: relative;
+  width: 100%;
+  height: 340px;
+  overflow: hidden;
+}
+.vmi img {
+  position: absolute;
+  inset: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: var(--p, 50%) 50%;
+  transform: translateX(100%);
+  visibility: hidden;
+  transition:
+    transform 1.2s cubic-bezier(0.65, 0, 0.25, 1),
+    visibility 0s 1.2s;
+}
+.vmi img.on {
+  transform: none;
+  visibility: visible;
+  transition-delay: 0s;
+}
+.vmi img.was {
+  transform: translateX(-100%);
+}
+.tm {
+  display: block;
+  width: 100%;
+  aspect-ratio: 25/7;
+  object-fit: cover;
+  margin-top: 64px;
+}
+@media (max-width: 699px) {
+  .tm {
+    aspect-ratio: 1.7;
+  }
+}
+.vmd {
+  position: absolute;
+  z-index: 2;
+  left: 16px;
+  top: 236px;
+  display: flex;
+}
+.vmd button {
+  width: 44px;
+  height: 32px;
+  padding: 0 4px;
+  border: 0;
+  background: none;
+  cursor: pointer;
+}
+.vmd button::before {
+  content: '';
+  display: block;
+  height: 4px;
+  background: #fff;
+  box-shadow: 0 0 0 1px rgba(23, 20, 19, 0.35);
+}
+.vmd .on::before {
+  background: #c9151e;
+}
+.vmd button:focus-visible {
+  outline: 3px solid #171413;
+  outline-offset: 2px;
+}
+.vmw {
+  position: relative;
+  padding-bottom: 44px;
+  margin-top: -56px !important;
+}
+.deck {
+  display: grid;
+  perspective: 1400px;
+}
+.vc {
+  grid-area: 1/1;
+  box-sizing: border-box;
+  background: #fff;
+  padding: 30px 26px 34px;
+  box-shadow: 0 18px 50px rgba(23, 20, 19, 0.22);
+  transition:
+    transform 0.7s cubic-bezier(0.3, 0.7, 0.2, 1),
+    background-color 0.5s;
+  z-index: 1;
+  transform: translate(10px, 14px);
+}
+.vc > * {
+  transition: opacity 0.35s;
+  opacity: 0;
+}
+.vc.on {
+  z-index: 2;
+  transform: none;
+}
+.vc.on > * {
+  opacity: 1;
+}
+.vc:not(.on) {
+  background: #e6e4e1;
+}
+.vmb {
+  display: flex;
+  gap: 10px;
+  margin-top: 36px;
+}
+.vmb button {
+  font:
+    600 17px 'Hanken Grotesk',
+    Arial,
+    sans-serif;
+  min-height: 48px;
+  padding: 0 24px;
+  border: 0;
+  background: #fff;
+  color: #171413;
+  cursor: pointer;
+}
+.vmb .on {
+  background: #c9151e;
+  color: #fff;
+}
+.vmb button:focus-visible {
+  outline: 3px solid #171413;
+  outline-offset: 3px;
+}
+@media (min-width: 900px) {
+  .vmi {
+    position: absolute;
+    inset: 0 16% 0 0;
+    width: auto;
+    height: 100%;
+  }
+  .vmi img {
+    object-position: var(--d, 0% 50%);
+  }
+  .vmd {
+    left: clamp(20px, 4.6vw, 64px);
+    top: auto;
+    bottom: 26px;
+  }
+  .vmi {
+    -webkit-mask-image: linear-gradient(90deg, #000 60%, transparent 94%);
+    mask-image: linear-gradient(90deg, #000 60%, transparent 94%);
+  }
+  .vmw {
+    margin-top: 0 !important;
+    min-height: 720px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-end;
+    padding-top: 60px;
+    padding-bottom: 60px;
+  }
+  .deck,
+  .vmb {
+    width: min(500px, 42vw);
+  }
+  .vc {
+    padding: 42px 40px 46px;
+    transform: translate(20px, 20px);
+  }
+  .vmb {
+    margin-top: 44px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .vc,
+  .vc > *,
+  .vmi img {
+    transition: none;
+  }
+}
+.ab .hero-img {
+  object-position: 66% 100%;
+}
+.rv {
+  flex-direction: row;
+}
+@media (min-width: 900px) {
+  .ab .hero-img {
+    object-position: 100% 100%;
+  }
+  .ab .hero-tx {
+    min-height: 680px;
+  }
+  .ab .hero-in {
+    max-width: min(43vw, 600px);
+  }
+  .rv {
+    flex-direction: row-reverse;
+  }
+}
