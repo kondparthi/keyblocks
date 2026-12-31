@@ -22,7 +22,7 @@ export function htaccess(PAGES, base, preview) {
     ([file, key]) => `RewriteRule ^${preview ? '' : '(?:newweb/)?'}${file}(?:Phone[23]?)?\\.dc\\.html$ ${to(key)} [R=301,L]`,
   );
   if (!preview) rules.push('', ...Object.entries(OLD_PHP).map(([file, key]) => `RewriteRule ^${file}\\.php$ ${to(key)} [R=301,L]`));
-  return `DirectoryIndex index.html
+  return `DirectoryIndex index.html index.php
 Options -Indexes
 ErrorDocument 404 ${base}404.html
 
