@@ -1,4 +1,4 @@
-import{j as e,L as o,P as n}from"./index-ppCE6art.js";import{S as a,P as i,H as t,F as s,a as r}from"./FloatingActions-B94cfnA9.js";const p=`body{margin:0}
+import{j as e,L as o,P as n}from"./index-DzTZIyPQ.js";import{S as a,P as i,H as t,F as s,a as r}from"./FloatingActions-_dPzMhip.js";const p=`body{margin:0}
 .fo{background:#171413;color:#fff}.fo .in{padding-top:56px;padding-bottom:100px}.fo a{color:#fff;text-decoration:none}
 .nf{max-width:1320px;margin:0 auto;box-sizing:border-box;padding:clamp(80px,10vw,150px) clamp(20px,4.6vw,64px)}
 .nf h1{font-family:Newsreader,Georgia,serif;font-weight:400;font-size:clamp(44px,5.5vw,78px);line-height:1;letter-spacing:-.03em;margin:0}
