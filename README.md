@@ -28,4 +28,4 @@ Needs Node 20.19 or newer.
 The three forms (free audit, call-back popup, job application) post to `public/api/lead.php`.
 - Saved on the server, outside `public_html`: `keyblocks-leads/leads.csv` (resumes in `keyblocks-leads/resumes/`)
 - Emailed to the address at the top of `lead.php`
-- Needs PHP 8.1 or newer, so the forms work on Hostinger but not on Vercel or `npm run dev`
+- Needs PHP 7.4 or newer, so the forms work on Hostinger but not on Vercel or `npm run dev`

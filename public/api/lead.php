@@ -23,7 +23,7 @@ ini_set('display_errors', '0');
 header('Content-Type: application/json');
 header('Cache-Control: no-store');
 
-function done(int $code, string $error = ''): never {
+function done(int $code, string $error = '') {
     http_response_code($code);
     echo json_encode($error === '' ? ['ok' => true] : ['ok' => false, 'error' => $error]);
     exit;
@@ -59,12 +59,9 @@ if ($form === 'careers') {
     if (!$f || is_array($f['error']) || $f['error'] !== UPLOAD_ERR_OK || $f['size'] > MAX_RESUME) done(422, 'Please attach your resume as a PDF or Word file, up to 5 MB.');
     $ext = strtolower(pathinfo($f['name'], PATHINFO_EXTENSION));
     $start = (string) file_get_contents($f['tmp_name'], false, null, 0, 1024);
-    $valid = match ($ext) {
-        'pdf' => str_contains($start, '%PDF-'),
-        'docx' => str_starts_with($start, "PK\x03\x04"),
-        'doc' => str_starts_with($start, "\xD0\xCF\x11\xE0"),
-        default => false,
-    };
+    $valid = ($ext === 'pdf' && strpos($start, '%PDF-') !== false)
+        || ($ext === 'docx' && strpos($start, "PK\x03\x04") === 0)
+        || ($ext === 'doc' && strpos($start, "\xD0\xCF\x11\xE0") === 0);
     if (!$valid) done(422, 'Please attach your resume as a PDF or Word file, up to 5 MB.');
     $resume = ['tmp' => $f['tmp_name'], 'name' => date('Ymd-His') . '-' . bin2hex(random_bytes(3)) . '.' . $ext];
 }
@@ -77,7 +74,10 @@ if ($canSave && ($h = @fopen("$dir/limits.json", 'c+'))) {
     flock($h, LOCK_EX);
     $hits = json_decode(stream_get_contents($h), true) ?: [];
     $since = time() - 3600;
-    $hits = array_filter(array_map(fn($t) => array_values(array_filter($t, fn($x) => $x > $since)), $hits));
+    foreach ($hits as $k => $times) {
+        $hits[$k] = array_values(array_filter($times, function ($t) use ($since) { return $t > $since; }));
+        if (!$hits[$k]) unset($hits[$k]);
+    }
     $who = hash('sha256', $_SERVER['REMOTE_ADDR'] ?? '');
     $over = count($hits[$who] ?? []) >= MAX_PER_HOUR;
     if (!$over) $hits[$who][] = time();
@@ -100,10 +100,10 @@ if ($canSave) {
         flock($h, LOCK_EX);
         if (fstat($h)['size'] === 0) {
             fwrite($h, "\xEF\xBB\xBF");
-            fputcsv($h, ['Date (IST)', 'Form', ...array_values(FIELDS), 'Resume file', 'Page'], ',', '"', '');
+            fputcsv($h, array_merge(['Date (IST)', 'Form'], array_values(FIELDS), ['Resume file', 'Page']), ',', '"', "\0");
         }
-        $row = array_map('cell', [$now, $label, ...array_values($lead), $resume['name'] ?? '', $page]);
-        $saved = fputcsv($h, $row, ',', '"', '') !== false;
+        $row = array_map('cell', array_merge([$now, $label], array_values($lead), [$resume['name'] ?? '', $page]));
+        $saved = fputcsv($h, $row, ',', '"', "\0") !== false;
         fclose($h);
     }
 }
