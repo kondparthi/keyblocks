@@ -28,6 +28,7 @@ ErrorDocument 404 ${base}404.html
 
 <IfModule mod_rewrite.c>
 RewriteEngine On
+RewriteRule (^|/)\\.git - [F,L]
 ${rules.join('\n')}
 </IfModule>
 

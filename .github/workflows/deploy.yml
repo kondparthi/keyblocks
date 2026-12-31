@@ -1,0 +1,32 @@
+# On every push to main: build the site and put the finished files on two branches for Hostinger.
+#   hostinger-preview -> public_html/newweb   (keyblocksstrategy.com/newweb/)
+#   hostinger-live    -> public_html          (keyblocksstrategy.com)
+name: Build for Hostinger
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: hostinger
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+      - run: npm ci
+      - run: npm run build
+      - run: npm run build:newweb
+      - name: Publish the builds
+        env:
+          TOKEN: ${{ github.token }}
+        run: |
+          export GIT_AUTH="AUTHORIZATION: basic $(printf 'x-access-token:%s' "$TOKEN" | base64 -w0)"
+          bash scripts/publish.sh dist-newweb hostinger-preview
+          bash scripts/publish.sh dist hostinger-live
